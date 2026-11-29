@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-28",
+  "label": "ranked",
+  "generatedAt": "2026-11-29T00:34:11.202Z",
+  "window": {
+    "from": "2026-11-27T18:30:00.000Z",
+    "to": "2026-11-28T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Patrick Collison you are wrong about street furniture!",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture"
+    },
+    {
+      "title": "The race is not inevitable",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://ryo.lu/journal/the-race-is-not-inevitable"
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "title": "Indian police disperse protest outside Meta offices with water cannon",
+      "summary": null,
+      "source": "Reuters, U.S. News & World Report",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5"
+    },
+    {
+      "title": "Women’s Asian Champions Trophy 2026: India beat China to claim a record fourth crown",
+      "summary": null,
+      "source": "Olympics, ANI News",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWQ2UndDc1ZGY1pDM3JjcS1FelFOeVEtMjFYc3pXV0Mwazd1dmg4VDNDZEVJU09ZVTVwMk02SXVvLWdmZTRtdVpZSmV6VjZVUGZxLUtLLXdSUlFBdm5iQ1pzdmVyTnZxMzhBUzQyaEdGMmR3V1JMN19ENjQzd2lfUGRlWW1pS3lJUGVZeEt1WTZWSW5vV1FvZnRkSE85czRwakNzam1WMk8tY28?oc=5"
+    },
+    {
+      "title": "India name squad for U19 Women's Asia Cup",
+      "summary": null,
+      "source": "ICC, BCCI",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVjlKc044bWR4dFdQUnFpUGNUeThVRGlnTEdfZ0duWl9YekNnTXJpcEJlaE9NRm9GeWE5UWFzU0VyemNMYzFIY3NIeUFCZEo1VEZMd3VmbmJ0MzFvVjQwNWROWDlOTWk2WlNNV1F5b0UtTnBfa3hnWU4teTNaSFB1YW5yT2NhTTRHMkJlT1cxRkpPTGI4Q2VEZ3VWR1kybGlncWlBTHR0R2NRMjhkdnREeTVHV3pra2F4NlVWNEI2NTB5c1B1?oc=5"
+    },
+    {
+      "title": "India Moving Towards Becoming Global Hub for Innovative Drug Discovery: Jitendra Singh",
+      "summary": null,
+      "source": "www.pib.gov.in, DD News",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMWhJd0pIZGx5TW9BMzVOTm5VVzM1d1VNV2FfODZyaGwzSVZsYXZYWnFzay0xclFEUG55WU1UU2Z1U21XZ1pZY01KeGxuNFB0QjRIUGh6STdzN0phU0ZKem9FRm0tbEV0bThYeWxrTFpLUEtMcjctVlZNamNJZmFmalJkdGR4aU1DTk9aZmlZbmhBdW5CQ214bDM3WTZRWmpON1VUekRZTV9wZVVmTnRsWg?oc=5"
+    },
+    {
+      "title": "India joins 24 countries in global initiative on 6G technology",
+      "summary": null,
+      "source": "News On AIR",
+      "corroboration": 1,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5"
+    },
+    {
+      "title": "\"To See How Serious It Is\": After Netanyahu's Coalition Offer, Eisenkot Ready For Talks",
+      "summary": null,
+      "source": "NDTV",
+      "corroboration": 1,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkxhNlVuRmxGaEVqY085Q212Tkx5T19qdVZrNWNHTXVkRWFDaUlUdUJkM0dNNUFWNGxiSVFETW5tQ0tDRjY4T2lzOTdjUDU3Wk0zUW00TmV3ekVFUjNIdnJ6RFkwbHBVbC0wSzFvM3BMZXY4bGl5NHBMX0xCM3ppVzhabzBONndGcDJyNHYxSFk4czlBeVU0azk2aGFhVXVmR1p3Ym9mSjFIbEZ0Nm5nWTlFTm11WkZkcGQ5Wnh4emHSAcgBQVVfeXFMUFNsSG1hNW9nYzhmaUlWN01pSjhBclF3UV9tSXpMZXJZNzJoZUZEaGxISTlTcHJ6ODZwUGY2c0EzS2lLSl9KeGEzQkY1N2drV3BiaU9JUFNmaEs5TnBGbHh4anlJVjYxRkhLeE9FQ0pya252bWw4S2RCS2pWMHBLM1BybnRFb2tPbU5EOGdrVHpNaXhPaVptQzFwM0tKa0lGMUdpNTlOcU1hM0lGYV9WeEhVeUNCV3k3WGNqSVN6TmNHSy1rQ2VZT2I?oc=5"
+    }
+  ]
+}

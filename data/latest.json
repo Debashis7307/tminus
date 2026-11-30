@@ -1,91 +1,91 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "label": "ranked",
-  "generatedAt": "2026-11-29T00:34:11.202Z",
+  "generatedAt": "2026-11-30T01:18:20.974Z",
   "window": {
-    "from": "2026-11-27T18:30:00.000Z",
-    "to": "2026-11-28T18:30:00.000Z"
+    "from": "2026-11-28T18:30:00.000Z",
+    "to": "2026-11-29T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "Patrick Collison you are wrong about street furniture!",
+      "title": "Tarique Rahman invited to 2027 World Governments Summit",
+      "summary": null,
+      "source": "bnpbd, Dhaka Tribune",
+      "corroboration": 4,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXlpRHVfYktNemZ6alpKSTdrVUFNQ2d5ZDdlT3YyaTBtekJnN21HQjZoSmlwSGlrR1I4STZIRlVWV0I5SDBya3IyWGx4WWI3Y1pOTHdqWEdvNWJsdjUtWnc3TElWVEhjNGNTb3ppZ3pscW9HeW1EbGltY2xMWkRIY1FCWTFiQlk0NXZicEx0YTRPZ1pEOWpYdnh1VQ?oc=5"
+    },
+    {
+      "title": "South Korea's Lee Says North Korea-China Summit Hard to Predict, Though Desirable",
+      "summary": null,
+      "source": "U.S. News & World Report, Reuters",
+      "corroboration": 3,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzRYWWJ5Ymd4V1lhbjZpRXpVZ2tON0pUSjBwMUxsczlnd0hPcWc2WHBPcFZKYjV5UHRwa2dqd3RocTFlSUI2cFU4UWRteldfekIyUU5BVEsza3JyWllGOUZ2REhsRDVaeEdzU3ZzdDFvZThlV2pyNFpmZE1jcHNYOGswa0hKYzM5SmktZmQ4bGxjTTVHVld6QklyWmNHR3FXc1RablREZFlDTDIwUlFzUVVfeEdLdVdSTGZNLVFaZW9lb0V5dGJ5MDVJSURXZw?oc=5"
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture"
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
     },
     {
-      "title": "The race is not inevitable",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://ryo.lu/journal/the-race-is-not-inevitable"
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
     },
     {
-      "title": "Silently degrading the model's capabilities is sabotage",
+      "title": "Google account banned due to Gemini usage?",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581"
     },
     {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      "url": "https://pequalnp.com/pnp"
     },
     {
-      "title": "Indian police disperse protest outside Meta offices with water cannon",
+      "title": "QuietOn 4 noise cancellation buds work well in India's loud surroundings, but I have one big gripe",
       "summary": null,
-      "source": "Reuters, U.S. News & World Report",
+      "source": "TechCrunch, unknown",
       "corroboration": 2,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb3EtUG5xQ3hBTFZJMEtEaUIxNmZ2YmJzbnh1c3Z0eGc5a1FwSnBleG5iTEQ3cy01N2JrR1BLSW05QkhnT1B0RDFpV1FTcXBnUF9ITnN2b2t1TkE3ZFBWcEFtVWJBS0JXWnY4Mmo2Q2NWMXRmRDhqWHBITThJYnJoem9BNzV1S0VxSjhBN2RpSUxKOEtrRzNRN1RaaGg5MmJLZjRTSC1QZk1YbGd4bHQwaHdzdDh1X09Sd2d1VmJxUWZqUXdBTnIwVFlNbw?oc=5"
     },
     {
-      "title": "Women’s Asian Champions Trophy 2026: India beat China to claim a record fourth crown",
+      "title": "Tamil Nadu comes first: Stalin backs delimitation Bill despite INDIA bloc pressure",
       "summary": null,
-      "source": "Olympics, ANI News",
+      "source": "India Today, ThePrint",
       "corroboration": 2,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWQ2UndDc1ZGY1pDM3JjcS1FelFOeVEtMjFYc3pXV0Mwazd1dmg4VDNDZEVJU09ZVTVwMk02SXVvLWdmZTRtdVpZSmV6VjZVUGZxLUtLLXdSUlFBdm5iQ1pzdmVyTnZxMzhBUzQyaEdGMmR3V1JMN19ENjQzd2lfUGRlWW1pS3lJUGVZeEt1WTZWSW5vV1FvZnRkSE85czRwakNzam1WMk8tY28?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc2s3alVlQmM3WlhhaFJNbTdyQ0VUZ2FvX1U0SXV0dFBqTFJ5SEQxMWJORjhCY0NUN0Y4MnZHWmNLbXZBTkhDSGt4alNMSmdYbmJNS0tTczJpQWV5ck5yYmdrWE9ydzJ3VFo1MXJXdExyUmZtYUF1UmNhdkpNRWg5dzJtc0FxZVRtQkJBNm5fM3RNMmNKQ3lvRlpIaWxMeEFiXzFUNEhwTk85SFFmVzkxMFl4dkZwbndQSWfSAb8BQVVfeXFMT29Na3JPWS1JLTdSWWFTZ2JJV0s2UDg0a21LblhlYi1VSkRiTEhNZmdFbUY5Q0FxQWdrd2tOQnI2MVVPVXh2Qy1wcXRoaHBLNEhodS1za1ZOMjdYWG4xU05MZE1KcXA2bGl0end1VXA1dW5sdkYwTFV6LVFqczRJNXVRQ0NKTWREVl9pb2ZRbVJFUWZaMFNLM3B3Z01TbkJ1cXpxMzdyblptSGdUX0ROd0NGcG1ZU0ZpZlhWLWp6dkU?oc=5"
     },
     {
-      "title": "India name squad for U19 Women's Asia Cup",
+      "title": "EPFO Pavilion Wins Bronze Medal at India International Trade Fair 2026",
       "summary": null,
-      "source": "ICC, BCCI",
+      "source": "DD News, www.pib.gov.in",
       "corroboration": 2,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVjlKc044bWR4dFdQUnFpUGNUeThVRGlnTEdfZ0duWl9YekNnTXJpcEJlaE9NRm9GeWE5UWFzU0VyemNMYzFIY3NIeUFCZEo1VEZMd3VmbmJ0MzFvVjQwNWROWDlOTWk2WlNNV1F5b0UtTnBfa3hnWU4teTNaSFB1YW5yT2NhTTRHMkJlT1cxRkpPTGI4Q2VEZ3VWR1kybGlncWlBTHR0R2NRMjhkdnREeTVHV3pra2F4NlVWNEI2NTB5c1B1?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zdG5RMHI0UTJuSEpMN3NTWFJIcjJvX0NraVIzQ3BCTkwwbGtWSmNGejhCenNZSmRJSGJQcHBpWkFlR0hPUXJmbW96MGFQTUwyRmFOWmFDQkw0TUo2aTh6MVJ5OURYb3ZNSWNVVld6RzhzRUhsWkFFU2dyOA?oc=5"
     },
     {
-      "title": "India Moving Towards Becoming Global Hub for Innovative Drug Discovery: Jitendra Singh",
+      "title": "Scientists Find More Than 1000 Fish Nests Beneath Antarctic Ice",
       "summary": null,
-      "source": "www.pib.gov.in, DD News",
-      "corroboration": 2,
+      "source": "cwibc.co.id",
+      "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMWhJd0pIZGx5TW9BMzVOTm5VVzM1d1VNV2FfODZyaGwzSVZsYXZYWnFzay0xclFEUG55WU1UU2Z1U21XZ1pZY01KeGxuNFB0QjRIUGh6STdzN0phU0ZKem9FRm0tbEV0bThYeWxrTFpLUEtMcjctVlZNamNJZmFmalJkdGR4aU1DTk9aZmlZbmhBdW5CQ214bDM3WTZRWmpON1VUekRZTV9wZVVmTnRsWg?oc=5"
-    },
-    {
-      "title": "India joins 24 countries in global initiative on 6G technology",
-      "summary": null,
-      "source": "News On AIR",
-      "corroboration": 1,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjY4NnRCMUVMSXlxeDVpbmdWTC1kZktvakxQSkNpUDBpVEFlOG1PdVAwcmhmMzR1MjEwcDRpYTluaDczV1VvYWpvNm9DUE5YSV9YaXUxSDR4Wmg0WDYyUkZSX2pHRGlpSTNIaVhaUGRqaE5lblhYTHJxOW1ySWpjQl9ncERtd29NQ2tzNWFPVGs0dw?oc=5"
-    },
-    {
-      "title": "\"To See How Serious It Is\": After Netanyahu's Coalition Offer, Eisenkot Ready For Talks",
-      "summary": null,
-      "source": "NDTV",
-      "corroboration": 1,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkxhNlVuRmxGaEVqY085Q212Tkx5T19qdVZrNWNHTXVkRWFDaUlUdUJkM0dNNUFWNGxiSVFETW5tQ0tDRjY4T2lzOTdjUDU3Wk0zUW00TmV3ekVFUjNIdnJ6RFkwbHBVbC0wSzFvM3BMZXY4bGl5NHBMX0xCM3ppVzhabzBONndGcDJyNHYxSFk4czlBeVU0azk2aGFhVXVmR1p3Ym9mSjFIbEZ0Nm5nWTlFTm11WkZkcGQ5Wnh4emHSAcgBQVVfeXFMUFNsSG1hNW9nYzhmaUlWN01pSjhBclF3UV9tSXpMZXJZNzJoZUZEaGxISTlTcHJ6ODZwUGY2c0EzS2lLSl9KeGEzQkY1N2drV3BiaU9JUFNmaEs5TnBGbHh4anlJVjYxRkhLeE9FQ0pya252bWw4S2RCS2pWMHBLM1BybnRFb2tPbU5EOGdrVHpNaXhPaVptQzFwM0tKa0lGMUdpNTlOcU1hM0lGYV9WeEhVeUNCV3k3WGNqSVN6TmNHSy1rQ2VZT2I?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pMlZWZXZiejRLbENINWdsWnlBb0ZVRGl6Mlk1bHMwTjctRERrVFRWTUZyS2NuTXoybV9Gbm0zdUZ0MzVIbVZ0cElYUkNnVEVqZ0NaakhBSXZPVFUxa09ycTN2WQ?oc=5"
     }
   ]
 }

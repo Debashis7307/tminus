@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-01",
+  "label": "ranked",
+  "generatedAt": "2026-12-02T15:36:17.743Z",
+  "window": {
+    "from": "2026-11-30T18:30:00.000Z",
+    "to": "2026-12-01T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Amazon releases its first open-weight model, Ergo",
+      "summary": null,
+      "source": "unknown, Hacker News",
+      "corroboration": 2,
+      "category": "tech",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "title": "Ixana Raises $19M as Wi-R Chips Enter Mass Production for AI Wearables",
+      "summary": null,
+      "source": "TimesTech, varindia",
+      "corroboration": 3,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd2FIR0o5NGFLUDZRZUV3MTNRbnh2TjZrYUM5REdRZ2NNSEN6dDVXd1BZT2JWMFpBR3NITFlxLWotREZhNUx0ZE94b1NLMmtWM0tXd0R1MTczT0pVRlhiU2s2aFNyU3phNE5NZG96QkdfbHUyUEN3ZDh0RFAxeVBRR1lR?oc=5"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+      "title": "Spain Election Winner Feijoo Pledges Support to Ukraine in Call With Zelenskiy",
+      "summary": null,
+      "source": "U.S. News & World Report",
+      "corroboration": 1,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeUZpb3pQdkRmV0xlU2h3bURXUzloWEtWRWM3bjRRMWg2TzY5emJLSFNVMGF4TTNPeFNKSkJRdW9vSG0xYzRTcm9NUTRfeXpOaER0NDBUYjBJWXlDaFZ6SndIWHQweEVMb0M3VXEteVczc29UMGJRTUZrd2pzcnRRbjBITzlwbW5hVFFfTEpUTjZDUFVYbU0tV1NEUnV0SHJJYzh6d2xXYUdSZ3hWZzd3LWxIblMtRkc2d2V1UHl2WERIZFc4aFdaNnV0dW0?oc=5"
+    },
+    {
+      "title": "Trump Welcomes Result, Says Spanish PM ‘Deserves To Lose’",
+      "summary": null,
+      "source": "U.S. News & World Report",
+      "corroboration": 1,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONndtU0k0YjBBVTAzRmFEN0tZNEEwMnpUeEZQcVJNSUk2WXVTdDZNSEVqQnVYT2ZlMHI5dHA4X0ZOLWo2YkhhdlZLVWxxZm96bzhWbHRiWnJiSVozN1JuZzVqcjdXNzFBTTJlanpUc3VJVHJDVjhDcUU5cUR0Z1NvZWl4NXdZbUpCbE91NllmRjh3YXdISUpvQU50Y0FSZThBbWlPbA?oc=5"
+    },
+    {
+      "title": "Indian Railways Tightens Restrictions On Brand-Specific Tender Conditions",
+      "summary": null,
+      "source": "Legal 500",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTmVJeXhMekZkOFJkOHdIdUo2V1FJX0ZCZ0ZScVhxZmZRY1RNVmtWRDhJdWJOaFBRWTRselFINWt0WC1RUjktVDYta3VZNUhDejBvOUI4VUhsdUs1N19RRXg1RW1XcjFJVE1Ub1VFY0o5b0ROa0oxTlFTaTI4d09wN3B5NjVDQURId2s1cC1ROVlZMThkRzdKMDJUemduV3YtWDNKVGFkYlpCYnhPUUdaekFpUEZpVjNZTnE1UmJuZW9ZT3p4dWFMaW93TzYtNU5IdnRkLWtfRkM5Zw?oc=5"
+    },
+    {
+      "title": "Union Minister Ashwini Vaishnaw Launches Semicon 2.0 Web Application Portal and Announces 12 Approved Applicants under Electronics Components Manufacturing Scheme",
+      "summary": null,
+      "source": "www.pib.gov.in",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93TUM2ZFpRbTlXMTQtOVdrRHF2OTVHS0pYUEw1eENpaGQ4aTRhR2F5NDNwSXNTT01IanF2UnVlQ01EcWhrQ2tQeWxIVVJOZmJYSDdRT2tsaE5IczRZczlaaGdvTTNRWlRkcWR1ZXA4Y3VhUlRHYWk2OXRydFk?oc=5"
+    },
+    {
+      "title": "DRI busts illegal import of more than 73,00,000 kg of Pakistan-origin rock salt; four arrested",
+      "summary": null,
+      "source": "pib.gov.in",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hUmdDRmhtX2NzaUpfeE9PUy1uT1UycF9zNG9RRDBNcjlTcmg0aUQ2OVYzMzdTLTJ5RU02NmZJM19rcTBqRExKXy14OThNVU9nYmtyeUxpUjN5LXBZdTdGbFkyVkJOQQ?oc=5"
+    },
+    {
+      "title": "Andrew Souers Highlights New Leadership in AbbVie’s Oncology Discovery Research",
+      "summary": null,
+      "source": "Oncodaily",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nby16bFRkU0UwN2NxalRpamZ3YndQM1oyalpEYkFUSERKbV92eGM2SjY3aENPVEN0eklLUkExOEFkUFdYZFdzRFJ1azA5TUFaM3oyLVFiRElsLWoxV0E?oc=5"
+    }
+  ]
+}

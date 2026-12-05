@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-04",
+  "label": "ranked",
+  "generatedAt": "2026-12-05T01:46:18.447Z",
+  "window": {
+    "from": "2026-12-03T18:30:00.000Z",
+    "to": "2026-12-04T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "AI Coding Startup Cognition Valued at $78 Billion in New Round",
+      "summary": null,
+      "source": "Reuters, The Economic Times",
+      "corroboration": 13,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUppVVJ2M29LWnFhQlVOYmc4eDZOZERVVWdYeXJIcmhrOUxJTVF1SWZsMm1hTEt3QmF2aDJzSlh2a3lnb2I0SkNwY1N4dzVlX25MWGhkdkhLcFlibkd5Yy1qbnRuTnlvWE1FUVdqSXBvNzVmZERmT3g2allVb09vWkNOcEtNY1R1MlJlcEtGM3J6Z1JCY3hlb0JSMXBITzlwUlhRLU1GMmVvUmNQaXlsUFJB?oc=5"
+    },
+    {
+      "title": "Putin unlikely to attend G20 summit: Trump",
+      "summary": null,
+      "source": "Bloomberg.com, TRT World",
+      "corroboration": 3,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sYmtVQWRqRy14ZFpBSGJ6aC05c01BbXZrMm5WU1RHeDNTclYyVUdOQ2prWHBjeG40RThXVGVndHFMR1RraWJqaW5Pc2tnclgtZTg0NHRxemI?oc=5"
+    },
+    {
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://an.dywa.ng/ecc.html"
+    },
+    {
+      "title": "Union Minister Shri Jayant Chaudhary Launches Skill Instructor Registry (SIR) to Strengthen India's Skill Development Ecosystem",
+      "summary": null,
+      "source": "www.pib.gov.in, pib.gov.in",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mT2xHUG9wOFFFTlJTa09Cc1hGUmt1T2lJejVVYjN1NGNVSVZhRjhmMndjTWNhZXY1c181N3A4UjFpSDEwVTFIMlBDRkRIOFBVb01nYmV3bEZzR3NiUlFuZjd4OXlIVHBx?oc=5"
+    },
+    {
+      "title": "Five killed in fire at Russian nuclear research centre",
+      "summary": null,
+      "source": "NDTV, The Guardian",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMksyR21zS0FUX3FmZHN3WEVmeDJMb1U4azBXbkdRdVFJVnBIdlVzeXpUOTR5TmNkaXlkUFk0RFA2UGJJUnl2QkMtNkpYeFVQRDI2WFVfeTAxN3dRY20yYzk1MVlYRFR5V29EQ05ESUZjdmdWRWdhZF85dlVyam1Fb1NZX1NpSE9WR0NqNzBhNzBFMFRyMDBON0dn?oc=5"
+    },
+    {
+      "title": "India RBI chief reiterates aim to align call rate to key policy rate",
+      "summary": null,
+      "source": "Reuters, TradingView",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlRpbC1FNEpGMHZIQXBLMi0tOHdPSmFpbDIxSUxvQlRFZWF2NTU3ZWl0ZmotUjhWbXhzR2Y1cGtTbk1RMXdRTC1heXhBT1Z2WTR0Qnl3bDU4ek1iZTZYbEQxR0hxTkloNkZ4bGpVNmxRZFZZemY1X2VjODRrU25lUWNoU1Z2S3lydUJ3NTBkYnRSdi0wSE5obW5KYTloSHV2OGxTeUVSRDhvaDZqdUF3?oc=5"
+    },
+    {
+      "title": "Hyderabad's Government ENT Hospital Performs India's First NEXA Cochlear Implant Surgery",
+      "summary": null,
+      "source": "The Hindu, Hyderabad Mail",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSU5EYXZUdTY0aUZfbm5kZm5FRGRzM0FNWldwM1pxeDJ1NGlHcFU5d3VRUlhaSmVha1BJN1VzbURsS2dCYk1fNDZlcVFVZkV5M1FCYTBhSzd6MWtPdHJOSFd4bm5QQi10S0Z2d1prLVNzbERpcGFNaVhER0N0VXlRVGlXSHdlOS13Z1V5dlJEQllpNjFDWEE?oc=5"
+    },
+    {
+      "title": "Ex DeepMind Researchers Raise $40 Million For An AI Discovery Engine",
+      "summary": null,
+      "source": "Forbes, Yahoo! Finance Canada",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTYtdlVxUUk3S1c0eXNUTEtPYUxyMFluSTlhZnVMUUpBbVZSLTV6azdjVzhYVW85Sm1Ia1hULUw1RXZWRk5kQ1BxNU1zR1lnNWp4NlBjSHZyQkw1ZWxZRkpsYThIZTF2YjYxT29vN2l2V2dDX2hPSDdBZEZvVVVJZkVYdTRCOFpHUWtxN0lYeWtmUnZJWXdJdzVQRk90cWFDcjZYUnJCV05OVDd4YVV1UU4ycEZKc2NP?oc=5"
+    }
+  ]
+}

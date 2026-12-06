@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "label": "ranked",
-  "generatedAt": "2026-12-05T01:46:18.447Z",
+  "generatedAt": "2026-12-06T00:56:53.087Z",
   "window": {
-    "from": "2026-12-03T18:30:00.000Z",
-    "to": "2026-12-04T18:30:00.000Z"
+    "from": "2026-12-04T18:30:00.000Z",
+    "to": "2026-12-05T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "AI Coding Startup Cognition Valued at $78 Billion in New Round",
+      "title": "Trump repeats claim tariff threat stopped India-Pakistan conflict",
       "summary": null,
-      "source": "Reuters, The Economic Times",
-      "corroboration": 13,
-      "category": "tech",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUppVVJ2M29LWnFhQlVOYmc4eDZOZERVVWdYeXJIcmhrOUxJTVF1SWZsMm1hTEt3QmF2aDJzSlh2a3lnb2I0SkNwY1N4dzVlX25MWGhkdkhLcFlibkd5Yy1qbnRuTnlvWE1FUVdqSXBvNzVmZERmT3g2allVb09vWkNOcEtNY1R1MlJlcEtGM3J6Z1JCY3hlb0JSMXBITzlwUlhRLU1GMmVvUmNQaXlsUFJB?oc=5"
+      "source": "India Today, The Hindu",
+      "corroboration": 4,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM3Y3MTNTNmNqTGFoT3ZiMHpqZlNzeDZSRDZUQi05b1d4b05JYTlnTE5oY002Smw1NXZ6QW5ZRHJaSXljcDd2WWFUYkRDZHRkUFMzem9waWpHTmkzTk85aWhId3E3TURxVExtYjd1bzh3aGJDZUk0Wm5Vbm5pNkcyb05BTUFMU3dIQ1ozLTliMzhUQ3pHamt1ejhzUG5FT2dfUndicGtNR3BTeThwSHd3eVZjdTZVN0HSAcQBQVVfeXFMTUVUcWUzQTNfT3prbHh5czZrOTFSWWFIQnUxVnJvc2s0a0JYVDFFSkxGS2dGMU9Sa2FvYTJUVDJFcWtqR2VwWWppejNaUnhUUFBZQXVXT0JQU0xSSUVsYkdlMjhoY2lIeHlxVkNodXFOdlhpYmM1Zmw2NmJOVUZKRWNvTW5JeEJfYlIwb3ppTlFENWlRN0VMc0hlYnJsVDZzMVBvWENUZ3ZKSnZuOHQtc2xxVXFzMGJIVlgxeGVTUU5tZmZHNg?oc=5"
     },
     {
-      "title": "Putin unlikely to attend G20 summit: Trump",
+      "title": "Trump says he does not think Putin will attend G20 summit",
       "summary": null,
-      "source": "Bloomberg.com, TRT World",
+      "source": "BusinessLine, Reuters",
       "corroboration": 3,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sYmtVQWRqRy14ZFpBSGJ6aC05c01BbXZrMm5WU1RHeDNTclYyVUdOQ2prWHBjeG40RThXVGVndHFMR1RraWJqaW5Pc2tnclgtZTg0NHRxemI?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmJRcG1NM051UGxJaEhTYnJDYnpFXzctWWdJWlNFa2U3VlAxS0tKV0ljaE9FeFpXTUczNndaVnRYVkFJU1ZhMVVsU3hSNDVPSXRETEJMb3BldXdkNzlucENBS3V6TFVBYkxReWpMcDh2clZSYWwzSTlkNjBfVGl3amhiSWNQNlppaVgxU0JsNjB5THZYZ2lEUlhtVDBCZ3Zl?oc=5"
     },
     {
-      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "title": "Yes, P-256 is probably cooked",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/"
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/"
     },
     {
-      "title": "Claude still falls for old jailbreak exploits",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
+    },
+    {
+      "title": "Claude refuses to share information on Dario Amodei's wife",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://an.dywa.ng/ecc.html"
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/"
     },
     {
-      "title": "Union Minister Shri Jayant Chaudhary Launches Skill Instructor Registry (SIR) to Strengthen India's Skill Development Ecosystem",
+      "title": "India Rejects Pakistan’s Allegations Over Mine Attack",
       "summary": null,
-      "source": "www.pib.gov.in, pib.gov.in",
+      "source": "News On AIR, Deccan Chronicle",
       "corroboration": 2,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mT2xHUG9wOFFFTlJTa09Cc1hGUmt1T2lJejVVYjN1NGNVSVZhRjhmMndjTWNhZXY1c181N3A4UjFpSDEwVTFIMlBDRkRIOFBVb01nYmV3bEZzR3NiUlFuZjd4OXlIVHBx?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWE9nWTBVY3BrOXZSTk1ucFo0Q3Y1M2tIUHRYOUtCNnJYdUpFTl9leXlYd29NektEZXplWXNPNTEyR0poN1BfNjc2WjIyZlVCZmw4UU9yREUyM0NMSGpBYkExakt2RFViam9zbktPLWlJbllFMkhKampqM28xLUVnLTMyaVBLZlpnZzRnemZKVFdpYi0yVURldFpEYUxyQVJM0gGmAUFVX3lxTE9kUTJSWEg2WC03bGtDbFh6bEt0cm9FUzNOMDRYTEVsTWxueDRqaGllcVkzU3ZMT1ZWaUdHZElSVTMzdnF6SEhIUFg2R0U0eTZhcW1lVl9XSzczUDRtbUpmY2dGTmlWVUVNai11VnlRTkxTV3Nkbzl4S1lGdzZ0dVVXeXZOUEpqZy1CR1RKb0gwa3FXcktsWUd2U1dIeDY5cEJSRGFwbVE?oc=5"
     },
     {
-      "title": "Five killed in fire at Russian nuclear research centre",
+      "title": "Vrinda Dinesh, Tanisha Singh power India A to T20 series sweep vs England A",
       "summary": null,
-      "source": "NDTV, The Guardian",
+      "source": "Rediff.com, The Times of India",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFl4VENMcHA0blNFd0htZVQ4RlFHUHpsRmxlY0h3SnQ0Z0kzclRRUmRzVWJkR1NaX0F2MFVhdkFwUm5PaFloNGFfaWVkWnZuVU1uQjV0bzdXLTVxLThpQVZXQWVDWUk5b0NwVG1uU2prVzVRaDlKaXZ6SldoN1hiUFYwQnZzYU1ZWjEzaS14bXRwdVRxS2tHVEhFb3lWZFRURGJhM1FGTkFaTl9Ob3k1SFExSFE?oc=5"
+    },
+    {
+      "title": "Saudi Arabia Accuses Houthis of Port Attack, and Other Mideast News",
+      "summary": null,
+      "source": "U.S. News & World Report, WSLS",
       "corroboration": 2,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMksyR21zS0FUX3FmZHN3WEVmeDJMb1U4azBXbkdRdVFJVnBIdlVzeXpUOTR5TmNkaXlkUFk0RFA2UGJJUnl2QkMtNkpYeFVQRDI2WFVfeTAxN3dRY20yYzk1MVlYRFR5V29EQ05ESUZjdmdWRWdhZF85dlVyam1Fb1NZX1NpSE9WR0NqNzBhNzBFMFRyMDBON0dn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnZDMXNoUFZXUHM5bjdaaUpBemFCZGhDVWZfOHljRGFzdDNkcm1jR0xQMGY0djNrcFZTZEItUTQycFFhcFhzdnlMSS1hN1poTGlJTXc4RkYxYzlYWlhFc2cwRDUtUVlibEZZb2lWSktQWTNYeTBFTl9nMGJlMFN5Sm55TmUxZ3dBVjNsZXJ4WTN4SG1fMFBfTkZ0cmY0Z282MHp4SXIxaFNoa3RFZWlMSHBXVFFrVkJ5MnRJVg?oc=5"
     },
     {
-      "title": "India RBI chief reiterates aim to align call rate to key policy rate",
+      "title": "Flathead catfish can grow beyond 4 feet in Pennsylvania's waters, but researchers examining 576 fish from",
       "summary": null,
-      "source": "Reuters, TradingView",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlRpbC1FNEpGMHZIQXBLMi0tOHdPSmFpbDIxSUxvQlRFZWF2NTU3ZWl0ZmotUjhWbXhzR2Y1cGtTbk1RMXdRTC1heXhBT1Z2WTR0Qnl3bDU4ek1iZTZYbEQxR0hxTkloNkZ4bGpVNmxRZFZZemY1X2VjODRrU25lUWNoU1Z2S3lydUJ3NTBkYnRSdi0wSE5obW5KYTloSHV2OGxTeUVSRDhvaDZqdUF3?oc=5"
-    },
-    {
-      "title": "Hyderabad's Government ENT Hospital Performs India's First NEXA Cochlear Implant Surgery",
-      "summary": null,
-      "source": "The Hindu, Hyderabad Mail",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSU5EYXZUdTY0aUZfbm5kZm5FRGRzM0FNWldwM1pxeDJ1NGlHcFU5d3VRUlhaSmVha1BJN1VzbURsS2dCYk1fNDZlcVFVZkV5M1FCYTBhSzd6MWtPdHJOSFd4bm5QQi10S0Z2d1prLVNzbERpcGFNaVhER0N0VXlRVGlXSHdlOS13Z1V5dlJEQllpNjFDWEE?oc=5"
-    },
-    {
-      "title": "Ex DeepMind Researchers Raise $40 Million For An AI Discovery Engine",
-      "summary": null,
-      "source": "Forbes, Yahoo! Finance Canada",
-      "corroboration": 2,
+      "source": "The Economic Times",
+      "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZTYtdlVxUUk3S1c0eXNUTEtPYUxyMFluSTlhZnVMUUpBbVZSLTV6azdjVzhYVW85Sm1Ia1hULUw1RXZWRk5kQ1BxNU1zR1lnNWp4NlBjSHZyQkw1ZWxZRkpsYThIZTF2YjYxT29vN2l2V2dDX2hPSDdBZEZvVVVJZkVYdTRCOFpHUWtxN0lYeWtmUnZJWXdJdzVQRk90cWFDcjZYUnJCV05OVDd4YVV1UU4ycEZKc2NP?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOSEpLeGlkNWYtX3h2NDZCR252SFhyRVFaRk8xVHlZQUVmOFRiSW9hcWx5dnRCUkF6dmVvbXgza05ybVdaNmpPYlMzTnJkRGRUNzBSU2NLenRCTUVmdHE0dWt4QkQ2cmloZDIwbTNUVXBqYTljX3VoekRHcVBaR0FDcUtxQ3pQTkxmMzdwQ1B0Q3Z6VUpQdC1XbE9tMEZTeTNMazFsNUk5OTQyZUQxMzM0Q0xsZkFKZE0wVS03c2E0MHR3RmYtX1N0S3NmLU1Nbm1CVW03aVhnelFvbzh5OVdhUGJTVTI3R1E1ZVdITUVMSUVyVVk0Yl9INGFrd21hWHA0X3otWFE2SUVDMUYzXzBJZzNSRC1CTXhHOTkwUi1Nb1BvLWl5Sm9NTV8wc0ZVc28tUXF2ZVBkdVJsczlJcDVxTV9GUkJZMDBsZTV4T0Z5TXVRLU1zaG9HRXRKWTBDWVFabHJ6WWdjbjVlbmRyNWdBUnZFT0RnYm5DX1Q4bGlVeW9GZXpjNHfSAYsDQVVfeXFMUEcwWVlSbGloQVBxN2pDRTFqVkpBdzRSWmtyUzhNTnlUS0Q3bnBudlhGejJSZFM2N2V6TC1EQmNmMUlIb0NrRjQxbkd4amVVa3cyaUgxTmd5Y19PeFZldkFwQzZsZktQX1hnenVSbVd3X2t1azVHYW9tY05UZE91aUdkUUJWZFJTWGNDeC0wbElMd0VTQ19JZTBLc1EyTmY1SWtKSmVtMVAzOGI5LXp1MTkyRFU0SmRkOFh3QmRjbWh5eEk1bHY0UVBucHpsZGpIc1k1MEo5WnRaWTQwVGlEX2JZcTVrY2lFQldVUlVmbG9RX1NhcEFMeWplRFFyM04zWHVVWU9Xd3lhcG5ubkF4OE1oZ0tNd3pNU2tZaFRaVTRyalZLVzhuRTRZNThYUkxCN0tiUG9KUWQ3Um5GQS1fdi1vbmVDckI1c3Z5YTZ2T1BlWWhXSFFBRk9rNzFwMm9OVFJ5TkEwNk4yQ0JLYV9pUEI1NzJWV0NsZVBNODN5cHBWZS1oTXRxdjFwbEU?oc=5"
     }
   ]
 }

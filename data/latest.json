@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "label": "ranked",
-  "generatedAt": "2026-12-07T01:11:08.704Z",
+  "generatedAt": "2026-12-08T06:25:59.175Z",
   "window": {
-    "from": "2026-12-05T18:30:00.000Z",
-    "to": "2026-12-06T18:30:00.000Z"
+    "from": "2026-12-06T18:30:00.000Z",
+    "to": "2026-12-07T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "India, US will soon finalise a good first tranche of trade pact: Goyal",
+      "title": "Shivnath Thukral to join Google India as govt affairs, public policy VP",
       "summary": null,
-      "source": "ThePrint, Business Standard",
-      "corroboration": 4,
+      "source": "Business Standard, Adgully",
+      "corroboration": 5,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZzhLWVlpclFSRFRTelJyaUJVUVhRbmRGZjZ1blhfLTY5RVlLaU81TWwxQjFxNnFfczUzcFlORFZ4YTR4X0NJTWVaUnkzdy1uVDBfaUUzdmpmQnZ3RVFCR1NmMF9TTEFRS3E5YmwxVlZhN0Mwd0p2WDhxME5mdl9nWS1YUTRZLUllSXRRYVdSZVpJNXVlTmdPNndBSVdlSGxTSHhSSmFTM1FLQkNzclFCZTcxenk2S3hDQ2hsRlVHSTJWakRWeW1ROGp2czBGc08zOUNTYTFn0gHWAUFVX3lxTE9nOEtZWWlyUVJEVFN6UnJpQlVRWFFuZEZmNnVuWF8tNjlFWUtpTzVNbDFCMXE2cV9zNTNwWU5EVnhhNHhfQ0lNZVpSeTN3LW5UMF9pRTN2amZCdndFUUJHU2YwX1NMQVFLcTlibDFWVmE3QzB3SnZYOHEwTmZ2X2dZLVhRNFktSWVJdFFhV1JlWkk1dWVOZ082d0FJV2VIbFNIeFJKYVMzUUtCQ3NyUUJlNzF6eTZLeENDaGxGVUdJMlZqRFZ5bVE4anZzMEZzTzM5Q1NhMWc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOW5TNWFGcDMwN2hFVldyLVNtTk1VWjMydC1qWi1NWl81RDdYbmpDV1JzckwzX3dTVXk4ZkozZlJ4X0lXNi1Rb1RubGxickRRcWVYUnJyVWNoS05WWEpiR1d4RXVDd1Y2YzBYVVVUWGROYi11RHdvcmRRc0hpSC03REFVdXZUOVFxOFlRaU12TW1aaWNNWi0zSndRTU9Edy1tVEdhSVgzWnkya3BCWFc1MnlNaWNQdGxnY3J3MWw0QlBHX2Z3YUlsQlh6RzB5ZmRQVnctQUJLUkdCdVHSAeABQVVfeXFMUEdQeXd6a2NwVjYwNk9saFRCZTZYTmJ3Y0VWR0xGc0dlc2lYVVp2dzJQcFUyNHBpQzhOeUkzT1NSWDkzNF8zOHVsNlg2Q2dqSWhpZ1g4RndyVGJtS0VZR2hPWXRVc1RLNWpIaFpfSGRxbE5OYlFCUXVQQmdrazc5RmVFNkN5NFV0MDNFcGtLaGNVVVdDTkFrMXJpUWljRjVWQ0RKMWFiT0xUT0xQNDd0ckw1VW9nNWF6LUtLc2Y1NktoYmRJbUFtZUw3aFhRWm5KYTMzWng3Wk1Sc0NvVEhKT3U?oc=5"
     },
     {
-      "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life",
+      "title": "Tesla, SpaceX Call Off Merger Talks",
       "summary": null,
-      "source": "Yahoo Finance, The Motley Fool",
+      "source": "BBC, Hacker News",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV"
+    },
+    {
+      "title": "Rajnath Singh Inaugurates Missile Technology Start-up Village SRIJAN in Hyderabad",
+      "summary": null,
+      "source": "DD News, The New Indian Express",
       "corroboration": 3,
-      "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5"
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQTVkYzlhVnlXMURUNzdScUMtajcyZlNPZkNMdEtvTFBFd00wZnBVb1I4MVZzWDc1a3ZfaHA3aHFGSUMwOXRsMm5CMUJNRmdLVzd2ZHA5dU9WY0FUSWtVaFpLWXhvT3FwYS1LZm9Ya2Z1M0UxNEMtTlNvZFVnczF4RHl1RjBVX3hsSjJ3ZXhWRWVFTUxPRkdONlg5bHhRbXJXd09nZXdLbnVnWk0?oc=5"
     },
     {
-      "title": "How fast can you break an elliptic curve?",
+      "title": "Ask HN: Is learning a waste of time?",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://ecdlp.live/"
+      "url": "https://news.ycombinator.com/item?id=50797973"
     },
     {
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "tech",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
-    },
-    {
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+      "url": "https://news.ycombinator.com/item?id=50796504"
     },
     {
-      "title": "Bengaluru’s Arzan Khorakiwala wins India leg of AO 1 Point Slam",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
       "summary": null,
-      "source": "India Today, ThePrint",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2dpVkktSWtjdzZlLTJZdVNlajJTMVk3U2FhZFYxSkdNdzJWb0dkbVY5ODd5b0ExVm5HMGNVSXdGZHRqeWNjeE9UTGc2Z3BISElmUWhwSkN5by11eVdMenFGa2NTaTZ6VVhMcGRSRDhCNFFKYzN4Q05BQndHYzIzTmJDeGNZMVhRekE4YV95Wjd5aDYzMlBDcmJIMDNSd9IBowFBVV95cUxPaWo2dkVDRDBDTWdidlBFdGxqMnlnWGhuRHR2X0wwUWkxbzE1TWJJbUtnUmczRUNXS1Z0VDdZX1NLZk02dHNVNmdDTHJYZWxrNXVZZFNWa1YxZjZOTERqRzVnV1RoTS1FUmpUcUVSekVNSFRCWHNERkxGQzY0UnRaM083VC1OODdxQVVIdjBFbi1KdXNyUFk4VmZXSlV5RUNNei0w?oc=5"
-    },
-    {
-      "title": "Nedbank Golf Challenge: David Puig pips Justin Rose to win DP World Tour event by one shot",
-      "summary": null,
-      "source": "Sky Sports, BBC",
-      "corroboration": 2,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DTTV0c3QzLWhZY0RoWERDZF9qTlJod1NxVW5YUkNDU1RYQnpIVFNPVWpRd2xRVW45Y0VnZGZCcVd1ZmdOY1NVbTBGNTA3clAwSGVFT1hsT0xOWkdXVng1eTg2Yw?oc=5"
-    },
-    {
-      "title": "India rejects Pakistan’s allegations over attack in Balochistan",
-      "summary": null,
-      "source": "News On AIR, The Times of India",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0JOek1FUElRMnNOdGRTbk5YX25jOU9ka2gtbXljb1h0SUhtbC1oMnFUUHpfZ1pTSnBmU1FrWWhPb05YTGloRGo5WVIwcjUxNWhQODd2SjZmSG9MSmFvN0Z5RnQyTVVlZUsxTk5oY2l1ZlVnZ2VlV2J0TEhEaGxKVF95Z0JXNGg2Rk5DS0JtaXdVdw?oc=5"
-    },
-    {
-      "title": "US F-16 Fighter Jet Downed Near Strait of Hormuz",
-      "summary": null,
-      "source": "Tasnim, BBC",
-      "corroboration": 2,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNC1Wa1hoWGlvS2pDT3AtQk1wZExyZmw1NWZ4SG1LcjFsRGNfYXBLNldPZjVyLTUzRjNOclN4WVhsdC1Vb3F6Vk4xc21BMjQwTWFyQ2hoUlYtYWp3eDViS2JrQUdFU0IxM3otOUNBMURjV0thVGdoQ2pDbFdna2RwODRqWGswYkppN2x3eDY4b0NnVEhkTWc2Yks5MmtYajJpaTRF0gGoAUFVX3lxTE1iSUhsWEtEWTdKZHhsNWFDS1l5NTdYVjhVVzR5Y05Hb1hmYVVjbk1mbUZndTBxLUktVzJOQnBwOG9aVXkxcEo0cXI1c1VHMHJ5MnduNTVMOFo3cHE4M1JwbDRyU1JXbDRWMF9RVk5wUDBxTVZkZ2FKNzVaMEZIeTI4WVNIWnVmRmRleklBMkVOSFVMeUZNekVuZjNwZERTNXA0MmFjOXZ5cA?oc=5"
-    },
-    {
-      "title": "New cell map reveals how the ovary takes shape before birth",
-      "summary": null,
-      "source": "The Brighter Side of News",
+      "source": "Hacker News",
       "corroboration": 1,
+      "category": "ai",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    },
+    {
+      "title": "UN water talks seek momentum after climate summit divisions",
+      "summary": null,
+      "source": "Al-Monitor, ThePrint",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlBER2YxWnFVQ3dxQjhTdDZ0SmhLb3hKLWtBNHc0N0pYeVJiTzhkMjMxSlFfSTVnOWE5VGFKRVZlbXQ3UTl5cEwtTk1tMi1BUXpWT1cxOXZiZEVrQVVrOGxMaHp4VzNoNllzRXBqSWE4OVBhaExRQUZiUTJ6eG1jMGo2eUkyUE1maEhsTHhhckxXUjRVMFBYa2xR0gGfAUFVX3lxTE5CTVNuMGNLNEpQTFo2Ml9TbHY2d19yRW8xQ3VnMWozZk9kdGtSVEQxd3l2N1FFYnItUlJwUVV6ZUJid095bE9iVHVIblVGVkh3SEduNVdGUnVTVjZQQm9ZaXB2VlgxLW8yTkhYSzYzVTZ1R1RIZzBWU0I3bVFmU0d3M05CQWtsZkNvbFkwXzdPaGo1ZS1UVHd2dU1TSmZjZw?oc=5"
+    },
+    {
+      "title": "2011 Nobel Laureate in Chemistry Inspires HUST Students",
+      "summary": null,
+      "source": "Vietnam.vn, hust.edu.vn",
+      "corroboration": 2,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdWV0c0NrQ2pOZmNTd01SdTFkcnZGT09xa21NMWJNNFdMSW00bFlQOWozSVFqSkNtRmtPZk5fVXR1VFVaUGxVUWktUHEtR1NyLThFbGlBQUsyOTdaNXk4cVppVnJyZEQ2Nm50eVpRaExRVVJmbW5MQUM4NWVLNkxrSElhTHRlQ29tWHFsWXVSZHdsc1p6c044Z01WeEdrT0U?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZk42MndEdnMxNVZmalZBVUVrYnBhZ3dNTEQtSzZDT2UtSEtIaWtrMVVtdS1YdW0zbk5xdkhodWd6N0xhRlpXMy1aXzB6dlpMYU5LMDFWX2hUdkxtRTVqcUZNT2tSc0R5U0I2b0xTWGRkbk55eXlVaWdhbHNHOVpqbVhPU1EyMHh0d1d5T3ZEM1QwYVU2YWFMLTdqelJkM3JqMGc?oc=5"
+    },
+    {
+      "title": "Exclusive: Ahead Of PM Modi's Florida Visit, US Ambassador's \"Good Things\" Hint",
+      "summary": null,
+      "source": "NDTV",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdmlGRVp6QmtEVFpCUE03b0ZaQjV0YlE2cG5FNTR6c003LThNMDMyRXZQeEI5dUpISUhxVDJfQ0NBWFNwemtkVGFoQTRmb0c4UWJPYjR5eXNDUl95eHhhdDZqTEI0NktYVFplX0sxUU1Sc2VPVVpxZGNGMWJYYm50aXpZUVA3cUZIM05pRjRZcmhIeHExZ2lpR2hCd1F2a2dkQy1PRXVaajdlV2xSOEFzdWtGS2J4YlZMQW9WQkNaTjhJWl8yblh5SmhSWXhHcGItazMzczNpZ1F0S0FYT1M0R2lR0gHqAUFVX3lxTE1sX3Y3b3d3YmdCT0xIWnI4TVZKUFZNV1FOd0hldjVOSTRId2ZkWXZrbF9YczNkUXJya19BbkE3TWhNM21SWXlGamNBOXpVUU5jQmh5dHdHMnl4TU11QmRCRmdCMm00dHozVWRQR2RNNDJzVWJZNXFkUzhDcjVsUXdtMTVYZm1rVWJpeHVfTERnZ21iRThfeEVEem01M3BKQTNWRmUtMVJ2dE5SVTBGZGNYQktqcGVYR2pFWFd5MGp3QzZkNldUa2JQYUN3UUhfYUlFc3NVbWxqd2R3SWNhek1TUU5vOTVlQlYtUQ?oc=5"
+    },
+    {
+      "title": "The Heavier Side: India’s Asymmetric Balancing in the Gulf",
+      "summary": null,
+      "source": "ORF Middle East",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVXNKU2E3bFQ0aWpoREhxaUtJMWs3RWliSlVQTTRKWGpDT1JRdzVWbURPYWFvLWtlclFLNTV5M29jeDc1cFIzelVwSThTZEwtM1ZQUFdvOWt6NjkwTmdhbVBjNEctNkdwOU9mNnZEU25vUmRjWlF5OUVWQW5mZXQwd292Q1M4eE5pbkJ6NHVfeTZxQQ?oc=5"
     }
   ]
 }

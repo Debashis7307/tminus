@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-09",
+  "label": "ranked",
+  "generatedAt": "2026-12-10T08:16:07.727Z",
+  "window": {
+    "from": "2026-12-08T18:30:00.000Z",
+    "to": "2026-12-09T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "summary": null,
+      "source": "BBC, Hacker News",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+    },
+    {
+      "title": "India's innovation spends shockingly low for top-2 economy aspirant: Kotak",
+      "summary": null,
+      "source": "Business Standard, The Economic Times",
+      "corroboration": 3,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQlY3RFFaakkxYkoyNGZhMzdZSU9zTDRCcG8tbThpSnE4Q2pIcjR0XzBrNWE3S2NZUGxLeHhNdU5aMi1hdjQxZVBQUUZDN3FqRmJiM2xQaXkzMmhzTHZ5d2VTVDhrcFVReENKRUUtSmp0c0tqZFVabFdiUlBTa01UX2NSbE5ZV1J1SlRxeU5LNXdVNW5pMkc4Z2pkOW1wSThqcjg0ZHl3TUhBTjJZaWRqbzNNQWdKSHlnaHVQM0h2ZDNsdUtpZnlpMnRad3MxV2NjbjNjTUk5MNIB3AFBVV95cUxNdjE0aXFncFBJaS1OSWtlS3Z6V0Ytb2ZMQ0JMQ0R2X2V1YTZKZzFkamVGcFVaWWRZaWxhdTM2RzZDS0VuenFKQWtTZ3lSa2xBYVpDdUtBckotTlEycTJMdlpGYmZiQzRXSFNwSHRKTVgwOV9DbUNqU1VJQzRCeHhhU3hjWUtuQzR2bHJOUmZxenRESlNQMXBPMjVYRDh3VXMwbV90ZmtIRGFsTUl1SEVueXlWSmptN0pQUmhIakIweThTZXZ6SXJyU3p6Qkp3dnpxYUNHem02bk84bjRh?oc=5"
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+      "title": "Proofs for Free",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://elm-lang.org/news/proofs-for-free"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+    },
+    {
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://weightspacelabs.ai/theta/"
+    },
+    {
+      "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
+      "summary": null,
+      "source": "UN News, Welcome to the United Nations",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5raHh0a2llRkVJdTF4dFdvNXZkYjk1T3JmVDNJSkFuYkRMZnVieUtDMlF3M1BRWkVSOFJROF9IWXh2LWNYMHB4RGZ3RGtBSVczdVA4QUlOSQ?oc=5"
+    },
+    {
+      "title": "UPI: Transforming India's Payment Landscape",
+      "summary": null,
+      "source": "pib.gov.in",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReC1CZ2NIVGNWN3J1MGNmTEE0dzc3UFVJRGdWM196a053MTc0S1g5eS1WTllBNFVOa1lVbUtMMk85Y0RCa2lCdDBtQ29wRHF6VTVfVnhmb2NGREFVbGhfV21xWUk4YkJuNWctb2tER19NUjlaVl93?oc=5"
+    },
+    {
+      "title": "India’s Defence Exports: From Strategic Aspiration to Global Competitiveness",
+      "summary": null,
+      "source": "orfonline.org",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWWwyWllLeEZpSnpya0ZvY1cydDJCQ1V0M1JXU0NBT2VLZ0IteXhKVUhnLTJZQWNFdDZNOVRjQThCR1lQTVdCc0JUVjdMLXVPMnNvNmhueVFRUG5BWXJuMU9XTXFqcDBtcnZFQ1paMkc3RE9SUm1ZT0I0Y2UzMmNOTjZzblU3S2x5VVdmOEwxbU9OZkhZbVhndzA0WS1OOEFZUTZpNXlGQlZheFE?oc=5"
+    }
+  ]
+}

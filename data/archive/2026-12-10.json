@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-10",
+  "label": "ranked",
+  "generatedAt": "2026-12-11T09:42:09.248Z",
+  "window": {
+    "from": "2026-12-09T18:30:00.000Z",
+    "to": "2026-12-10T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Curium raises $9 mn seed funding led by General Catalyst, Nexus Venture Partners",
+      "summary": null,
+      "source": "ET Entrepreneur, Indian Startup Times",
+      "corroboration": 4,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjdPQ0VJY2xENW85YWFrR2tOdmNEZUMwZ0dJOEg0b1FfYjlzUFJ5aTllSkU4ZzhISFB3OEZYMVpFSjFlVGFiMTRKaXFFUFFQeG9KM0hOVURQd1FyblFOLTcydUh6ZWNqSkl1bTA2VExETjdLcHhESTBEZlhyREZXaVRvUHVYM3ZWeHVmTjJ0UUFHOXlJUU9sLTFoTVdxeFVwNXhCVTR0OEFxUXVWNWtzSm9GWUp1Q19IZmk3Ty1MdDgxck1GQVJsRkwyVVpLcVpOaUlxUXBFY1QwbmNieWhjYXJ5TDFyQdIB6wFBVV95cUxOQVlHQ1FHZk0wLVpMYjkyR1k3bFhERVhHSl8ybVBOMzItR3hRakZxQWhzd0c5aEFnTG8zTTFoeDNLdWZNa0hqM1I5OEpaN1hiN3lsblNwNVJ1UjA5MFUtOG95RVB1Zmk5djdqWGJqVXpLUUNuUFk2Zzhielh5ODRkdWZPVExWZEh4VGpVemNsT253RjFsM1RZVkVETUcxTlpPVEdaRHZYdk9kbU1CbjlqZ19DTkd0aGJPQkZOeDdrUkxESGFFMHFtZi1HR0h5ZWREYUUxN3dzVG9WTTdMZFQ0ZGdZemhncFRGeHNR?oc=5"
+    },
+    {
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://news.ycombinator.com/item?id=50840177"
+    },
+    {
+      "title": "\"Disgraceful\": Nobel Laureate Navi Pillay Slams US, Russia Over World Court Attacks",
+      "summary": null,
+      "source": "NDTV",
+      "corroboration": 1,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZWxPRkIxOVgxaERJS2tXWXlYLWY5RjNUaWh6R0JEVTVpTW10RGZHTkZ3elVqRGo2TkNMb2s2Q2ZlVHJ0QmNCcWtXTGl1SUxGeGVPZnMyU1JhZ0NNbHZ3YVVQTldRdTRieFlLM0lZWnQ2UTFwRXBQeWVUQ2JRUzNhV25uRFlXZWpoRXZ2YV96M3pvNVJDUGtRNS00cGdlOC00eUJEVUpoNE81NjUy0gG0AUFVX3lxTE56a2wyYzF4WV9yaTB2X3oyZl9VRWxlOUZWN0Rud2pPU016SWZvUkFOWkVHZWlHNngzdGVwZWdyaUhLbTN5X0QxOUdRbjNqemtnUGZqQkdXWmlZRjFOQ1c3Nnd1cnVtQmN2UEVrZDZTRjlJSElBckYwaDNZSi1nRGF6d1JSdXhZUE9OVm12SXpJcExTV3Z5TVZ1VUtib2tLa0xLQmpPZEw2bnowbUs3MGR4TDlGVw?oc=5"
+    },
+    {
+      "title": "Ultimate champions Werro and Tentoglou announced for Madrid",
+      "summary": null,
+      "source": "worldathletics.org",
+      "corroboration": 1,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53TzZMRzZJV1FPVnNfWTdBS0hXekhsM0twbU5HZmdQZkFoZWVXdXpmUEtqbFdienppSHhTcEZWemhhUGlvbjk2T3BsZGNMZUlxSkRfUTdETURleEZLZHZiY3V5QkJhbkZkSkYzUl8yOVpULTM2OG5Z?oc=5"
+    },
+    {
+      "title": "The fraying social contract",
+      "summary": null,
+      "source": "The New Indian Express",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWmtVeHlmek5EMnNUMTZjZ1lmVVhJMm9aUU1zXzhIM19kcGdGM1owMi10WEp6UTAwNkR0dnZuQmt6ZEdNM2V4VVhIOEJyR0VBdUxHNnFPTTh3eTVTaUFPdXRnRGRLeEtGR2xEOEtQRlRtUF9iTHZrblNQSW1YR1ZHUWdmQk45cE3SAZQBQVVfeXFMTXA3Q0VZcjhILUJpQUJGV0lZc3JaZXhFWmROYW90cV96dTF5MnZocGxUSWg5R3dlU2F1dkx1dVdoNko1N1FSdFZ6VGdYZzRaTHFvOUc1bWd1VFNvODE5LVM2UTJZa01OdVpqdENiVnhmMGlSaGZDU1lxb1dtWjZoWXNSenZ3c2J4ak1xZlJIN1Q5RnU4NA?oc=5"
+    },
+    {
+      "title": "Cutting Off the Controllers: India's Next Step in Cyber-Fraud Enforcement",
+      "summary": null,
+      "source": "orfonline.org",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzk4ckxoNWxHUGp0dTVJNHFRN3dqTkZLLWw0QVBZeUhuWFVXMVlxVmUzYnN4OG9vYjRxZEFCX3ZCcG40ZUhhSXR5LXQwTWg0NkFVaTduVmhySzFGOG5sUkY2bTByaExTbU1ZRV9kd3FpcURJVGR6QUZ4TmVMSnNRaFA4bFNUbW9GRTlZUWlmamZnSjUwX0ZCV0VuTTNUS1dTSk9HMFpLeDgwR1dhYkY1aw?oc=5"
+    },
+    {
+      "title": "Viral Video Shows Liquor Bottles In Gujarat's Government Office, Probe Ordered",
+      "summary": null,
+      "source": "NDTV",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaTRNMjJRN3RTTlEydHJCc2ZLMlVXM2VDQkNHTHNoTVBvdjJpbkJXd2tMMkdWNTZqNlVNNEdaZ0hVOU1CN0J3MXltTk5UVXh3N0xvSUI3RTI5SktWR2V2WEFTekJuMEtZWjhiMTNVZXMtcXVJUlJRUUhCZW1aSWlvVUloMWFERzBuOWpWc1hHd0N4bXRZTWlCVnZGN0N1MkdVYV9VZ1NwVTRTZS11Q3h6dlBEbGRCZ0s20gHAAUFVX3lxTE1aRFI5WUVpc1BFeXZmWG8tNnd6emFsTmVQaE9fT2VxU3czc3VhRmZjakF0Sk5uT3BfYkJhY0dBRXQxUGxveE8zenpIMjI0X0RMQjN3cXZpRHFEU2c5YjhuM3pMd0w1bFk5Q1lTNUZqNExKTFhBOVdhcXBuc2ZDemhLaXJnVlNOVURvQnlSb3VieWUtbkhYYV84VkVSV3hRN2tZNW1FNjNKT3dxUllYc0huRDNIaERocmVfNXh3Z1MxUg?oc=5"
+    },
+    {
+      "title": "Deep sea discovery is subject of URI professor’s documentary – Rhody Today",
+      "summary": null,
+      "source": "The University of Rhode Island",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZE1WRlFibGc0MkxIRzYwa3pQcEktRXgxNEhiZDlWdEp5U043OWZuelNyaDZCaEZ0QUNnWUJCenR2cWVxMnFoTWdGOWVYYVNNcWI1UF8zUmI4RGUwaFA1MUFkRS1ZcVNySVZWZnIwbjlpbi1kZjJjYnJfd3pReFpmRmk0WmhHNVRnMmZ3NnI2Q092NlJOcU14Yg?oc=5"
+    }
+  ]
+}

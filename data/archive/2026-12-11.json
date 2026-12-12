@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-11",
+  "label": "ranked",
+  "generatedAt": "2026-12-12T10:05:59.489Z",
+  "window": {
+    "from": "2026-12-10T18:30:00.000Z",
+    "to": "2026-12-11T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "France’s Macron wants an agreement on EU budget before March summit",
+      "summary": null,
+      "source": "ThePrint, Reuters",
+      "corroboration": 3,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVcyWkxxTUVhd0k5dkQ5SlZva0k5S1MzekxwRThHVm00dDlWMnIxQkI2UjBtRGpBTXRmOHRDWlg0cXowbUEyeTdMNFFmbmdoenVZdVBLMFctQmN3T09lWDN2RGRqVXV1bnZGVENkVGlFZkQxVnlRcDFpQmxCOHBiTVMtT19WVE9EX1BrNzh0MUhNZEVkUmhtcm1VazY5Y0M5WURj0gGoAUFVX3lxTE5ER3RZUHVSdE5BUTI0M0ktTWtXS0hxd3BuUkpTMEFoaFdzMWJKWkthbTNNZ2FpaXRzYTdITjJDR1hMSkJLN2xhTFJQUHpFWmN2eGtWRnZhSjN5THdzQnR2ZVlJT2hTMzhVOVBLOE1HZ3VNa1FSNm16NGIwSXh5ZTgxMGxLR0llcVJYbURNdXIwMFhCNTNzUkJEX1ozS3V1MDhZWXpibXlYYg?oc=5"
+    },
+    {
+      "title": "Dark Mode for HN (Request)",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://news.ycombinator.com/item?id=50856923"
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://arxiv.org/abs/2509.24372"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885"
+    },
+    {
+      "title": "South Africa urges G20 nations to challenge its U.S. summit exclusion",
+      "summary": null,
+      "source": "Japan Today, Africanews",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWFZiNXdwaFgtTkJvZHJqN2t5a204RU5CU2d4aDNhVnZNRTd4OHhkazc4UWZCMVVyMnlBR3FLajk2Q0lmb0ZNLXpYTWZNcDJfMzFVWUNiXzBZTXFSYzE4aXY5dGFOMmNNS3N2STY1ZEFhR1p3RHNMOXdZUTJya2Myb3JieDIyUTk4MnJhbDZBWjNubnhLaHRRbGI2a3V2NzhaZEdpVGxNd1I?oc=5"
+    },
+    {
+      "title": "Two UH Scientists Named National Academy of Inventors Fellows",
+      "summary": null,
+      "source": "University of Houston, UC San Diego Today",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY05Ub1NsWmdXa3pzSV9XVEpIWnA3ako3RWJNZzVCNG9JOXVMRjkyMy1TeTZzRUFVVGYwUm05cnd3djlvVlptem93anEtLURTYmx3MUtKX19KLWRjOERWZWJVTzYyUVNMMDBELTRkOUZTekNSQzhwRlhWR2xkV3I2aWFQaw?oc=5"
+    },
+    {
+      "title": "Turning growth into cash: India Inc.'s INR5.6 lakh crore opportunity",
+      "summary": null,
+      "source": "EY",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM3ZxWFMyQXBVcS1BSEFMN3JRS2x0YkNaMmMyNWlpd1FubnNXelViREdMaExZQnFsbHV5ZnJfdHB1Q09DVnEyNUFUX0pvMEhzSkdfRm9idHpFQ05abmF2cjd0QWpEVkpJOWR0QTFoeGpSckluR0pORy1tbHhnZVp2ODAzbFpkZXNULUV2VzFSd1Y0T1ZoRFM3Vi1vZVVHTnVqWHB6OFpGeXlHVEV2b0p0Q3ZGS2JuSlh4TmJrQnMwV1BZOW8xQTdJ?oc=5"
+    },
+    {
+      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+      "summary": null,
+      "source": "The Guardian",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTltOHRWdC10azZpc0hUWTVqR2txQkFpUXY1SlBBMGFFb3pBeHVrdDdMUnM3TWYwWGNIVVI5dXJFRkZxRG43NzdlbU9FSC1udXZhcHZ3VFlZaWNsNXlMaXIxd3Y5UzVsTnJybVFjaDNwcnNaVXZuQkNmdl9DNDZFVVUzOXotRV96TkNfX01oOTNpSWFYbW5LcGZNdUJNb0U?oc=5"
+    },
+    {
+      "title": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival",
+      "summary": null,
+      "source": "Reuters",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDNwLWxtandUVmV4RGJPTTNPb21kRjRmQmxuT2M0aUNFMEN0a3U5LU1LZm5ocVp0Q1NYVUM2ank4cXZDZ1pIZ29EbmNwYWEwMzVjMWwtbnc1ZkZGZUdra19BQ19xV2xOSnVIV2djUUdRSEhXVXJHNW5WNHR3V0ppWnJRQWIyNVl5R0U5Q1hhR3U0TDQ2M2N3UlBUUnlQcy04c2tuTGhJV1FsVGxjZTZCTHNnVjNFT3Vh?oc=5"
+    }
+  ]
+}

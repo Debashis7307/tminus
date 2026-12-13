@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-12",
+  "label": "ranked",
+  "generatedAt": "2026-12-13T07:57:36.838Z",
+  "window": {
+    "from": "2026-12-11T18:30:00.000Z",
+    "to": "2026-12-12T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Trump to host Xi for dinner at end of G20 summit",
+      "summary": null,
+      "source": "NDTV, The Times of India",
+      "corroboration": 6,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5"
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "title": "QEMU is wasting your time",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    },
+    {
+      "title": "G20 leaders meet in Miami as questions mount over global forums' relevance",
+      "summary": null,
+      "source": "Business Standard, AP News",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMUg4eVlUbjRjQnFKM21pLTZmM1VrMlk5SnFsZW8yTU1oZEJMT2x3bTYwM2xGdkkzekdqdU9pZ1RZWFF2R1duZ0dnLV96dnVvZk0zZUZ1bFpGZVdPMzZjNU8xT3ZhUlp3ZjdKVmpyTGEtaFhWMi1aSjRBRHI3TURvV21BeURjcmotbzZGT3d0NXdDc0h0M2NEamtKWUF3bWNmeXBPSU9vRURIZGNWa3R0UGhrNE9IbkQxai1MbFNUbHpxYmRlVWxoaWlTdlM0dlNXcGFnbNIB2gFBVV95cUxOTmxpMkNDM2cwcURzR2VfREFHOVNzbHZmOUpXU2pYU3BRTmQ1OEphWGFPekxWUkRqNkFYdlA2VlJwTTMwODRvT3J1MGtNN0hnaDFBdlh1VnZSSGt5Q0I5UF9jbjRBaC1yRjZpUkVSckpsTjVpTERVY29ta214WEtPSjh3Y0tVZ1RZbUdrNUI2ZUFZZk1pMUxsSjI0c2pqMUp2TmFrQkdNN205UkRWREV2LTFSYWxCS0NDRjVOTTVIdFZBR21kWWVKc25lbmlYb3NOeEtCdlFyZ25JZw?oc=5"
+    },
+    {
+      "title": "India Allows Duty-Free Raw Sugar Imports Until 2027",
+      "summary": null,
+      "source": "The Hindu, Rediff MoneyWiz",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYW1UemlRLWZQQ3U0VE80YjlGbFFodWw0WHUtSVhKUjNXNlBmazEzZkVYcmZ5UThsZXEwLVFtbUUtSG5LeHdtLXl6dWttd1h5T2Z1ckFGT1Q4LXdBeFR2YVhmZEU2eU83RGF3X2llNUtsQnRmV3MxZDdrQ0hmUUJlelUzN2VJVjdtLVM3OUtWNTVheDdvMXNZendLWkF3UzZTY0xvajlB0gGrAUFVX3lxTE1FTGdyYmJDSlRCMkJaZnNOaHNUYWV0RVZXSFpfUk9GUTY1S1libERTZl9HbUE3eWE4cWxBYzFYZ2JTUjZZU3lOWU5kNWlHcEFDVVdubWxhdUZBUjlDVjRxM0FWUEVEZmR4Ul8xdk1fYmUwVHJTYUZWYnJVTTdNYkUtMzd6WkdtVjZ4TzM4Ti1ZN1B1ZXBKeW1jQUdsSEtjeC1Sc21sR0FNNkdqQQ?oc=5"
+    },
+    {
+      "title": "India Contacts Nigerian Government To Trace Breach Of PM Modi's Visa Data",
+      "summary": null,
+      "source": "NDTV, News18",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaTM5VHVoYWRTSFFFcEhBQmkwLUVWTkRpQUxKRUZWeUFtREpMX1FSeFo5VHB0WGFENEJtRXNnXy1nS3Azb0RFM3dVdldqNFhXTmxNejJ2WUQwSDEwZHQ5NmI1RUxhbWdya19OQUxnaUNlckYzbHpuS2hPdUxYNzBUb0JXc0M2RVlBUEI0X21TM2F4Q2RHMHFlUm5fYmRSTGxyU3NGRU8yR19JZlRLMTFlQXg4N2JNZ9IBuwFBVV95cUxNVzJYaUV2NWtVS3psQ1VYM3pkQzBzOGw2Tmhmb0JuWnVqUFN3RXZJVExTYW9Rb2pWalQxNGl3T1hNMzhyd2NfblpPaHJnTGFBS2FHa3dud2ZUcTZuMzQwNXNQLWRYcDJGOFNzTVdMNjRhTkJ4VnBUZW1VMVZFZmlnM1pKS2tPYXBkdDFNdjVqa2NRWGN5MWtFSWtsUVY2czUybHdVczdkbkh0enRmV0FHNjdnSzJ2b25uTHk4?oc=5"
+    },
+    {
+      "title": "Inauguration of NSF-DOE Vera C. Rubin Observatory in Chile",
+      "summary": null,
+      "source": "AURA Astronomy, NOIRLab",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzVhRlVkVElhY3RJOVNjNDhNRk5tbHJqRF9ENzdjd1NYaW01UGwxSjgwaFhwYkgyZmE0QVBiY0J3UFoxMTNPYWRsTEMtcmhDbndDb29vckZROXp4TDBSdk5Tcjd2S3hJU0dxelBHZDYydmtxZ2ZkcVJ0T1dOY3NDajQwYmxFRWNvZkxlVnVlZFVYbkhLTnk4NmFlRkFOc09VTFJ6ZVF2Vkc?oc=5"
+    },
+    {
+      "title": "India's Defence Strength Powering National Security through Self-Reliance",
+      "summary": null,
+      "source": "Press Information Bureau",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5"
+    }
+  ]
+}

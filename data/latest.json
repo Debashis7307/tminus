@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "label": "ranked",
-  "generatedAt": "2026-12-12T10:05:59.489Z",
+  "generatedAt": "2026-12-13T07:57:36.838Z",
   "window": {
-    "from": "2026-12-10T18:30:00.000Z",
-    "to": "2026-12-11T18:30:00.000Z"
+    "from": "2026-12-11T18:30:00.000Z",
+    "to": "2026-12-12T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "France’s Macron wants an agreement on EU budget before March summit",
+      "title": "Trump to host Xi for dinner at end of G20 summit",
       "summary": null,
-      "source": "ThePrint, Reuters",
-      "corroboration": 3,
+      "source": "NDTV, The Times of India",
+      "corroboration": 6,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVcyWkxxTUVhd0k5dkQ5SlZva0k5S1MzekxwRThHVm00dDlWMnIxQkI2UjBtRGpBTXRmOHRDWlg0cXowbUEyeTdMNFFmbmdoenVZdVBLMFctQmN3T09lWDN2RGRqVXV1bnZGVENkVGlFZkQxVnlRcDFpQmxCOHBiTVMtT19WVE9EX1BrNzh0MUhNZEVkUmhtcm1VazY5Y0M5WURj0gGoAUFVX3lxTE5ER3RZUHVSdE5BUTI0M0ktTWtXS0hxd3BuUkpTMEFoaFdzMWJKWkthbTNNZ2FpaXRzYTdITjJDR1hMSkJLN2xhTFJQUHpFWmN2eGtWRnZhSjN5THdzQnR2ZVlJT2hTMzhVOVBLOE1HZ3VNa1FSNm16NGIwSXh5ZTgxMGxLR0llcVJYbURNdXIwMFhCNTNzUkJEX1ozS3V1MDhZWXpibXlYYg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5"
     },
     {
-      "title": "Dark Mode for HN (Request)",
+      "title": "The abc conjecture [pdf]",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://news.ycombinator.com/item?id=50856923"
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
     },
     {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "title": "QEMU is wasting your time",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/"
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
     },
     {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "title": "Search smuggling: AI rigs its research to prove its point",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://arxiv.org/abs/2509.24372"
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
     },
     {
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885"
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
     },
     {
-      "title": "South Africa urges G20 nations to challenge its U.S. summit exclusion",
+      "title": "G20 leaders meet in Miami as questions mount over global forums' relevance",
       "summary": null,
-      "source": "Japan Today, Africanews",
+      "source": "Business Standard, AP News",
       "corroboration": 2,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWFZiNXdwaFgtTkJvZHJqN2t5a204RU5CU2d4aDNhVnZNRTd4OHhkazc4UWZCMVVyMnlBR3FLajk2Q0lmb0ZNLXpYTWZNcDJfMzFVWUNiXzBZTXFSYzE4aXY5dGFOMmNNS3N2STY1ZEFhR1p3RHNMOXdZUTJya2Myb3JieDIyUTk4MnJhbDZBWjNubnhLaHRRbGI2a3V2NzhaZEdpVGxNd1I?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMUg4eVlUbjRjQnFKM21pLTZmM1VrMlk5SnFsZW8yTU1oZEJMT2x3bTYwM2xGdkkzekdqdU9pZ1RZWFF2R1duZ0dnLV96dnVvZk0zZUZ1bFpGZVdPMzZjNU8xT3ZhUlp3ZjdKVmpyTGEtaFhWMi1aSjRBRHI3TURvV21BeURjcmotbzZGT3d0NXdDc0h0M2NEamtKWUF3bWNmeXBPSU9vRURIZGNWa3R0UGhrNE9IbkQxai1MbFNUbHpxYmRlVWxoaWlTdlM0dlNXcGFnbNIB2gFBVV95cUxOTmxpMkNDM2cwcURzR2VfREFHOVNzbHZmOUpXU2pYU3BRTmQ1OEphWGFPekxWUkRqNkFYdlA2VlJwTTMwODRvT3J1MGtNN0hnaDFBdlh1VnZSSGt5Q0I5UF9jbjRBaC1yRjZpUkVSckpsTjVpTERVY29ta214WEtPSjh3Y0tVZ1RZbUdrNUI2ZUFZZk1pMUxsSjI0c2pqMUp2TmFrQkdNN205UkRWREV2LTFSYWxCS0NDRjVOTTVIdFZBR21kWWVKc25lbmlYb3NOeEtCdlFyZ25JZw?oc=5"
     },
     {
-      "title": "Two UH Scientists Named National Academy of Inventors Fellows",
+      "title": "India Allows Duty-Free Raw Sugar Imports Until 2027",
       "summary": null,
-      "source": "University of Houston, UC San Diego Today",
+      "source": "The Hindu, Rediff MoneyWiz",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYW1UemlRLWZQQ3U0VE80YjlGbFFodWw0WHUtSVhKUjNXNlBmazEzZkVYcmZ5UThsZXEwLVFtbUUtSG5LeHdtLXl6dWttd1h5T2Z1ckFGT1Q4LXdBeFR2YVhmZEU2eU83RGF3X2llNUtsQnRmV3MxZDdrQ0hmUUJlelUzN2VJVjdtLVM3OUtWNTVheDdvMXNZendLWkF3UzZTY0xvajlB0gGrAUFVX3lxTE1FTGdyYmJDSlRCMkJaZnNOaHNUYWV0RVZXSFpfUk9GUTY1S1libERTZl9HbUE3eWE4cWxBYzFYZ2JTUjZZU3lOWU5kNWlHcEFDVVdubWxhdUZBUjlDVjRxM0FWUEVEZmR4Ul8xdk1fYmUwVHJTYUZWYnJVTTdNYkUtMzd6WkdtVjZ4TzM4Ti1ZN1B1ZXBKeW1jQUdsSEtjeC1Sc21sR0FNNkdqQQ?oc=5"
+    },
+    {
+      "title": "India Contacts Nigerian Government To Trace Breach Of PM Modi's Visa Data",
+      "summary": null,
+      "source": "NDTV, News18",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaTM5VHVoYWRTSFFFcEhBQmkwLUVWTkRpQUxKRUZWeUFtREpMX1FSeFo5VHB0WGFENEJtRXNnXy1nS3Azb0RFM3dVdldqNFhXTmxNejJ2WUQwSDEwZHQ5NmI1RUxhbWdya19OQUxnaUNlckYzbHpuS2hPdUxYNzBUb0JXc0M2RVlBUEI0X21TM2F4Q2RHMHFlUm5fYmRSTGxyU3NGRU8yR19JZlRLMTFlQXg4N2JNZ9IBuwFBVV95cUxNVzJYaUV2NWtVS3psQ1VYM3pkQzBzOGw2Tmhmb0JuWnVqUFN3RXZJVExTYW9Rb2pWalQxNGl3T1hNMzhyd2NfblpPaHJnTGFBS2FHa3dud2ZUcTZuMzQwNXNQLWRYcDJGOFNzTVdMNjRhTkJ4VnBUZW1VMVZFZmlnM1pKS2tPYXBkdDFNdjVqa2NRWGN5MWtFSWtsUVY2czUybHdVczdkbkh0enRmV0FHNjdnSzJ2b25uTHk4?oc=5"
+    },
+    {
+      "title": "Inauguration of NSF-DOE Vera C. Rubin Observatory in Chile",
+      "summary": null,
+      "source": "AURA Astronomy, NOIRLab",
       "corroboration": 2,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY05Ub1NsWmdXa3pzSV9XVEpIWnA3ako3RWJNZzVCNG9JOXVMRjkyMy1TeTZzRUFVVGYwUm05cnd3djlvVlptem93anEtLURTYmx3MUtKX19KLWRjOERWZWJVTzYyUVNMMDBELTRkOUZTekNSQzhwRlhWR2xkV3I2aWFQaw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzVhRlVkVElhY3RJOVNjNDhNRk5tbHJqRF9ENzdjd1NYaW01UGwxSjgwaFhwYkgyZmE0QVBiY0J3UFoxMTNPYWRsTEMtcmhDbndDb29vckZROXp4TDBSdk5Tcjd2S3hJU0dxelBHZDYydmtxZ2ZkcVJ0T1dOY3NDajQwYmxFRWNvZkxlVnVlZFVYbkhLTnk4NmFlRkFOc09VTFJ6ZVF2Vkc?oc=5"
     },
     {
-      "title": "Turning growth into cash: India Inc.'s INR5.6 lakh crore opportunity",
+      "title": "India's Defence Strength Powering National Security through Self-Reliance",
       "summary": null,
-      "source": "EY",
+      "source": "Press Information Bureau",
       "corroboration": 1,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM3ZxWFMyQXBVcS1BSEFMN3JRS2x0YkNaMmMyNWlpd1FubnNXelViREdMaExZQnFsbHV5ZnJfdHB1Q09DVnEyNUFUX0pvMEhzSkdfRm9idHpFQ05abmF2cjd0QWpEVkpJOWR0QTFoeGpSckluR0pORy1tbHhnZVp2ODAzbFpkZXNULUV2VzFSd1Y0T1ZoRFM3Vi1vZVVHTnVqWHB6OFpGeXlHVEV2b0p0Q3ZGS2JuSlh4TmJrQnMwV1BZOW8xQTdJ?oc=5"
-    },
-    {
-      "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-      "summary": null,
-      "source": "The Guardian",
-      "corroboration": 1,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTltOHRWdC10azZpc0hUWTVqR2txQkFpUXY1SlBBMGFFb3pBeHVrdDdMUnM3TWYwWGNIVVI5dXJFRkZxRG43NzdlbU9FSC1udXZhcHZ3VFlZaWNsNXlMaXIxd3Y5UzVsTnJybVFjaDNwcnNaVXZuQkNmdl9DNDZFVVUzOXotRV96TkNfX01oOTNpSWFYbW5LcGZNdUJNb0U?oc=5"
-    },
-    {
-      "title": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival",
-      "summary": null,
-      "source": "Reuters",
-      "corroboration": 1,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDNwLWxtandUVmV4RGJPTTNPb21kRjRmQmxuT2M0aUNFMEN0a3U5LU1LZm5ocVp0Q1NYVUM2ank4cXZDZ1pIZ29EbmNwYWEwMzVjMWwtbnc1ZkZGZUdra19BQ19xV2xOSnVIV2djUUdRSEhXVXJHNW5WNHR3V0ppWnJRQWIyNVl5R0U5Q1hhR3U0TDQ2M2N3UlBUUnlQcy04c2tuTGhJV1FsVGxjZTZCTHNnVjNFT3Vh?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5"
     }
   ]
 }

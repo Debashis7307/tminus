@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "label": "ranked",
-  "generatedAt": "2026-12-13T07:57:36.838Z",
+  "generatedAt": "2026-12-14T08:34:56.386Z",
   "window": {
-    "from": "2026-12-11T18:30:00.000Z",
-    "to": "2026-12-12T18:30:00.000Z"
+    "from": "2026-12-12T18:30:00.000Z",
+    "to": "2026-12-13T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "Trump to host Xi for dinner at end of G20 summit",
+      "title": "OpenAI reportedly sees major revenue slowdown",
       "summary": null,
-      "source": "NDTV, The Times of India",
-      "corroboration": 6,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5"
+      "source": "unknown, Hacker News",
+      "corroboration": 2,
+      "category": "tech",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
     },
     {
-      "title": "The abc conjecture [pdf]",
+      "title": "Rust Needs to Decentralize",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+      "url": "https://jyn.dev/rust-needs-to-decentralize/"
     },
     {
-      "title": "QEMU is wasting your time",
-      "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "tech",
-      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time"
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
     },
     {
-      "title": "G20 leaders meet in Miami as questions mount over global forums' relevance",
+      "title": "A River Treaty Drowned In India-Bangladesh Mistrust",
       "summary": null,
-      "source": "Business Standard, AP News",
+      "source": "The Asian Age, Deccan Chronicle",
       "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjhnYnhucmR0azFCZDQ0M2p6bjIwUERYd1pMZ1E3MVpmUDJQaTBaQmtRcVVsOTMyZFBQMFB6cGYxV2xtek1uVERPOXNjeGdWWVdVXzZHSHY2bU9HNkUzSmVJZ3l1R0FrTGhnbUdPbG9iaW9qVGE5UjBKYnI0MGduTFF4Rml4dlRlakQzVGdOeTcyZG8zTy1mZU5SOVllSnB1Zk51TTBld1ZiQ21Id2lWUW1NdEjSAbQBQVVfeXFMTnI4Z2J4bnJkdGsxQmQ0NDNqem4yMFBEWHdaTGdRNzFaZlAyUGkwWkJrUXFVbDkzMmRQUDBQenBmMVdsbXpNblRETzlzY3hnVllXVV82R0h2Nm1PRzZFM0plSWd5dUdBa0xoZ21HT2xvYmlvalRhOVIwSmJyNDBnbkxReEZpeHZUZWpEM1RnTnk3MmRvM08tZmVOUjlZZUpwdWZOdU0wZXdWYkNtSHdpVlFtTXRI?oc=5"
+    },
+    {
+      "title": "India Launches National Military Drone Technology Hub at IIT Kanpur",
+      "summary": null,
+      "source": "OpenGov Asia, India Today",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVhvQUdnT1JVWTVwV3ZxaXFETHRkODRsU1VVQTRmQ1M5VFp3Q2FzQzllMjV5azkwTjZxdWZWS1dVb3ItYWw1dnJBZzc5bUY4T0g4eFJhVk55YzNjLV9iTjBrY2RETUVMNDF0UXF1ZlFXaUo1bTBGSnByMDFmdWVNMXZVQ1VTdjFYTnlpMTY5SFUtc2t6NEtJ?oc=5"
+    },
+    {
+      "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+      "summary": null,
+      "source": "The New York Times",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3Q0SXJ4NEJDRUVyX3lBNS0zSUQ5MDhjOW53REhxajFoZXhQVjAySEpYMkRMTndQVUVxT29GTnI1TXV1ekpaTV90N01mamNGdnZxcG5Kb0ZBUU1UaG9uQ1M0QXFyeV9CVGZCWmpyZ1dfUXJScUpPV2xPQTBKM1dlMXhsUkdPWDNHMi1JWUdWWQ?oc=5"
+    },
+    {
+      "title": "PM Modi in US for G20 Summit: From trade deal to Donald Trump meeting - what's on agenda",
+      "summary": null,
+      "source": "The Times of India",
+      "corroboration": 1,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMUg4eVlUbjRjQnFKM21pLTZmM1VrMlk5SnFsZW8yTU1oZEJMT2x3bTYwM2xGdkkzekdqdU9pZ1RZWFF2R1duZ0dnLV96dnVvZk0zZUZ1bFpGZVdPMzZjNU8xT3ZhUlp3ZjdKVmpyTGEtaFhWMi1aSjRBRHI3TURvV21BeURjcmotbzZGT3d0NXdDc0h0M2NEamtKWUF3bWNmeXBPSU9vRURIZGNWa3R0UGhrNE9IbkQxai1MbFNUbHpxYmRlVWxoaWlTdlM0dlNXcGFnbNIB2gFBVV95cUxOTmxpMkNDM2cwcURzR2VfREFHOVNzbHZmOUpXU2pYU3BRTmQ1OEphWGFPekxWUkRqNkFYdlA2VlJwTTMwODRvT3J1MGtNN0hnaDFBdlh1VnZSSGt5Q0I5UF9jbjRBaC1yRjZpUkVSckpsTjVpTERVY29ta214WEtPSjh3Y0tVZ1RZbUdrNUI2ZUFZZk1pMUxsSjI0c2pqMUp2TmFrQkdNN205UkRWREV2LTFSYWxCS0NDRjVOTTVIdFZBR21kWWVKc25lbmlYb3NOeEtCdlFyZ25JZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeTN5bUVjelByV05USFcwaEIzWmZycWJWMmpBaDFVclVMOW85R2JZVUdhczN2bnFxc2FPV1U2M1Rfb1draG43dGpSWE5wR25DNldGcEtDVVVhcnUyQ1RzT3FidC1mNXJQM09xVkJveFdGR0ozckI1VWlaSzlHeHkxUkhGYzFkTEVpdWotM0JDcEpqdnRZSEt0M1ViZVZ3VEdZMHVkTi1vYnRXSHJhZVhPVzZIRTIyNTJic1lud2dSVUpIcEl4eEJRLWVoVnIzRVE3NDNldFJPVURldzhCSXc5U2hxRnQ0MTVfRTdHLWpRONIB9AFBVV95cUxOaHQzNFVmcHZfT0dQbGNFMTQ5bGp4TTR6Z0ZDWjdULUJwMDMyX2hWbXAxVkhiLXg2ZGFIMWtSZnhZYWFPczBsTElhT0p6ZlN0X1FqdDhHM2JPcUpmeTdWOE5peXhhcmlyVC13cjFRbE8tdlFkZ0FsRWQ5cGZfSjRqQXVoMmRXd0hVdEZsMlBzY2MxUDdUOHQ4TjhnM0lhaDNKbzE2UGIwX0M1dmkxbkVIc0RnR1FrMlphTzAzUlVKUEtkNk4tQ3ZjWDduejljRUNYVTl4bnJuQTgwUkQ3R2RMLWRZRzlmZkctLWVnSUtVTS0tV19D?oc=5"
     },
     {
-      "title": "India Allows Duty-Free Raw Sugar Imports Until 2027",
+      "title": "Xi arrives in Miami for G20 Summit",
       "summary": null,
-      "source": "The Hindu, Rediff MoneyWiz",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYW1UemlRLWZQQ3U0VE80YjlGbFFodWw0WHUtSVhKUjNXNlBmazEzZkVYcmZ5UThsZXEwLVFtbUUtSG5LeHdtLXl6dWttd1h5T2Z1ckFGT1Q4LXdBeFR2YVhmZEU2eU83RGF3X2llNUtsQnRmV3MxZDdrQ0hmUUJlelUzN2VJVjdtLVM3OUtWNTVheDdvMXNZendLWkF3UzZTY0xvajlB0gGrAUFVX3lxTE1FTGdyYmJDSlRCMkJaZnNOaHNUYWV0RVZXSFpfUk9GUTY1S1libERTZl9HbUE3eWE4cWxBYzFYZ2JTUjZZU3lOWU5kNWlHcEFDVVdubWxhdUZBUjlDVjRxM0FWUEVEZmR4Ul8xdk1fYmUwVHJTYUZWYnJVTTdNYkUtMzd6WkdtVjZ4TzM4Ti1ZN1B1ZXBKeW1jQUdsSEtjeC1Sc21sR0FNNkdqQQ?oc=5"
+      "source": "China Daily",
+      "corroboration": 1,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1na3k5VEFjTEFTanNWV016X0JCU0I3XzB0RzJNdFNLMWFqYVNXLUVFMU5VU25rNXFCZm9wbWRvWTVKMW5nZjhQZ3JqemYtd0Q3N3VDYzUtWU82aE9rSDFIa1dBNGFFdGxjelB4WWJxVGVnTEFKMXE1VV8wSFdqQQ?oc=5"
     },
     {
-      "title": "India Contacts Nigerian Government To Trace Breach Of PM Modi's Visa Data",
+      "title": "Research universities for the future",
       "summary": null,
-      "source": "NDTV, News18",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaTM5VHVoYWRTSFFFcEhBQmkwLUVWTkRpQUxKRUZWeUFtREpMX1FSeFo5VHB0WGFENEJtRXNnXy1nS3Azb0RFM3dVdldqNFhXTmxNejJ2WUQwSDEwZHQ5NmI1RUxhbWdya19OQUxnaUNlckYzbHpuS2hPdUxYNzBUb0JXc0M2RVlBUEI0X21TM2F4Q2RHMHFlUm5fYmRSTGxyU3NGRU8yR19JZlRLMTFlQXg4N2JNZ9IBuwFBVV95cUxNVzJYaUV2NWtVS3psQ1VYM3pkQzBzOGw2Tmhmb0JuWnVqUFN3RXZJVExTYW9Rb2pWalQxNGl3T1hNMzhyd2NfblpPaHJnTGFBS2FHa3dud2ZUcTZuMzQwNXNQLWRYcDJGOFNzTVdMNjRhTkJ4VnBUZW1VMVZFZmlnM1pKS2tPYXBkdDFNdjVqa2NRWGN5MWtFSWtsUVY2czUybHdVczdkbkh0enRmV0FHNjdnSzJ2b25uTHk4?oc=5"
-    },
-    {
-      "title": "Inauguration of NSF-DOE Vera C. Rubin Observatory in Chile",
-      "summary": null,
-      "source": "AURA Astronomy, NOIRLab",
-      "corroboration": 2,
+      "source": "The Hindu",
+      "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzVhRlVkVElhY3RJOVNjNDhNRk5tbHJqRF9ENzdjd1NYaW01UGwxSjgwaFhwYkgyZmE0QVBiY0J3UFoxMTNPYWRsTEMtcmhDbndDb29vckZROXp4TDBSdk5Tcjd2S3hJU0dxelBHZDYydmtxZ2ZkcVJ0T1dOY3NDajQwYmxFRWNvZkxlVnVlZFVYbkhLTnk4NmFlRkFOc09VTFJ6ZVF2Vkc?oc=5"
-    },
-    {
-      "title": "India's Defence Strength Powering National Security through Self-Reliance",
-      "summary": null,
-      "source": "Press Information Bureau",
-      "corroboration": 1,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pSFAtcXlILUJRaHdoSUwtVloydmVja21qQ3FlYVgzV3lrWHNYMjhYcjFtcEg0VTJRS3ZnTkt0c0g2cnRmTS1BR09RWWdOTTJ4dWs4ZHJfU0JtMnVJS0kyb0tuVVplRUNLc3Z6MUh1TXFCWTJ2dTNV?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSHQ0QjMxRFNwS1Z6cGtUWjExZHYxVmM1V1YxOWdiS3h5Qzg2dGd0bTF5UHNaMmdDQ2FTM0pIYkFfQXhGODA5M0JyeTlHR09PSUowZFZXZVlNTVhLTE9pWHJDdnNDU1NQem5zMFBUaWdycjRMMHNUV3BiVTB6RkpjVFI4NDFFbndudllNRTVlcUs0U3NTX0RtdkZjY9IBogFBVV95cUxQOVJKdzlMbzJJSTIxa1pqYVVMOWpGanQzWkxDallxUGp4RmJENk1ZT1oxZ1NvUTUxMnV4OTdaMjFLWWhTSzlaR01oa2ZaeHFzWU56eFFqRi1fckxFdHJFQnhhUkJESmFVbHJ3SHVrUzd4QWo0SlJ1M19LZThfS0NKT01PNmtZbXRJenJmSGRGTF9uWWNiNVQ2SThJTkRwbllnSXc?oc=5"
     }
   ]
 }

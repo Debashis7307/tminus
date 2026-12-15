@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "label": "ranked",
-  "generatedAt": "2026-12-14T08:34:56.386Z",
+  "generatedAt": "2026-12-15T14:39:32.732Z",
   "window": {
-    "from": "2026-12-12T18:30:00.000Z",
-    "to": "2026-12-13T18:30:00.000Z"
+    "from": "2026-12-13T18:30:00.000Z",
+    "to": "2026-12-14T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": null,
-      "source": "unknown, Hacker News",
-      "corroboration": 2,
-      "category": "tech",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-    },
-    {
-      "title": "Rust Needs to Decentralize",
+      "title": "Permission received from Arm to keep running this site",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/"
+      "url": "https://arm.jonpalmisc.com/?date=20261214"
     },
     {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+      "url": "https://twitter.com/paulg/status/2132515722815316160"
     },
     {
-      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/"
+    },
+    {
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
+    },
+    {
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://github.com/gradiated/grad"
+    },
+    {
+      "title": "Gemini Agent",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+      "url": "https://gemini.google/overview/agent/"
     },
     {
-      "title": "A River Treaty Drowned In India-Bangladesh Mistrust",
+      "title": "PM Modi's 3 Proposals At G20 Summit, And New GDP Definition",
       "summary": null,
-      "source": "The Asian Age, Deccan Chronicle",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjhnYnhucmR0azFCZDQ0M2p6bjIwUERYd1pMZ1E3MVpmUDJQaTBaQmtRcVVsOTMyZFBQMFB6cGYxV2xtek1uVERPOXNjeGdWWVdVXzZHSHY2bU9HNkUzSmVJZ3l1R0FrTGhnbUdPbG9iaW9qVGE5UjBKYnI0MGduTFF4Rml4dlRlakQzVGdOeTcyZG8zTy1mZU5SOVllSnB1Zk51TTBld1ZiQ21Id2lWUW1NdEjSAbQBQVVfeXFMTnI4Z2J4bnJkdGsxQmQ0NDNqem4yMFBEWHdaTGdRNzFaZlAyUGkwWkJrUXFVbDkzMmRQUDBQenBmMVdsbXpNblRETzlzY3hnVllXVV82R0h2Nm1PRzZFM0plSWd5dUdBa0xoZ21HT2xvYmlvalRhOVIwSmJyNDBnbkxReEZpeHZUZWpEM1RnTnk3MmRvM08tZmVOUjlZZUpwdWZOdU0wZXdWYkNtSHdpVlFtTXRI?oc=5"
-    },
-    {
-      "title": "India Launches National Military Drone Technology Hub at IIT Kanpur",
-      "summary": null,
-      "source": "OpenGov Asia, India Today",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVhvQUdnT1JVWTVwV3ZxaXFETHRkODRsU1VVQTRmQ1M5VFp3Q2FzQzllMjV5azkwTjZxdWZWS1dVb3ItYWw1dnJBZzc5bUY4T0g4eFJhVk55YzNjLV9iTjBrY2RETUVMNDF0UXF1ZlFXaUo1bTBGSnByMDFmdWVNMXZVQ1VTdjFYTnlpMTY5SFUtc2t6NEtJ?oc=5"
-    },
-    {
-      "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
-      "summary": null,
-      "source": "The New York Times",
-      "corroboration": 1,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3Q0SXJ4NEJDRUVyX3lBNS0zSUQ5MDhjOW53REhxajFoZXhQVjAySEpYMkRMTndQVUVxT29GTnI1TXV1ekpaTV90N01mamNGdnZxcG5Kb0ZBUU1UaG9uQ1M0QXFyeV9CVGZCWmpyZ1dfUXJScUpPV2xPQTBKM1dlMXhsUkdPWDNHMi1JWUdWWQ?oc=5"
-    },
-    {
-      "title": "PM Modi in US for G20 Summit: From trade deal to Donald Trump meeting - what's on agenda",
-      "summary": null,
-      "source": "The Times of India",
+      "source": "NDTV",
       "corroboration": 1,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeTN5bUVjelByV05USFcwaEIzWmZycWJWMmpBaDFVclVMOW85R2JZVUdhczN2bnFxc2FPV1U2M1Rfb1draG43dGpSWE5wR25DNldGcEtDVVVhcnUyQ1RzT3FidC1mNXJQM09xVkJveFdGR0ozckI1VWlaSzlHeHkxUkhGYzFkTEVpdWotM0JDcEpqdnRZSEt0M1ViZVZ3VEdZMHVkTi1vYnRXSHJhZVhPVzZIRTIyNTJic1lud2dSVUpIcEl4eEJRLWVoVnIzRVE3NDNldFJPVURldzhCSXc5U2hxRnQ0MTVfRTdHLWpRONIB9AFBVV95cUxOaHQzNFVmcHZfT0dQbGNFMTQ5bGp4TTR6Z0ZDWjdULUJwMDMyX2hWbXAxVkhiLXg2ZGFIMWtSZnhZYWFPczBsTElhT0p6ZlN0X1FqdDhHM2JPcUpmeTdWOE5peXhhcmlyVC13cjFRbE8tdlFkZ0FsRWQ5cGZfSjRqQXVoMmRXd0hVdEZsMlBzY2MxUDdUOHQ4TjhnM0lhaDNKbzE2UGIwX0M1dmkxbkVIc0RnR1FrMlphTzAzUlVKUEtkNk4tQ3ZjWDduejljRUNYVTl4bnJuQTgwUkQ3R2RMLWRZRzlmZkctLWVnSUtVTS0tV19D?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0Qyd1JQejlabDZ1VnBpYmdqMFhKYmJGWDhyNGpwUEFlaUhxVVJueUgzV2FPSWdVcXpSdU03V1VDR3dBVHd5M0pNazk5dkt4RHFjQWZtMmVhU25EME5rUkx0YlpxTHBURzBZN3dkSXFmaDd6c1FOekNmZUhScGFQcGtlMkdWUnhvdkpfN1BCLVVkb3ZpeTh3QWEyXzRZQXMxX1ZGX2Y4c2hvYnpyS3dWcm55WnlDQ2xqaE5NOHpiSVlwUdIBygFBVV95cUxORkh3TndKQ3NzaG1uU09lNzhMV2JET2UyNnJaTDhaS19MNlRaTTR0eHU0WEFodWtITkJkUHlrWjNLRUxiZVJFbDM3SXlNMDhwU0RPaE1CdGNRNUZjSkRrZXIybzFrbGc3TWNPMFQycVZScmxUWlh1MHd3TkxTNzZIV0k4czF2aGRqNVNuNmowUkEyQjlCczhzQTQ4UlpaTW4yeTBnVm96SFlXclJ3QzNjaGxLbjdsODFFV0RTNk00TnBzTVotWkFLN3F3?oc=5"
     },
     {
-      "title": "Xi arrives in Miami for G20 Summit",
+      "title": "Nigeria is world's second deadliest country after Ukraine - Acled report",
       "summary": null,
-      "source": "China Daily",
+      "source": "BBC",
       "corroboration": 1,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1na3k5VEFjTEFTanNWV016X0JCU0I3XzB0RzJNdFNLMWFqYVNXLUVFMU5VU25rNXFCZm9wbWRvWTVKMW5nZjhQZ3JqemYtd0Q3N3VDYzUtWU82aE9rSDFIa1dBNGFFdGxjelB4WWJxVGVnTEFKMXE1VV8wSFdqQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RT2laYUxlRk5xN1ZvWEtGTE94TzV2UWNNXzNyb2c3ZWdxbEpWOW9jMTlfVmhvMzlsaDZiSWFzUTFicERtN2xxNEFDLTZiSGpxblhnWl9HdDJlckE?oc=5"
     },
     {
-      "title": "Research universities for the future",
+      "title": "India's Higher Education Sector",
       "summary": null,
-      "source": "The Hindu",
+      "source": "Press Information Bureau",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zT2k5SnVMWTlSbDlrdklkRU1jeWoySzA3eElCS3A4VlZyenZtRW5GNGsxTWVVcUNQaG5xZ3RPckNWd29tQUxDWTd0aW53U291SzR0a2hMeHIydFZvY3lHWW0ydXBwMmFnekdFN0FydmhqNzRNTXcw?oc=5"
+    },
+    {
+      "title": "Beyond Scientific Discovery: Why Transparency and Data Integrity Matter in the Growing Biotechnology Industry",
+      "summary": null,
+      "source": "NewsBlaze News",
       "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSHQ0QjMxRFNwS1Z6cGtUWjExZHYxVmM1V1YxOWdiS3h5Qzg2dGd0bTF5UHNaMmdDQ2FTM0pIYkFfQXhGODA5M0JyeTlHR09PSUowZFZXZVlNTVhLTE9pWHJDdnNDU1NQem5zMFBUaWdycjRMMHNUV3BiVTB6RkpjVFI4NDFFbndudllNRTVlcUs0U3NTX0RtdkZjY9IBogFBVV95cUxQOVJKdzlMbzJJSTIxa1pqYVVMOWpGanQzWkxDallxUGp4RmJENk1ZT1oxZ1NvUTUxMnV4OTdaMjFLWWhTSzlaR01oa2ZaeHFzWU56eFFqRi1fckxFdHJFQnhhUkJESmFVbHJ3SHVrUzd4QWo0SlJ1M19LZThfS0NKT01PNmtZbXRJenJmSGRGTF9uWWNiNVQ2SThJTkRwbllnSXc?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY3lwRVRIdFk5eXF3SVhyS1Z0SG54NzdmMGtPeDBnQ01PWHVjUEJicXZDajNWa0hKcF9QQ0txMlVTUERodm5HNmtHcDBzN2hJWjRmeDhNUmtuc0JzZUF3ZFpRSUFDbkttLXJsNVViaS1WdTI4NzVjb0kzYkFCdkxnc1pCQi1taFB6T3c1VkVuakFiTFJVcG9XTTZiN2xoRHcxTDRGUDRPZjZxSGhRaVZNTG9SSzlnSkE0d3lpZ2xNdlN5OEdodzNwV004dGE?oc=5"
     }
   ]
 }

@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "label": "ranked",
-  "generatedAt": "2026-12-15T14:39:32.732Z",
+  "generatedAt": "2026-12-16T08:55:28.145Z",
   "window": {
-    "from": "2026-12-13T18:30:00.000Z",
-    "to": "2026-12-14T18:30:00.000Z"
+    "from": "2026-12-14T18:30:00.000Z",
+    "to": "2026-12-15T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "Permission received from Arm to keep running this site",
+      "title": "Dubai Attracts 16 Unicorns With Combined Valuation Of $66.6B",
       "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
+      "source": "The Malaysian Reserve, Forbes Middle East",
+      "corroboration": 3,
       "category": "tech",
-      "url": "https://arm.jonpalmisc.com/?date=20261214"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHFmNTdBQ0hwektabVVIVFpqWEtkZldwRXAtb3UyMHFIOUltQ1hHaEpqX0U3NkZlZ3Jwal92WGFVTi1LdVk2ZnhNVGRGLXhuaW1YUUNZUE0xS283MDBMdXpXNGFaQ0E5WXM5SDRvWkZENTNteFYwdkNMeHlJN2t0RVlUYWliR1U4eHZmbHZERDV4akY0LWszNzNOYUZaa1kzcE5pYkVGMlRlalEySUJv?oc=5"
     },
     {
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "title": "FreeFly raises $2.2 mn pre-seed funding led by OTP Ventures, Centre Court Capital",
+      "summary": null,
+      "source": "ET Entrepreneur, Indian Startup Times",
+      "corroboration": 3,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTRHZlpyQmQ5bU1DWGdPSy16VkptczdqV09PSWFzcVhiQThReXRJcFJaVUhKcVozeF9MSHhzZmt1SlB0cS15Z18zZ3VoTWpDakt3YkFCcGtjcnZoQ2pXS1d4NHdxNFM2UVZiYWNLaFFnejlCckt5WnR0UGFfNkxDQV81bkFvQldLakpqQm1HaU43SnExN0RKdDVQVGhqemFJcFFuZ1FHN09xWFZpVzdnYXJENHJtV19LdlNhVFFlc0RKT0RvQy11b3hfcldwWXo5NGtfTFZyemk1NThSenRmV3hvLXAzNk3SAewBQVVfeXFMTTRvNGRKQk03ZzNlLXJBZHE3T01UOGE1bzh6Y3RtckstcXBRLVdld3E2Ym1QZHRBMWxzVGNzV01SbHlnb1dWdUZtN1VxenFXS2dYalFXTkJEeWwySWQ1RVowTHI0UHBfbkNaRnk0VG40X1FjdWlleUo0M055WTR4Y0xoN3pnRUdzelBQMndjOUV4LXo0dlAtSU16Ny14N2FCRW9kV1p3SDJobGxrdm5HUjYwMU1IbGs5M2tQNDduX1J6bUVCbTFBbm50TXVleVgzNXBRakk5ei02MEhydVQ5cVdlRGRLeWlWNFlSMEQ?oc=5"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://twitter.com/paulg/status/2132515722815316160"
+      "url": "https://jo3-l.dev/posts/chonky-sdk/"
     },
     {
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "tech",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/"
-    },
-    {
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "tech",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/"
-    },
-    {
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "tech",
-      "url": "https://github.com/gradiated/grad"
-    },
-    {
-      "title": "Gemini Agent",
+      "title": "Go Contributions in the LLM Era",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://gemini.google/overview/agent/"
+      "url": "https://go.dev/blog/llm-era"
     },
     {
-      "title": "PM Modi's 3 Proposals At G20 Summit, And New GDP Definition",
+      "title": "India’s top court asks government for Air India crash report",
       "summary": null,
-      "source": "NDTV",
-      "corroboration": 1,
+      "source": "Financial Times, BBC",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZm5QbXNLX2pZTEw2clV6Y3M2YWl2Y2drSV91UmhaQXVqTm5pbWJzMXlOVUJtTV80VlJyY2VvaXRjSjRwVVNpOE5tZXNsYmhDT3NwQ0p2TW1CamgxekNZajlwTVo4azlwYnQtdWhidUVldkh5ZWgzdEdaTng2Q3l4NmtLc0I?oc=5"
+    },
+    {
+      "title": "Four takeaways from Trump’s G20 summit",
+      "summary": null,
+      "source": "NPR, Financial Times",
+      "corroboration": 2,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0Qyd1JQejlabDZ1VnBpYmdqMFhKYmJGWDhyNGpwUEFlaUhxVVJueUgzV2FPSWdVcXpSdU03V1VDR3dBVHd5M0pNazk5dkt4RHFjQWZtMmVhU25EME5rUkx0YlpxTHBURzBZN3dkSXFmaDd6c1FOekNmZUhScGFQcGtlMkdWUnhvdkpfN1BCLVVkb3ZpeTh3QWEyXzRZQXMxX1ZGX2Y4c2hvYnpyS3dWcm55WnlDQ2xqaE5NOHpiSVlwUdIBygFBVV95cUxORkh3TndKQ3NzaG1uU09lNzhMV2JET2UyNnJaTDhaS19MNlRaTTR0eHU0WEFodWtITkJkUHlrWjNLRUxiZVJFbDM3SXlNMDhwU0RPaE1CdGNRNUZjSkRrZXIybzFrbGc3TWNPMFQycVZScmxUWlh1MHd3TkxTNzZIV0k4czF2aGRqNVNuNmowUkEyQjlCczhzQTQ4UlpaTW4yeTBnVm96SFlXclJ3QzNjaGxLbjdsODFFV0RTNk00TnBzTVotWkFLN3F3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iU1BiZm9IeDVtYm90RmwycU5PZzBCRVhJeG4tR2NYckpQa3BBdUFvX0dWNmE4VHZmYWczOUt5YXlwRDdwMWl1bkFEX3pwMlRfLWRMakhnQmUwVHdiTnJpaXN4amN2dWRfc3A3dXFEZkY?oc=5"
     },
     {
-      "title": "Nigeria is world's second deadliest country after Ukraine - Acled report",
+      "title": "‘A landmark moment’: Yale opens labs to study dark matter and the universe",
       "summary": null,
-      "source": "BBC",
-      "corroboration": 1,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RT2laYUxlRk5xN1ZvWEtGTE94TzV2UWNNXzNyb2c3ZWdxbEpWOW9jMTlfVmhvMzlsaDZiSWFzUTFicERtN2xxNEFDLTZiSGpxblhnWl9HdDJlckE?oc=5"
+      "source": "New Haven Register, Greenwich Time",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakJUdDdoVGxUXzVMM0dVU3ozUUJreV9telMzWkxIS0FnXy1QU3hDQWhLUjRxNlpxb0t5aUVLaEhremFGbzFVdGpGYnlfQXlMcXc2S2l3MDZJTG1YcVFBSEEtX2NBR1hWcllmWFRxQzNUOXcxUjhQUnRwNDd3bm43NTBSWGNBVF91ejROMkJPbTBFa09icEEwOW44YzlQcU5sOC1sQ3ZmY2w?oc=5"
     },
     {
-      "title": "India's Higher Education Sector",
+      "title": "India and EU to sign landmark free trade deal on December 16, cutting tariffs on 99% of Indian exports",
       "summary": null,
-      "source": "Press Information Bureau",
+      "source": "DW.com",
       "corroboration": 1,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zT2k5SnVMWTlSbDlrdklkRU1jeWoySzA3eElCS3A4VlZyenZtRW5GNGsxTWVVcUNQaG5xZ3RPckNWd29tQUxDWTd0aW53U291SzR0a2hMeHIydFZvY3lHWW0ydXBwMmFnekdFN0FydmhqNzRNTXcw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXpnZXBCOGdWakpLNkxBWXNITGlNYVhVZnVSNm5qdmp1Rk9KYW10cU1RVGhWeTZoV1ltNnYyWXA0OGdORlJyR1ZIRmdRWl8tVDBMamx4UVdVMS1Hd0JWbHFlMzU1czBHWi1TNE5Ednd5MmNGYnZvWnNjMDhLc2g5SkNCejFFYlN3VEZtbnVrcFRxRW440gGUAUFVX3lxTE9uMk52bGlGSmVaOWl5MlU4akRFdDhLZmc1T29pVXpGVWtOSVFUc1Y5bEVuZEs4TU4wRjFIaElSSU8tOTlnOFZxdEZ6N2tmaTY1bFoxSDRlZkIwbHlKMmNldXBvUS1YeHdIRHVHajViWDBYNjVXUEIxYXN1LTY3d1R0SDV2bHMzclQ3cmdMdXRyYTE1Z2E?oc=5"
     },
     {
-      "title": "Beyond Scientific Discovery: Why Transparency and Data Integrity Matter in the Growing Biotechnology Industry",
+      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
       "summary": null,
-      "source": "NewsBlaze News",
+      "source": "The Guardian",
       "corroboration": 1,
-      "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY3lwRVRIdFk5eXF3SVhyS1Z0SG54NzdmMGtPeDBnQ01PWHVjUEJicXZDajNWa0hKcF9QQ0txMlVTUERodm5HNmtHcDBzN2hJWjRmeDhNUmtuc0JzZUF3ZFpRSUFDbkttLXJsNVViaS1WdTI4NzVjb0kzYkFCdkxnc1pCQi1taFB6T3c1VkVuakFiTFJVcG9XTTZiN2xoRHcxTDRGUDRPZjZxSGhRaVZNTG9SSzlnSkE0d3lpZ2xNdlN5OEdodzNwV004dGE?oc=5"
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfc0V0VTl6TXcyYnM4Q1AtQUVMbS1pRkF0QkFQQ2MzWFN3M3pyU08tNDdHVlcyWFhKcWx4emFXaFN1TTNDb29hRGRVMlF3MmpiTGtDWU5zd2sxaFY5VFdYWDk2dHZoWUhLQXpxck9Dc0R1dw?oc=5"
+    },
+    {
+      "title": "Media advisory - EU-India Leaders' meeting and European Council meeting of 16 December 2026",
+      "summary": null,
+      "source": "Council, European Union",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzhYM1B1M0xlZGJzU2JFMnlQSXhZY2xjd2QybDhnOERPNTZrYWRQUDd6YWp6bnRRY3pIQXd4eEVOSTYxSklTUHZhZWlkSk01SE9JY0I5RzMwVmx2MEJ1NWViS29JSlhDVWdDc1paVjNyeU1yQlJJeXU2YmttbzVvSDlLOG5hdVRGNGJONkN4bWRxallRT2I3ZHFGSnpTNXk2ZUkyTktjbEpxRTVZVDg2bGI1QWM4RDhuOHY4MFh4cUpaZkhtQTZpNVBNUkVqNUN2VVNFMHA4bm91dFp3ODJXRGFpWHZKV01Lb3l0bg?oc=5"
     }
   ]
 }

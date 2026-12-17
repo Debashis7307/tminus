@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-16",
+  "label": "ranked",
+  "generatedAt": "2026-12-17T00:55:19.949Z",
+  "window": {
+    "from": "2026-12-15T18:30:00.000Z",
+    "to": "2026-12-16T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "SpaceRelays Raises Rs 8.58 Crore In Pre-Seed Funding",
+      "summary": null,
+      "source": "Rediff.com, ET Entrepreneur",
+      "corroboration": 3,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXF1ZGhuMnpqT1ZvdW9mMk1oLXp3Y3lqNGpnNjMtMGFPZHZiZmpiMzF0MG55d3hBUDVfWjBobXUteEtJT2tST2JHT3EyNnQ2dXlsaUgtXzhDV3RTR0tsNmprd0UydXlzNlJMVzJKRUpqNHpCT09VS2U1TllkN3Rqc3dFODZRcGxZTThLNWROQ3VvZkF6SE5rUXR5a2lzZ9IBoAFBVV95cUxQbjBKOGhnMEVhd2RmeGEtVTlXSTB3bDNfYzlqd2M2QW83NmYxcWtjcldlTmw2TmhuXy1tN1NGamhrLU4xcERxUE81RHdRTV9BX3czY3NSTHVGS3ZySms2bk5VT2JxUlZYNVlQUmVmWUVmNzRueHFTTHotNXpRVVZad1VjcEpLY3dDYmxLcUZKaTFESjRudHV4Vk5LTDF3NHlr?oc=5"
+    },
+    {
+      "title": "Hebrew Wikipedia's Erasure of Palestinians",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869"
+    },
+    {
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    },
+    {
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
+    },
+    {
+      "title": "2 Indians Caught With $200 Million Worth Of Stolen Nvidia Chips In US",
+      "summary": null,
+      "source": "NDTV, Hindustan Times",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUJOb2lsS1hfQzBMWnR3NTlrRFF4U25vTWlmSG53LXlQeWMtb0NmZnVFNjd5SURRNWdSY1ZIeVRNVEd6VEFjMDNMNDFkbE1wbXFoN2xIQmU5Zy00T2FFNWFPMFVKSmR3UGh4WXFzOTV5MmJPVmEwektJWHN6M0RpTXR1eXZjWTNDMmk3bUNWUDdfQzZBUmYtQ0VrN1RScFpIdC1MYdIBrAFBVV95cUxQYm9DUHk2VDRzVXhvbW5UanpsTjhFUDc0Q0ZBR0twV1ktRGxfVUY3VUEyX0VhTjdNN2JWbkUxdWkwV1hsVTR2TTUxUW95UzFjeFFpRllWWkVYZmV6aUJkOUEwSko2Qzk2Rklfdl82NlVlbzlleF9FaFpCNW9kb2oxbHJiRXZZUGlidFJOQlB2ekk2d1o2RUcyRVY5X1pKUUM4YXNUallGdUpRSTE5?oc=5"
+    },
+    {
+      "title": "4 takeaways from G20 hosted by Trump",
+      "summary": null,
+      "source": "PBS, NPR",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuVjAxUnh0S3VScVhuWlZmYkxlTjhXY0FjTlJ0eDU3TUZmYnBVWXBGTnBTQ3J2QlhlNWZfdTJ2NXAycXFiU2Eta25EaU5GZWVqc2lUdlJua1M0bTFUdVM1VnhZN2E1U1RndEltcTA3RVVuYkMwdE5ZUC1FOA?oc=5"
+    },
+    {
+      "title": "India opens to free trade with developed world in policy pivot",
+      "summary": null,
+      "source": "Reuters, TradingView",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhR1FoQ2NuU2JBNzNsTFc3Xy1NN2lWNVc4RUJtZWctSk1QNm8zMmpmV2xuc3hmc1JUWmpZSkJrNHByQzdiS2VFLTJxMk90Yk5CNXhLaklkbTdMWnlBbDhUbmRjQTJfUlU?oc=5"
+    },
+    {
+      "title": "India - US Interim Bilateral Trade Agreement",
+      "summary": null,
+      "source": "Press Information Bureau, Drishti IAS",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzFqUmFWSmczWHZiTy1KVEhZckJOZF9YLTNrRWc5eVNHNE1ZWVN4UTNaeGRiQ3R2Z19GR1V3QXEzWm9qOFV6YVF1LTEzQVZyYnlsRFc4dUVoWlBrMVZnS0NzcDZNZnhYX1RWYW55d0M5S2xJamF1YUdUendvbVZTZ09qSjh5bnQxemtkbERGQ3RXaWtqTjlwX1psRFRmNUh5SXVpU3Jn?oc=5"
+    },
+    {
+      "title": "Cars, steel, wines - what is in EU-India trade deal",
+      "summary": null,
+      "source": "Reuters, NDTV",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2xCbjhEVTRTZ1c1Z2hicUFHbG5vczZpazVPVVBQeDRvaVM3cmN3cHJHd2xkLXZWYzJ2WXJVOExBbVZDcTVoNllUalNua2ltSEp3dG8yV1BlWlR0MnFWUkxvN21ZVWtkZGxmNDBkZ0pNeVNDY2djVnAzRUVZcXZLOXZZV3ZuMTFKMlhLZnNpT1Z5dlpTNEdJ?oc=5"
+    },
+    {
+      "title": "Caltech Charts New Frontiers in AI-Enabled Discovery",
+      "summary": null,
+      "source": "Pasadena Now",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaENla2ZBQkgtSGdzOENtQWxmQ0hINUpuMVBleTNPclM0anJfZDRaak1CR09mOTdkSkpQMEtRRVUxeHRiamZiZkQ4ajBPN19LUjh5RGFtSVA2UEw1YTJ4aDk0STZTMVgwQVhfWEs2YjBrRjFFaU14UDZ2bzFMUXhOUElpSjZNLW9l?oc=5"
+    }
+  ]
+}

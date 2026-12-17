@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "label": "ranked",
-  "generatedAt": "2026-12-16T08:55:28.145Z",
+  "generatedAt": "2026-12-17T00:55:19.949Z",
   "window": {
-    "from": "2026-12-14T18:30:00.000Z",
-    "to": "2026-12-15T18:30:00.000Z"
+    "from": "2026-12-15T18:30:00.000Z",
+    "to": "2026-12-16T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "Dubai Attracts 16 Unicorns With Combined Valuation Of $66.6B",
+      "title": "SpaceRelays Raises Rs 8.58 Crore In Pre-Seed Funding",
       "summary": null,
-      "source": "The Malaysian Reserve, Forbes Middle East",
+      "source": "Rediff.com, ET Entrepreneur",
       "corroboration": 3,
       "category": "tech",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHFmNTdBQ0hwektabVVIVFpqWEtkZldwRXAtb3UyMHFIOUltQ1hHaEpqX0U3NkZlZ3Jwal92WGFVTi1LdVk2ZnhNVGRGLXhuaW1YUUNZUE0xS283MDBMdXpXNGFaQ0E5WXM5SDRvWkZENTNteFYwdkNMeHlJN2t0RVlUYWliR1U4eHZmbHZERDV4akY0LWszNzNOYUZaa1kzcE5pYkVGMlRlalEySUJv?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXF1ZGhuMnpqT1ZvdW9mMk1oLXp3Y3lqNGpnNjMtMGFPZHZiZmpiMzF0MG55d3hBUDVfWjBobXUteEtJT2tST2JHT3EyNnQ2dXlsaUgtXzhDV3RTR0tsNmprd0UydXlzNlJMVzJKRUpqNHpCT09VS2U1TllkN3Rqc3dFODZRcGxZTThLNWROQ3VvZkF6SE5rUXR5a2lzZ9IBoAFBVV95cUxQbjBKOGhnMEVhd2RmeGEtVTlXSTB3bDNfYzlqd2M2QW83NmYxcWtjcldlTmw2TmhuXy1tN1NGamhrLU4xcERxUE81RHdRTV9BX3czY3NSTHVGS3ZySms2bk5VT2JxUlZYNVlQUmVmWUVmNzRueHFTTHotNXpRVVZad1VjcEpLY3dDYmxLcUZKaTFESjRudHV4Vk5LTDF3NHlr?oc=5"
     },
     {
-      "title": "FreeFly raises $2.2 mn pre-seed funding led by OTP Ventures, Centre Court Capital",
+      "title": "Hebrew Wikipedia's Erasure of Palestinians",
       "summary": null,
-      "source": "ET Entrepreneur, Indian Startup Times",
-      "corroboration": 3,
+      "source": "Hacker News",
+      "corroboration": 1,
       "category": "tech",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTRHZlpyQmQ5bU1DWGdPSy16VkptczdqV09PSWFzcVhiQThReXRJcFJaVUhKcVozeF9MSHhzZmt1SlB0cS15Z18zZ3VoTWpDakt3YkFCcGtjcnZoQ2pXS1d4NHdxNFM2UVZiYWNLaFFnejlCckt5WnR0UGFfNkxDQV81bkFvQldLakpqQm1HaU43SnExN0RKdDVQVGhqemFJcFFuZ1FHN09xWFZpVzdnYXJENHJtV19LdlNhVFFlc0RKT0RvQy11b3hfcldwWXo5NGtfTFZyemk1NThSenRmV3hvLXAzNk3SAewBQVVfeXFMTTRvNGRKQk03ZzNlLXJBZHE3T01UOGE1bzh6Y3RtckstcXBRLVdld3E2Ym1QZHRBMWxzVGNzV01SbHlnb1dWdUZtN1VxenFXS2dYalFXTkJEeWwySWQ1RVowTHI0UHBfbkNaRnk0VG40X1FjdWlleUo0M055WTR4Y0xoN3pnRUdzelBQMndjOUV4LXo0dlAtSU16Ny14N2FCRW9kV1p3SDJobGxrdm5HUjYwMU1IbGs5M2tQNDduX1J6bUVCbTFBbm50TXVleVgzNXBRakk5ei02MEhydVQ5cVdlRGRLeWlWNFlSMEQ?oc=5"
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869"
     },
     {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/"
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
     },
     {
-      "title": "Go Contributions in the LLM Era",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://go.dev/blog/llm-era"
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
     },
     {
-      "title": "India’s top court asks government for Air India crash report",
+      "title": "2 Indians Caught With $200 Million Worth Of Stolen Nvidia Chips In US",
       "summary": null,
-      "source": "Financial Times, BBC",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZm5QbXNLX2pZTEw2clV6Y3M2YWl2Y2drSV91UmhaQXVqTm5pbWJzMXlOVUJtTV80VlJyY2VvaXRjSjRwVVNpOE5tZXNsYmhDT3NwQ0p2TW1CamgxekNZajlwTVo4azlwYnQtdWhidUVldkh5ZWgzdEdaTng2Q3l4NmtLc0I?oc=5"
-    },
-    {
-      "title": "Four takeaways from Trump’s G20 summit",
-      "summary": null,
-      "source": "NPR, Financial Times",
+      "source": "NDTV, Hindustan Times",
       "corroboration": 2,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iU1BiZm9IeDVtYm90RmwycU5PZzBCRVhJeG4tR2NYckpQa3BBdUFvX0dWNmE4VHZmYWczOUt5YXlwRDdwMWl1bkFEX3pwMlRfLWRMakhnQmUwVHdiTnJpaXN4amN2dWRfc3A3dXFEZkY?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeUJOb2lsS1hfQzBMWnR3NTlrRFF4U25vTWlmSG53LXlQeWMtb0NmZnVFNjd5SURRNWdSY1ZIeVRNVEd6VEFjMDNMNDFkbE1wbXFoN2xIQmU5Zy00T2FFNWFPMFVKSmR3UGh4WXFzOTV5MmJPVmEwektJWHN6M0RpTXR1eXZjWTNDMmk3bUNWUDdfQzZBUmYtQ0VrN1RScFpIdC1MYdIBrAFBVV95cUxQYm9DUHk2VDRzVXhvbW5UanpsTjhFUDc0Q0ZBR0twV1ktRGxfVUY3VUEyX0VhTjdNN2JWbkUxdWkwV1hsVTR2TTUxUW95UzFjeFFpRllWWkVYZmV6aUJkOUEwSko2Qzk2Rklfdl82NlVlbzlleF9FaFpCNW9kb2oxbHJiRXZZUGlidFJOQlB2ekk2d1o2RUcyRVY5X1pKUUM4YXNUallGdUpRSTE5?oc=5"
     },
     {
-      "title": "‘A landmark moment’: Yale opens labs to study dark matter and the universe",
+      "title": "4 takeaways from G20 hosted by Trump",
       "summary": null,
-      "source": "New Haven Register, Greenwich Time",
+      "source": "PBS, NPR",
       "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuVjAxUnh0S3VScVhuWlZmYkxlTjhXY0FjTlJ0eDU3TUZmYnBVWXBGTnBTQ3J2QlhlNWZfdTJ2NXAycXFiU2Eta25EaU5GZWVqc2lUdlJua1M0bTFUdVM1VnhZN2E1U1RndEltcTA3RVVuYkMwdE5ZUC1FOA?oc=5"
+    },
+    {
+      "title": "India opens to free trade with developed world in policy pivot",
+      "summary": null,
+      "source": "Reuters, TradingView",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhR1FoQ2NuU2JBNzNsTFc3Xy1NN2lWNVc4RUJtZWctSk1QNm8zMmpmV2xuc3hmc1JUWmpZSkJrNHByQzdiS2VFLTJxMk90Yk5CNXhLaklkbTdMWnlBbDhUbmRjQTJfUlU?oc=5"
+    },
+    {
+      "title": "India - US Interim Bilateral Trade Agreement",
+      "summary": null,
+      "source": "Press Information Bureau, Drishti IAS",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzFqUmFWSmczWHZiTy1KVEhZckJOZF9YLTNrRWc5eVNHNE1ZWVN4UTNaeGRiQ3R2Z19GR1V3QXEzWm9qOFV6YVF1LTEzQVZyYnlsRFc4dUVoWlBrMVZnS0NzcDZNZnhYX1RWYW55d0M5S2xJamF1YUdUendvbVZTZ09qSjh5bnQxemtkbERGQ3RXaWtqTjlwX1psRFRmNUh5SXVpU3Jn?oc=5"
+    },
+    {
+      "title": "Cars, steel, wines - what is in EU-India trade deal",
+      "summary": null,
+      "source": "Reuters, NDTV",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2xCbjhEVTRTZ1c1Z2hicUFHbG5vczZpazVPVVBQeDRvaVM3cmN3cHJHd2xkLXZWYzJ2WXJVOExBbVZDcTVoNllUalNua2ltSEp3dG8yV1BlWlR0MnFWUkxvN21ZVWtkZGxmNDBkZ0pNeVNDY2djVnAzRUVZcXZLOXZZV3ZuMTFKMlhLZnNpT1Z5dlpTNEdJ?oc=5"
+    },
+    {
+      "title": "Caltech Charts New Frontiers in AI-Enabled Discovery",
+      "summary": null,
+      "source": "Pasadena Now",
+      "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakJUdDdoVGxUXzVMM0dVU3ozUUJreV9telMzWkxIS0FnXy1QU3hDQWhLUjRxNlpxb0t5aUVLaEhremFGbzFVdGpGYnlfQXlMcXc2S2l3MDZJTG1YcVFBSEEtX2NBR1hWcllmWFRxQzNUOXcxUjhQUnRwNDd3bm43NTBSWGNBVF91ejROMkJPbTBFa09icEEwOW44YzlQcU5sOC1sQ3ZmY2w?oc=5"
-    },
-    {
-      "title": "India and EU to sign landmark free trade deal on December 16, cutting tariffs on 99% of Indian exports",
-      "summary": null,
-      "source": "DW.com",
-      "corroboration": 1,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXpnZXBCOGdWakpLNkxBWXNITGlNYVhVZnVSNm5qdmp1Rk9KYW10cU1RVGhWeTZoV1ltNnYyWXA0OGdORlJyR1ZIRmdRWl8tVDBMamx4UVdVMS1Hd0JWbHFlMzU1czBHWi1TNE5Ednd5MmNGYnZvWnNjMDhLc2g5SkNCejFFYlN3VEZtbnVrcFRxRW440gGUAUFVX3lxTE9uMk52bGlGSmVaOWl5MlU4akRFdDhLZmc1T29pVXpGVWtOSVFUc1Y5bEVuZEs4TU4wRjFIaElSSU8tOTlnOFZxdEZ6N2tmaTY1bFoxSDRlZkIwbHlKMmNldXBvUS1YeHdIRHVHajViWDBYNjVXUEIxYXN1LTY3d1R0SDV2bHMzclQ3cmdMdXRyYTE1Z2E?oc=5"
-    },
-    {
-      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
-      "summary": null,
-      "source": "The Guardian",
-      "corroboration": 1,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfc0V0VTl6TXcyYnM4Q1AtQUVMbS1pRkF0QkFQQ2MzWFN3M3pyU08tNDdHVlcyWFhKcWx4emFXaFN1TTNDb29hRGRVMlF3MmpiTGtDWU5zd2sxaFY5VFdYWDk2dHZoWUhLQXpxck9Dc0R1dw?oc=5"
-    },
-    {
-      "title": "Media advisory - EU-India Leaders' meeting and European Council meeting of 16 December 2026",
-      "summary": null,
-      "source": "Council, European Union",
-      "corroboration": 1,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRzhYM1B1M0xlZGJzU2JFMnlQSXhZY2xjd2QybDhnOERPNTZrYWRQUDd6YWp6bnRRY3pIQXd4eEVOSTYxSklTUHZhZWlkSk01SE9JY0I5RzMwVmx2MEJ1NWViS29JSlhDVWdDc1paVjNyeU1yQlJJeXU2YmttbzVvSDlLOG5hdVRGNGJONkN4bWRxallRT2I3ZHFGSnpTNXk2ZUkyTktjbEpxRTVZVDg2bGI1QWM4RDhuOHY4MFh4cUpaZkhtQTZpNVBNUkVqNUN2VVNFMHA4bm91dFp3ODJXRGFpWHZKV01Lb3l0bg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaENla2ZBQkgtSGdzOENtQWxmQ0hINUpuMVBleTNPclM0anJfZDRaak1CR09mOTdkSkpQMEtRRVUxeHRiamZiZkQ4ajBPN19LUjh5RGFtSVA2UEw1YTJ4aDk0STZTMVgwQVhfWEs2YjBrRjFFaU14UDZ2bzFMUXhOUElpSjZNLW9l?oc=5"
     }
   ]
 }

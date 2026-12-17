@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-17",
+  "label": "ranked",
+  "generatedAt": "2026-12-17T22:47:40.874Z",
+  "window": {
+    "from": "2026-12-16T18:30:00.000Z",
+    "to": "2026-12-17T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Coal mine deaths rise in India as more private operators enter sector",
+      "summary": null,
+      "source": "Reuters, Mining.com",
+      "corroboration": 3,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTNtb09qMGxYdTdER19QU2xIZFJ4RXlWZTZ4cVVPNHVNUkhCa05TWmFSOHNtc3ZwVUZPV1RkTjFPcV9qZDd4Uy13U084RXd1czZSeVhIS3JYZEd6alJQVDBiOUVJWDZxRUthNlRMU3JQcF94b3hsTy1TWllfbEt6dWFNSjJZZjRybVdFMVJ1cno1QVZfNHhxTmdkWkt5Tjh3S3U4QzFGZ05pYl9oUndwMg?oc=5"
+    },
+    {
+      "title": "SpaceRelays Raises Rs 8.58 Crore In Pre-Seed Funding",
+      "summary": null,
+      "source": "ET Entrepreneur, Rediff.com",
+      "corroboration": 3,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXF1ZGhuMnpqT1ZvdW9mMk1oLXp3Y3lqNGpnNjMtMGFPZHZiZmpiMzF0MG55d3hBUDVfWjBobXUteEtJT2tST2JHT3EyNnQ2dXlsaUgtXzhDV3RTR0tsNmprd0UydXlzNlJMVzJKRUpqNHpCT09VS2U1TllkN3Rqc3dFODZRcGxZTThLNWROQ3VvZkF6SE5rUXR5a2lzZ9IBoAFBVV95cUxQbjBKOGhnMEVhd2RmeGEtVTlXSTB3bDNfYzlqd2M2QW83NmYxcWtjcldlTmw2TmhuXy1tN1NGamhrLU4xcERxUE81RHdRTV9BX3czY3NSTHVGS3ZySms2bk5VT2JxUlZYNVlQUmVmWUVmNzRueHFTTHotNXpRVVZad1VjcEpLY3dDYmxLcUZKaTFESjRudHV4Vk5LTDF3NHlr?oc=5"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    },
+    {
+      "title": "Claude Conjectures",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+    },
+    {
+      "title": "India slashes windfall tax on diesel, jet fuel exports",
+      "summary": null,
+      "source": "The Hindu, BusinessLine",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSzQxLW1tNjRYS1pCdTBzaXVGeEdQUWFIdms3dDdlSWpqRVF0UTBrUHRmdUkxSU9KVmxFTXBOUk16dmE4UUtwNlN6VjhqbXo3cEdCOWZQWXJWb0tXb3VPeGtfcUZpVWNhSTFFTlJpTG5PNE5NeXNfbzQ1MndVWmNCOGVJMkVGdUl0TG0wbmlZcFpvZXA5TnBKZlVPZXIwbWFVOHA0OEZISzE5TEnSAbIBQVVfeXFMTktmOUFTbnR0cjlhVmROaDVSRlFZUnRIeHctTERoRnVSS09QSXVoYkRkSi1vQjZQc0N6b3FKOFdyQy1nUS12R0NzYk5WN3ZXclJOVVlBaUg3bVdBUGE5Mk9LZlNMRTdqMW1nWC1VNUlDN09IcTZ0NThZZE92T0NyTUtkeHI5YktjcmVIQWNSdmFzZnYxSlBNRGRiaG4tTjFCQlR0a0lMaVhIbVVLMDRqbmRFdw?oc=5"
+    },
+    {
+      "title": "India coal mine blast toll rises to 33: Rescuers",
+      "summary": null,
+      "source": "Al Jazeera, Hürriyet Daily News",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjNyeFNLSTROTDdaT2NHbXE4T1lyRWY2RTFsTEpHaUNvWEI3T2xDcS1TZmhXQ2ZLRmNwZHJRVFZwQm5NSE1lci0zS3p6SDNlWDc2ZkstcjZZZ3NLNGZXeWZYdGdZaEVFMGdobEoxUUZrRWR0OVFra05LQnJiZFFDaUl2ZG5RUzdodkc2d1JMQk9kcVFtOTZQMkp3?oc=5"
+    },
+    {
+      "title": "Indian-origin man kills wife, daughter before shooting self in US",
+      "summary": null,
+      "source": "The Indian Express, NDTV",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTVh5STNwLS0zVFo2ZDRsWE55UGYyU0tXcF9vRjljSmxlcFd4WUdoaFQ3WVktLXNnT2plckxhNkd6dnFVSVdqMmdpTXhhTzdLaVpKaVVOVXdHNVhjMlM4cTNnYzc5UDNjRXRUQ0ZJZDBsMnAwSWlHc2t4ZE1QVW9pNGNRY0tMbWFZSHhTTmlTcjZDNlpvdUhXZDgtNl9taUwzbF9KOFZEZHZTSTBjS043YjRWQUPSAbsBQVVfeXFMTWdDYVdzbjgyam9sS1E4YXFJNjkyUXhOeWQ0Qm44UVNoV2JoRENQTDFlZFVNN05URmlENlJFWlVEZmY3R2FrOTAyRDN4TVlQZDJJY1pKNThTalI5czJrSUtxUWRTUEd0bmVTb09hUnZGUEJNQW1wQ2ZKLXNIMEhZR1oxUzhSbHowRDRoc0J6TVlucTlPal9QcHgyU2ZXQVBNUlFoelN2TEtVUzN6cUdaRDYzVThiVUJBM05IRQ?oc=5"
+    },
+    {
+      "title": "2026 G20 Miami summit",
+      "summary": null,
+      "source": "Council on Foreign Relations, Drishti IAS",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTXZHd0h1Wl9fbzhvRVJNNXlLTjVSWVRxQU1BeGNDaTk3ZUpVZHNjcEh1NHdONDVrcWRUWG1RTTBrd2NhbXBIOVdXSm45ak84MndLeUhUaUFLUmJCSkZRNUZiU3VEQXAyckNvb3RhOHVuUmlOY0RRQjBpUGt1a28wZ1dUY2kwa0h1aVE?oc=5"
+    },
+    {
+      "title": "ALS Network and ALS United Announce 2026 Research Grantees",
+      "summary": null,
+      "source": "ALS Network",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOckV0eTJyMVJ2NGhpSFVuMzM4UUo5SHZ2WEJNOTNFSWVnZzVfdER3VzJzRmNlRnlFazlfSkk5U0Fubkw3TUs1WVlxYW1OVUl2MU9EX2h4SERaSEQ3NzVKc3ZXbXlscXdpcHY2SE5Tbm95V1cySGNRcEhoMjJveU0ybzhFMlVxZ01jTFE?oc=5"
+    }
+  ]
+}

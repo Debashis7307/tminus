@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-18",
+  "label": "ranked",
+  "generatedAt": "2026-12-18T22:45:10.282Z",
+  "window": {
+    "from": "2026-12-17T18:30:00.000Z",
+    "to": "2026-12-18T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Anthropic Offers Scientists $100 Million to Test AI Discoveries",
+      "summary": null,
+      "source": "The Hans India, cwibc.co.id",
+      "corroboration": 5,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnY3hSZTd4QUZ1aEZnSlY5MWMtLUkzM3JJRGhsSGppc1lzaURIS2ZHQ3ZQNmhuR0pGdkxNQS1KMllRaGxrNWs4WTNsMzVSNFhrSXhDUXdvV3hxQmQ1N3k5bWtPbGNEb1VCd1duX0xsVWlOQQ?oc=5"
+    },
+    {
+      "title": "India’s largest government-owned commercial data centre inaugurated in Manesar",
+      "summary": null,
+      "source": "Press Information Bureau, DD India",
+      "corroboration": 3,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORURoeWhaU0tLTDdROHdmSF8yNUs3VEJRRjBoSVhObF9MM1M0UE10eHRtNWEzRFlYejlMRmhhNkxMRXIwZGI5aVkwNFY1V2tkeGVLU2J3NTZFNGIzWmpHcnhKM1JOcnEzTUc4NHh3NnhXc1BLNFJPeUFnQUprNno2cU96WkwxZWlQbEQycUNoZ0duaUxMZTF5M0hvMkd6NU9lbmNJeVpyV1h1QXo0?oc=5"
+    },
+    {
+      "title": "Plutas.ai Raises Rs 12.5 Crore Seed Funding Led by Next Bharat Ventures",
+      "summary": null,
+      "source": "Indian Startup Times, SiliconIndia",
+      "corroboration": 3,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWV4bWU3X05fejVyd1Qyc0JienVzd2pzcGkwOTFPUVZiR0stWHJ2UFJKMFU3WjBIeVlfMW9HTDA0cnhFdXJpSWJpc3BIWDlFVTRTNkx2cUx1ZTljTE16TUFhOWgzNDZTYlB6ZUVUSUhjV3lLeWlVWlZRb3dpN2Q3UW5VNjM2ZUdFYWZkOVYtYS03YWxlc29DaUl6NGVLU3h6NlBWZDFWZVBWVW5nTVRPX2xuTXduZEdJc2c?oc=5"
+    },
+    {
+      "title": "L Catterton leads ₹330 crore funding round in logistics startup Prozo",
+      "summary": null,
+      "source": "BusinessLine, Moneycontrol.com",
+      "corroboration": 3,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU0w4cDJabVRwaC1kNG9FelIyNXRMc0lqNnZnS1dzNEw5Sk9uLTlQWS1XcFpIZlJVdGJxcFhEVkJxbUZjZ1dId1RDRFlqWU5VeXliRnV2anlWcDEtazJUaEVwWXZQY1dxdzBSZHBzcTBnS1RyU0RLODBOZnVFWTEtcHFzbDVZU0Nnakgxa3FoTlY4Y3lYQm1mTWx1T0U1MHNscTFsS2hMRm9yZFU2UzlNaFN3enNVZ1k2NzQ0YUdYMkxRU3dVREx4X0sxbXNGZ9IB1AFBVV95cUxPQjJlLU8wSDhxdWRrZktCV1lSdTBsbTdDYUY1ZnEwWG9ZQWN3OE95VnBNTlpBZUY4WE1Fc05FdnB4WXBSeGlqX2lWX3NUd3dSVVdjZk1FRlRtU0RBaDhjUFNlaVVTcVNxUEpmZC1oaEJKRWxWSDNUMjh4djYxc1lYUkxlRW03M3Y4ajhyOVZYdUlBWTVfcXFsdkd0bGJyTkNxd3Q4LXNCdlNVekE1SGltTTJ3WEpLSFhwWHVvQl83YlZZQVFEMjEtZ3ljV3hqWUxmZmMzbQ?oc=5"
+    },
+    {
+      "title": "Gemini Helium",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "title": "Canada commits $250 billion FDI in India over 15 years under CEPA: Piyush Goyal",
+      "summary": null,
+      "source": "DD News, BusinessLine",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOF9ENmVuQl9kUWhXcDhiVEMtcDg1NHllU3hOMEE4NV9lbnRjY05JbnkzT2F4Ql9HbE9UMXVXaUU0d1g2RUxreFdyb2lnTzkybnExd2FvamJnMWVnSUJrbjVBTVUzY2NORnBMaFJCVlU4dURJOTc3RnF6RUh0ZXgwV0poZ1FyYWdMRkdTS09JOGdySFdwMVRjdWxjVnBZNVlmU19xQmFR?oc=5"
+    },
+    {
+      "title": "India plans to widen foreign investment access to public sector banks – report",
+      "summary": null,
+      "source": "Investment Monitor, Yahoo Finance",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FVUFmS1k5NS1jQTVmUUtNaGpSMk9WQ2ZlVUZCVEhpOG1HaVBfWk9vVktBVTEzdjFDZjVLQXEtbGd2bnA1N3BNRE5MWVpocVYzaUp0ZjJ3TWlEcmVKWFdKZlBQbzFVZ0Zwa182Y3JlSEVxaU9QWDJ6cFZkNVpJUQ?oc=5"
+    },
+    {
+      "title": "Arijit Singh’s Ahmedabad concert rescheduled to avoid summit clash",
+      "summary": null,
+      "source": "ANI News, The News Mill",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSHc5dFBJbEk4dHFseU5KYmhPUklHYWdPczhiYnY3ZEN4X0hTazZEQ1pWbWhxOFZMT0VTYjg2QmdaZW5yNnZWZTdZc0c4N2dKVmt3OEJlVW82cXJpUzZqaFY1M045OHlwNk5zRmlCVWVwdHVTZ1BqX2s1U3FsamV4bUxDN2l2MXQ3M0lxSlQwS3NNa0pCeDVrb0w1TndUeUU?oc=5"
+    },
+    {
+      "title": "WHO chief visits Congo to push for truce in the rebel conflict disrupting Ebola response",
+      "summary": null,
+      "source": "Arab News, Courthouse News",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNlJqa3lQSFFSdmRJRzczWlhoM25sbGxpX2JTOFd2cjUzVDUteDk3Z3N4S0c3Y1VHWE5sVklkTUhjMW1yalAxOVkxTVNzanVfaVlNZzVXM3Vna0lhMUNiSEo1SE9RVjhWRGRDV1JlM0xFcFhpMFBraGJZcER1U25QNFNvckpUanVvVDhOQm5Hbk8zbm5HSkw3SG4tWG5SVEtmSXZFNWlrSG1jUXlXVFF2NjZnSG1YUjQweGc2NGJZTEtzYnozTW1J?oc=5"
+    }
+  ]
+}

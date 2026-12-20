@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "label": "ranked",
-  "generatedAt": "2026-12-19T22:05:03.683Z",
+  "generatedAt": "2026-12-20T22:20:18.434Z",
   "window": {
-    "from": "2026-12-18T18:30:00.000Z",
-    "to": "2026-12-19T18:30:00.000Z"
+    "from": "2026-12-19T18:30:00.000Z",
+    "to": "2026-12-20T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "Gill, Kohli tons seal India's ODI series win over Sri Lanka",
+      "title": "Trade deals opened half of global economy for India: Modi",
       "summary": null,
-      "source": "Reuters, France 24",
+      "source": "Deccan Herald, Rediff.com",
+      "corroboration": 4,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOek5ZcFo2cWN4dmNvTGdkMWRYUHhNZXgxQUEtRGdQQXFrQVhzWmllRU1mbE55QzFaVTR5YVhaUlNLMk1idjdhaFpGZTAxcjdKcGxwTjVHTjdLN0V4bUhqNFlkY2N0cl82aldzMVowSWhXUEhmSWFGMkN0dHgyWFo3TE5jRGlRVUthbEFGX094UUJENWsydlEtVmtZZlNROVBXbTJMYzVWTEhrajlMdERHcS05UGx6bk1wWnNpczdLN3lWNk9HSlJIaHFwNk1qNmM5YVZBVzZJNA?oc=5"
+    },
+    {
+      "title": "PM Modi Says New Trade Deals Open 50% Of World's Economy To India",
+      "summary": null,
+      "source": "NDTV Profit, The Times of India",
       "corroboration": 3,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV1NjSVV3YjJNVW9mZ3hITGtxMnBuZ0JGcHZGb3RmREJIQTVkSGRvdFlvYkp0TjQ3aTd3VGNsaTk1RU5XMUt1aElNS3dQSEoydW1nV0FTRnlaWVBveDFxeXQxQmE2aHZqYks1XzhEVGdGc0hkWUFMbEdtWTJ4SzJRRUpqaXVqakJaNVRmZE9DT09xdFpxU2ZMaFJSVjN4aVVyQjdITFN2VkNUN3p6?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREtXeU50UjA1Ym0xSEdfNnRkTjgxdVRYZkU1bFRtQTZLNFhYYlRxX3M4R2pmaXNpZTUyM1dXYXpTYXR3WDNMZ3hyZ3VYNXY0WEdlblhCTDFCWHh3dUlVNjd2VllQRkNna3JOUGFyN3RIY3RMQ0dqdVpQSzVmWlhJYm5UdDFSc0gtQWV3QVlFQVJUaTNiazJWSXlKLU9uWDlWaGc?oc=5"
     },
     {
-      "title": "L Catterton leads ₹330 crore funding round in logistics startup Prozo",
+      "title": "Pakistan and India summon diplomats over border incident",
       "summary": null,
-      "source": "BusinessLine, Moneycontrol.com",
+      "source": "Al Jazeera, Reuters",
       "corroboration": 3,
-      "category": "tech",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU0w4cDJabVRwaC1kNG9FelIyNXRMc0lqNnZnS1dzNEw5Sk9uLTlQWS1XcFpIZlJVdGJxcFhEVkJxbUZjZ1dId1RDRFlqWU5VeXliRnV2anlWcDEtazJUaEVwWXZQY1dxdzBSZHBzcTBnS1RyU0RLODBOZnVFWTEtcHFzbDVZU0Nnakgxa3FoTlY4Y3lYQm1mTWx1T0U1MHNscTFsS2hMRm9yZFU2UzlNaFN3enNVZ1k2NzQ0YUdYMkxRU3dVREx4X0sxbXNGZ9IB1AFBVV95cUxPQjJlLU8wSDhxdWRrZktCV1lSdTBsbTdDYUY1ZnEwWG9ZQWN3OE95VnBNTlpBZUY4WE1Fc05FdnB4WXBSeGlqX2lWX3NUd3dSVVdjZk1FRlRtU0RBaDhjUFNlaVVTcVNxUEpmZC1oaEJKRWxWSDNUMjh4djYxc1lYUkxlRW03M3Y4ajhyOVZYdUlBWTVfcXFsdkd0bGJyTkNxd3Q4LXNCdlNVekE1SGltTTJ3WEpLSFhwWHVvQl83YlZZQVFEMjEtZ3ljV3hqWUxmZmMzbQ?oc=5"
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5"
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "title": "3FS: High Performance Distributed Filesystem",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://news.ycombinator.com/item?id=50968353"
+      "url": "https://github.com/deepseek-ai/3fs"
     },
     {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://github.com/the-shop/mitnc"
+      "url": "https://github.com/LEXUGE/robotic"
     },
     {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "title": "Ask HN: Future of AI?",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497"
+      "url": "https://news.ycombinator.com/item?id=50977135"
     },
     {
-      "title": "Gill, Kohli tons fire India to 2-1 series win",
+      "title": "Video. Latest news bulletin",
       "summary": null,
-      "source": "Cricinfo, Cricbuzz",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONHZwVGZfc3JESTBuR08tYUw4bG9IREZDeWN4N3FkV2VpeGFsVU91UjVjcXhPLWROM05kSjhrMUdCaGFRMksyblgxdjI5RUdLMElJM3hjMGxJVGJyQ2lyMFB2aXdoMHNWcDZpTG9iUTBEeExwUllQaVVyUFRXLW1SeUFaeTJJaDlUUDR0SHRUMW5NSllPbTBCckZJSTdoOWdKeFdwRHRtLV9IUW5BUko2MjlHN1FGbDRNakE?oc=5"
-    },
-    {
-      "title": "India coal mine death toll rises to 50, eight still missing",
-      "summary": null,
-      "source": "Reuters, U.S. News & World Report",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3?oc=5"
-    },
-    {
-      "title": "Trump Says He'll Meet Next Year With Kim Jong Un",
-      "summary": null,
-      "source": "NDTV, Modern Diplomacy",
+      "source": "Euronews.com, Euronews",
       "corroboration": 2,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOE5mYlhXNjF2amxGMkZaV1JlZnl4REpVZDdUdExwVGE4dUJrS1V3SHpyTVU1TG5tNXhWMHFIcDFPVkdDek5LbDBNX2NlQ2ktVmEzN0RSSzU4VG90emFSMXQ0VVJXakpDaWFEM1JTTkR0N1lYZjlRa01EXzFROWJ0UGE0YUdOMDNITFpCZTB0UWRodUtVTWw5bE5SONIBowFBVV95cUxNOXloSWxnY0ZsZXE4VkdKS2FsWHhUbVlVcjNVSEY2S0JYeUhSYXM4dlRNTl9oSU9sT0FzS2ZwemhfQUtaRnlvU0diTFF6cUNTbXZFYXN5U1Joa253NUhCNTZTNWlsbVVmM2hJQktGb1YyYTRpd3dNYjBDZXQ2UHdqd1g3RmNMVWwxSFRCV3hRRW9NeEFUMXhacEg5bjNRTnpUeUpr?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdXlyX2R2Q1VXb3BBUV9fQ1F3QmJPZ2MyWDdyN2ZsalNadFdfeld0YmwyZEZOSnR0SzlXZS00RnUxOHFzbFQ0NnRxTksweFVfVlNWZXV1MHZQOXJmVmlFUE9jd0ZaclVHdm96dldjR2pLdHVQX3NONE1IQ1ZEMEdwZkx3UnJ0M0ZnYWlyYlhvVjRqS1k?oc=5"
     },
     {
-      "title": "Belgium Europe Summit",
+      "title": "Jordan hangs nine convicted of terrorism offences",
       "summary": null,
-      "source": "The Herald Journal, WV News",
+      "source": "Hindustan Times, Hürriyet Daily News",
       "corroboration": 2,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVGNpLS1iY3ZUZ0tuRFZWSUgweTE2MmhlN3hKeUpHbTVDdnpLQkpZUVBTSVQ1VkgtTlpiMkVxSmU0Tk52XzhzYnRpZS1fcGd2SXczSXNfZUVORTkta2Jyd0lHU3J0LUNyMWVNWWNLRTl1MlVCVDUyeWNPZWlaQWpMMUI2WnA0bHE5UzFmTW0xSkh0RE9aQnYwU0JLWTJkQ1Y0QXRmTjNEM0k4QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkthcXlJUUZnWF96NXFyQkhBLXdfaVppS3FRdmF5ZFJuUGc2bHJrZjRzdVNxck9RMnlENHZKQVVYRloySFlaWWFTQjZ0YXBnSU5SZWJ1MHpJeGNiekFTSkg2MVloMXhrOXhNRHM5OGhVUEN0clowZXhmWm16VVdTTHoyWlVMQlZUN2xqYi1JcHFTTktXanFRNV9NdnVNVGtMVWFUU2NNdnlQaVlKTzNXMUln0gG3AUFVX3lxTE8xUERQZWUwUVVFdmZyQW1zd0lqYUZhejZibktubVI5R2p3WktZVkhZNG8tVndXUXl6QXdueFBYcDh6UE4wR2h3eFJ2OWQzODdENnA3Uk5PMnVsanNuT2llZmVJbVg1ckRDZmRqalIyeUlidmxuQmVaRUktVEd4MWdfZUlrR01LZnZuSzhMb09oY21pNnZKOWJXb1F4Vzg5UTJvb2tLLWZTQ0tQWjNBS0tHTWhFTlA4QQ?oc=5"
     },
     {
-      "title": "Anthropic Offers $100 Million to Test Claude AI's DNA Discoveries",
+      "title": "Scientists find a surprising connection between panda urine and female reproduction",
       "summary": null,
-      "source": "The Hans India, The Independent",
-      "corroboration": 2,
+      "source": "The Brighter Side of News",
+      "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3ROUm0zV0taNGxrZzk3TDE0Uk12OWpCSWRrb3FGbkRqNmJTSXpRV2RfTFZMME9tYk9NZEk3R293bGN2bTZMUDZ3S0NWOXIxVlI3bUl0T2N6THRnazhCZlBITzBPbUtiNTJDcW03MFhOR0N0VThKa3VmbFN0RzBmT1RxLTF5OXdlMk9BUEEzT3RPTENKLWpOVTNEb2wzVl9iRHF3b2RmOElSdVFIclHSAa4BQVVfeXFMTzd0TlJtM1dLWjRsa2c5N0wxNFJNdjlqQklka29xRm5EajZiU0l6UVdkX0xWTDBPbWJPTWRJN0dvd2xjdm02TFA2d0tDVjlyMVZSN21JdE9jekx0Z2s4QmZQSE8wT21LYjUyQ3FtNzBYTkdDdFU4Smt1ZmxTdEcwZk9UcS0xeTl3ZTJPQVBBM090T0xDSi1qTlUzRG9sM1ZfYkRxd29kZjhJUnVRSHJR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXVnNWo4aExZMDRMMThNaFRMcUZjMmduTmJtQWhsaXcyMkpjNjRpVFhRalBfbnZOUVAwcjFIelZRUzZCTGsxVHhndlRjRDBkMGVPVlZtUTNBX1YxVmI1UFoyejF2dGRCbzFJb0lFRmRlZlE5RGRvMWFJU3dlRHpCUGRfSnFOODRBZC11cjZWZmZwRDl4Q09IRkV6MkpLd1NtaGdQSExBZ3FEMHZ6Wm1ydTBMN0hPNXh4d0w1d1A5QQ?oc=5"
     }
   ]
 }

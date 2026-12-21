@@ -23,17 +23,26 @@
   <!-- compact pill: news icon | countdown digits | float icon -->
   <div class="pill" data-tauri-drag-region>
 
-    <button class="btn" id="btn-news" aria-expanded="false" aria-controls="panel" title="Daily brief">
-      <svg viewBox="0 0 24 24"><path d="M4 5.5h10.5a1 1 0 0 1 1 1v11a1 1 0 0 0 1 1H6.5a2.5 2.5 0 0 1-2.5-2.5V5.5Z"/><path d="M15.5 9.5H19a1 1 0 0 1 1 1v6a2 2 0 0 1-2 2"/><path d="M7 9h6M7 12h6M7 15h4"/></svg>
-    </button>
+    <div class="left-actions">
+      <button class="btn" id="btn-news" aria-expanded="false" aria-controls="panel" title="Daily brief">
+        <svg viewBox="0 0 24 24"><path d="M4 5.5h10.5a1 1 0 0 1 1 1v11a1 1 0 0 0 1 1H6.5a2.5 2.5 0 0 1-2.5-2.5V5.5Z"/><path d="M15.5 9.5H19a1 1 0 0 1 1 1v6a2 2 0 0 1-2 2"/><path d="M7 9h6M7 12h6M7 15h4"/></svg>
+      </button>
+      <button class="btn" id="btn-goals" aria-expanded="false" aria-controls="goals-panel" title="Aim &amp; goals">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+      </button>
+    </div>
 
     <div class="readout" id="readout" data-tauri-drag-region>
       <div class="unit u-y" ><div class="slots" id="s-y" ></div><span class="k">y</span></div>
+      <span class="date-separator" aria-hidden="true">·</span>
       <div class="unit u-mo"><div class="slots" id="s-mo"></div><span class="k">mo</span></div>
+      <span class="date-separator" aria-hidden="true">·</span>
       <div class="unit u-d" ><div class="slots" id="s-d" ></div><span class="k">d</span></div>
       <span class="vbar"></span>
       <div class="unit u-h" ><div class="slots" id="s-h" ></div><span class="k">h</span></div>
+      <span class="clock-separator" id="sep-h-mi" aria-hidden="true">:</span>
       <div class="unit u-mi"><div class="slots" id="s-mi"></div><span class="k">m</span></div>
+      <span class="clock-separator" id="sep-mi-s" aria-hidden="true">:</span>
       <div class="unit u-s" ><div class="slots" id="s-s" ></div><span class="k">s</span></div>
     </div>
 
@@ -60,6 +69,67 @@
         </button>
       </div>
       <div class="list" id="list"></div>
+    </div>
+  </section>
+
+  <!-- goals panel, hidden until aim icon clicked -->
+  <section class="panel" id="goals-panel">
+    <div class="panel-in">
+      <div class="phead goals-head">
+        <h2>🧘🏻 Har Har Mahadev🔱</h2>
+      </div>
+      <div class="goals-list" id="goals-list">
+        <div class="goal">
+          <button class="goal-head" aria-expanded="false" aria-controls="goal-body-1">
+            <span class="goal-num">01.</span>
+            <span class="goal-title">SELF REALIZATION</span>
+            <span class="goal-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></svg></span>
+          </button>
+          <div class="goal-body" id="goal-body-1">
+            <div class="goal-body-in"><p>Discover who I truly am. Explore my potential, purpose, identity and life's mission.</p></div>
+          </div>
+        </div>
+        <div class="goal">
+          <button class="goal-head" aria-expanded="false" aria-controls="goal-body-2">
+            <span class="goal-num">02.</span>
+            <span class="goal-title">FINANCIAL FREEDOM</span>
+            <span class="goal-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></svg></span>
+          </button>
+          <div class="goal-body" id="goal-body-2">
+            <div class="goal-body-in"><p>Build multiple sources of income. Become financially independent, uplift my family and help others without financial hesitation.</p></div>
+          </div>
+        </div>
+        <div class="goal">
+          <button class="goal-head" aria-expanded="false" aria-controls="goal-body-3">
+            <span class="goal-num">03.</span>
+            <span class="goal-title">UNBREAKABLE HEALTH</span>
+            <span class="goal-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></svg></span>
+          </button>
+          <div class="goal-body" id="goal-body-3">
+            <div class="goal-body-in"><p>Build a strong, fit and healthy body. Preserve my physical independence and stay active even at 80.</p></div>
+          </div>
+        </div>
+        <div class="goal">
+          <button class="goal-head" aria-expanded="false" aria-controls="goal-body-4">
+            <span class="goal-num">04.</span>
+            <span class="goal-title">UNLIMITED KNOWLEDGE</span>
+            <span class="goal-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></svg></span>
+          </button>
+          <div class="goal-body" id="goal-body-4">
+            <div class="goal-body-in"><p>Become a lifelong learner. Understand the world, master technology, explore science, learn practical skills and never stop questioning.</p></div>
+          </div>
+        </div>
+        <div class="goal">
+          <button class="goal-head" aria-expanded="false" aria-controls="goal-body-5">
+            <span class="goal-num">05.</span>
+            <span class="goal-title">SHIVA CONSCIOUSNESS &amp; SEVA</span>
+            <span class="goal-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></svg></span>
+          </button>
+          <div class="goal-body" id="goal-body-5">
+            <div class="goal-body-in"><p>Walk the path of Mahadev. Master my mind, practise sadhana, conquer the six inner enemies and serve every living being as Shiva. Let your devotion make you kinder, calmer, more disciplined and less controlled by kama, krodha, lobha, moha, mada and matsarya.</p></div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -165,10 +235,18 @@ function render() {
   const b = breakdown(Date.now(), TARGET_MS);
   paint('y', b.y); paint('mo', b.mo); paint('d', b.d);
   paint('h', b.h); paint('mi', b.mi); paint('s', b.s);
+  for (const id of ['sep-h-mi', 'sep-mi-s']) {
+    const separator = root.getElementById(id);
+    if (separator) separator.classList.toggle('is-lit', b.s % 2 === 0);
+  }
 
-  const frac = Math.min(1, Math.max(0, (Date.now() - START_MS) / (TARGET_MS - START_MS)));
+  // bottom hairline: a rolling 24h cycle (IST midnight → next midnight).
+  // Full at 00:00, shrinks through the day, empty at 24:00, then full again.
+  const DAY_MS = 86400000;
+  const sinceMidnight = ((Date.now() + IST) % DAY_MS + DAY_MS) % DAY_MS;
+  const dayRemaining = 1 - sinceMidnight / DAY_MS;
   const bar = root.getElementById('elapsed');
-  if (bar) bar.style.width = (frac * 100).toFixed(4) + '%';
+  if (bar) bar.style.width = (dayRemaining * 100).toFixed(4) + '%';
 }
 
 function loop() {
@@ -227,7 +305,7 @@ function paintBrief() {
   if (tag) { tag.hidden = !brief.label; tag.textContent = brief.label || ''; }
   if (time) time.textContent = brief.date || '';
 
-  list.innerHTML = brief.items.slice(0, 10).map((it, i) => `
+  list.innerHTML = brief.items.slice(0, 15).map((it, i) => `
     <a class="item" href="${esc(it.url || '#')}" target="_blank" rel="noopener noreferrer">
       <span class="rank">${String(i + 1).padStart(2, '0')}</span>
       <span>
@@ -269,18 +347,38 @@ async function tauriResize(h) {
   try { await invoke('resize_height', { h }); } catch {}
 }
 
-async function setOpen(open) {
-  const panel = root.getElementById('panel');
-  const btn   = root.getElementById('btn-news');
-  if (!panel) return;
-  if (open) {
-    await tauriResize(EXPANDED);
-    panel.classList.add('open');
-  } else {
-    panel.classList.remove('open');
-    setTimeout(() => tauriResize(COLLAPSED), 310);
+const PANELS = {
+  brief: { el: 'panel',       btn: 'btn-news'  },
+  goals: { el: 'goals-panel', btn: 'btn-goals' },
+};
+
+let fitTimer = null;
+function fitHeight() {
+  const shell = root.getElementById('shell');
+  if (!shell) return;
+  clearTimeout(fitTimer);
+  fitTimer = setTimeout(() => {
+    const h = Math.ceil(shell.getBoundingClientRect().height);
+    if (h > 0) tauriResize(h + 1);
+  }, 30);
+}
+
+async function setPanel(openName) {
+  const refs = Object.entries(PANELS).map(([name, ref]) => ({
+    name, el: root.getElementById(ref.el), btn: root.getElementById(ref.btn),
+  })).filter(r => r.el);
+  const hasOpen = refs.some(r => r.name === openName);
+
+  if (hasOpen) await tauriResize(EXPANDED);
+
+  for (const r of refs) {
+    const on = r.name === openName;
+    r.el.classList.toggle('open', on);
+    if (r.btn) r.btn.setAttribute('aria-expanded', String(on));
   }
-  if (btn) btn.setAttribute('aria-expanded', String(open));
+
+  if (hasOpen) setTimeout(fitHeight, 340);
+  else setTimeout(() => tauriResize(COLLAPSED), 310);
 }
 
 /* ── mount ──────────────────────────────────────────────────────────────── */
@@ -288,7 +386,35 @@ function mount() {
   buildSlots();
 
   const news = root.getElementById('btn-news');
-  if (news) news.onclick = () => setOpen(!root.getElementById('panel').classList.contains('open'));
+  if (news) news.onclick = () => {
+    const p = root.getElementById('panel');
+    setPanel(p && p.classList.contains('open') ? null : 'brief');
+  };
+
+  const goals = root.getElementById('btn-goals');
+  if (goals) goals.onclick = () => {
+    const p = root.getElementById('goals-panel');
+    setPanel(p && p.classList.contains('open') ? null : 'goals');
+  };
+
+  root.querySelectorAll('.goal-head').forEach(head => {
+    head.onclick = () => {
+      const goal = head.closest('.goal');
+      if (!goal) return;
+      const opening = !goal.classList.contains('open');
+      root.querySelectorAll('.goal.open').forEach(g => {
+        g.classList.remove('open');
+        const h = g.querySelector('.goal-head');
+        if (h) h.setAttribute('aria-expanded', 'false');
+      });
+      if (opening) {
+        goal.classList.add('open');
+        tauriResize(EXPANDED);
+      }
+      head.setAttribute('aria-expanded', String(opening));
+      setTimeout(fitHeight, 300);
+    };
+  });
 
   const ref = root.getElementById('btn-refresh');
   if (ref) ref.onclick = () => loadBrief(true);

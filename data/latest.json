@@ -1,91 +1,131 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "label": "ranked",
-  "generatedAt": "2026-12-20T22:20:18.434Z",
+  "generatedAt": "2026-12-21T18:57:48.124Z",
   "window": {
-    "from": "2026-12-19T18:30:00.000Z",
-    "to": "2026-12-20T18:30:00.000Z"
+    "from": "2026-12-20T18:30:00.000Z",
+    "to": "2026-12-21T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "Trade deals opened half of global economy for India: Modi",
+      "title": "How a new US bill aims to limit chip access for China's AI giants",
       "summary": null,
-      "source": "Deccan Herald, Rediff.com",
+      "source": "Reuters, Idaho Statesman",
+      "corroboration": 7,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
+      "summary": null,
+      "source": "Business Standard, BusinessLine",
+      "corroboration": 6,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOUpFd002MWlrOTZSdW9BZnlHWm12UjBKWFY5RWR6RklQX2JFZWY5bVlhSUx4VE8taDdXaWZ5eExhMDdYWVprWmdNWkhjS05MbEVZeHJnWUdMcWd5Wm1GXzZ1eG1jXzdqYjFOTzM0UkczUHh0cHZQUnFFV1pDMG9XckpTU3lHajJsRXZUaEtkc1c4VlNDc0tRdHFiQkJ1NjRseWJDZ1JycV91bURmaHcxTWhEME5nMEQwN1Zqc1NqQzYyVlJXMzNneE56WFNGR1ZUdURiZG9iZmRTLTRZMHBtVm10bEY5bjk4YWVQOE5hNGt6VnllNFHSAfsBQVVfeXFMTS1faGd2SWNtNTNLR0w0clA4RDRqUEJZdGx0VFdjN0JTeTdsckVYWlBLQW00S0NBTGs4RlZEMFlFQnNjTHZXNW5TeFh0QWc3dC1NZF91Z05FN2RHY3JNMGdQY3ZReXZkRFpRbU5pbnRTMTdnMnpXY1JFSEZ3VW44ZzdBbjRJcEFOdk1QMl9LNl9Za3pMRmtYVThLMDRNTi1MZTN3QmxwaDdQd3dCQ200b1psR09rX3V0dlR5RmM5anFua1E5eUFTS0t2VFhNcDBWc2NjYkdvMTV5bDBlVHRDODRCRFc0bWc4cURueEN2MzJ0OFcwZ1BTZGRaYU0?oc=5"
+    },
+    {
+      "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
+      "summary": null,
+      "source": "Delco Times, Mainline Media News",
+      "corroboration": 5,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pWGlDNGIwTDFhQ1kydzlSSTRwNVBrT3BlMUVzSjhCdk11RWV4ZDRoTTV5YktvYm9WWnFUUGF5NWlBSkYxUDBiOE1sWUtQOG9uNnp3Si00QjJidUl5a09NbllKc1pEaklDdm4wd08xMjBPd0I0NHc?oc=5"
+    },
+    {
+      "title": "Air India crash report will be made public once probe is complete, government says",
+      "summary": null,
+      "source": "Reuters, The Economic Times",
       "corroboration": 4,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOek5ZcFo2cWN4dmNvTGdkMWRYUHhNZXgxQUEtRGdQQXFrQVhzWmllRU1mbE55QzFaVTR5YVhaUlNLMk1idjdhaFpGZTAxcjdKcGxwTjVHTjdLN0V4bUhqNFlkY2N0cl82aldzMVowSWhXUEhmSWFGMkN0dHgyWFo3TE5jRGlRVUthbEFGX094UUJENWsydlEtVmtZZlNROVBXbTJMYzVWTEhrajlMdERHcS05UGx6bk1wWnNpczdLN3lWNk9HSlJIaHFwNk1qNmM5YVZBVzZJNA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMC1FS2FqQVdIWDV6X2xyZzJkUFNuRUVpbnZqdlFCSlN6UWpYQVo5ZUdwSkdsN0c0ZUl1VFV5dDhzMDZ5S3NORWpfMExNZGdfVk03Vk4wUUdGaDlTdzFDVHNGRGdtTHV1RlFVMkFBS19US0FKRzYzcTJIazZJdDZOUEoyR095am9VRURmdmUzYk9NM2tyZUw1NDZZNWo2aHlZZ2g2Z0FFRDA3MGhHblVMZkFzNXZaTnZWc3VENGdDWHk2Zw?oc=5"
     },
     {
-      "title": "PM Modi Says New Trade Deals Open 50% Of World's Economy To India",
+      "title": "upGrad invests Rs 38 Cr in medical AI startup Lymph Labs",
       "summary": null,
-      "source": "NDTV Profit, The Times of India",
-      "corroboration": 3,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREtXeU50UjA1Ym0xSEdfNnRkTjgxdVRYZkU1bFRtQTZLNFhYYlRxX3M4R2pmaXNpZTUyM1dXYXpTYXR3WDNMZ3hyZ3VYNXY0WEdlblhCTDFCWHh3dUlVNjd2VllQRkNna3JOUGFyN3RIY3RMQ0dqdVpQSzVmWlhJYm5UdDFSc0gtQWV3QVlFQVJUaTNiazJWSXlKLU9uWDlWaGc?oc=5"
+      "source": "YourStory.com, ET Entrepreneur",
+      "corroboration": 4,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1lCcHFKM2dXX2QxZ2dnQmRlNVNHb1dUbllSRklMeXM5XzF0bEsyaVRoaFR1c2hYcE12OFUwdFdlTzUzRkRoMHhuR0hsVm9rYmlILTY3bzhGOUF0RUFybGM2QVV6WTRHeVI3VDlqWXgyNGpfd2tnT0xoRHNnZjFsSWVuZjV4S1ZFM1JyVTBnQQ?oc=5"
     },
     {
-      "title": "Pakistan and India summon diplomats over border incident",
+      "title": "Sam Altman spends $30 million on a doomsday prep compound",
       "summary": null,
-      "source": "Al Jazeera, Reuters",
+      "source": "WPEC, KSNV",
       "corroboration": 3,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXNCQ0NFZlE1V1pjNVo0ZHNyM3I2aDhyYTNucVNwNkZ1dDhkTFJPVFlWQ2VOWURUUnJvRWQ2Si0ydm9jT1VWa3BNeEIwcjYyRzVUMmdzWGhXTmFaa1JaUTJ0MjhPMk9XcHAtTXN3eWxZdUZJT251aGVOXzJCNzZGbWNUcGpUZ2ZvdV9uNEpvQi1YcXVnTlVsNWdRMTFWUFXSAaQBQVVfeXFMUHYzZ1dwZU9SUkw0emRrVkktM1pUSFNGMlF2NzNzbHdXSDZ5UzB0ZXdmeURYSnB4LUVMdXVjQy1YSEtPeGRxS2FiWmxwWWd6MlAzRjd0UlI2VS1iTl95OElKX1p4Z3p4RDRrWFZhc09XUlVsa2dPUkVWWUY2Tkx1cl9jSXdadGlNRUpSa0lrMEszVFZSX3pFSWRDcTdrV2ZUM01jQno?oc=5"
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb1hGOXdfblFWbWFKdWJPcnhESnMxdXNsWFZWZkd5VEV0NDBnRGY2WHgxUmJzSzI4N3JnWXhsaEgtN2M1T3E5N2ktcmlUTXR6YUtqTEQxVk16Qm9QNnVZUmVZQTJUam1BTEI2dnVCSzZUQTA4SEpGYkRXX3E0V0RrRXZFMXI1dkFQajRTb1Z0N1ZtSm1PYldwaDdCbG1KTW1JNzhfSER2U3hHN2JQdmlhX1NxUEtEdkhNU0lYUW80ek41eU1VVnNSUXNSdEI1N01q?oc=5"
     },
     {
-      "title": "3FS: High Performance Distributed Filesystem",
+      "title": "Anthropic faces criticism after Claude restrictions on AI research",
+      "summary": null,
+      "source": "The 420.in, ET Entrepreneur",
+      "corroboration": 3,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0lUdkJjQnZuWGJxLV9DeWFnakhXR3hDdUZTeV9qcEs0aDRLcS1BYU95U3Z6NFJIdjZIb29Say14QzIxNWpuZldmQjJDc1ZZVUJ4eUVRcXp5U01XRThjMVhUc2ZNSnVmbTVyZHhkbmNmWllHQXdtSll4ejFtS0c1bHRWYmVXNXNZcXhpQmRValA2d3pSczdySGlpNmxNX0FkTjN6ZnB3Ry01djk5OFR1UzM2QnJscTdDSTdHMEZwUktaZ1RhV2tTRGhyWS1STTlu0gHQAUFVX3lxTE9LSVR2QmNCdm5YYnEtX0N5YWdqSFdHeEN1RlN5X2pwSzRoNEtxLUFhT3lTdno0Ukh2Nkhvb1JrLXhDMjE1am5mV2ZCMkNzVllVQnh5RVFxenlTTVdFOGMxWFRzZk1KdWZtNXJkeGRuY2ZaWUdBd21KWXh6MW1LRzVsdFZiZVc1c1lxeGlCZFVqUDZ3elJzN3JIaWk2bE1fQWROM3pmcHdHLTV2OTk4VHVTMzZCcmxxN0NJN0cwRnBSS1pnVGFXa1NEaHJZLVJNOW4?oc=5"
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://github.com/deepseek-ai/3fs"
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
     },
     {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "title": "The Anti-Singularity",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html"
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057"
     },
     {
-      "title": "Block Anthropic traffic from your websites",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
-      "category": "ai",
-      "url": "https://github.com/LEXUGE/robotic"
+      "category": "tech",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
     },
     {
-      "title": "Ask HN: Future of AI?",
+      "title": "43 Killed In Sudan Gold Mine Collapse: Report",
       "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "ai",
-      "url": "https://news.ycombinator.com/item?id=50977135"
-    },
-    {
-      "title": "Video. Latest news bulletin",
-      "summary": null,
-      "source": "Euronews.com, Euronews",
+      "source": "Hindustan Times, NDTV",
       "corroboration": 2,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdXlyX2R2Q1VXb3BBUV9fQ1F3QmJPZ2MyWDdyN2ZsalNadFdfeld0YmwyZEZOSnR0SzlXZS00RnUxOHFzbFQ0NnRxTksweFVfVlNWZXV1MHZQOXJmVmlFUE9jd0ZaclVHdm96dldjR2pLdHVQX3NONE1IQ1ZEMEdwZkx3UnJ0M0ZnYWlyYlhvVjRqS1k?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1V3UU9pUEJqSkp4eEFCSW05Umltc2tKTTMwMU1oM2dWZ1JsTTllYlRVRE9kdnNZNmxQbEtlMm9kMGFiam1Fci1XcU03czBjWmw0Q0d3dmRJcWNZZ2t2czNPeXZ1bnBWbk1rZzBhMDY3RXROY2d3XzBnYmE1QUhvdmtCRzJjZnBKUUNoaC130gGWAUFVX3lxTE1iZjdEUnlTV0JFNlQyOWlLLVVHTF80V1A1MFRrTFA1a00wSjVRUUhLZ3Jjbm5JLTFjOTFTTTh4YjNvMnN6bHdMTHhEWHZCcDhPZDRCSW16MC1nMm5hV2FQcTZIS0lBTEZFUWRDbXBrenZLTk1GZ0JJc2VGZnRvbTh1VmthR3o2WlR0STI1QUhuTlIteFoxQQ?oc=5"
     },
     {
-      "title": "Jordan hangs nine convicted of terrorism offences",
+      "title": "Several Indians Among 12 Killed After Truck Collides With Bus In UAE",
       "summary": null,
-      "source": "Hindustan Times, Hürriyet Daily News",
+      "source": "NDTV, Hindustan Times",
       "corroboration": 2,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkthcXlJUUZnWF96NXFyQkhBLXdfaVppS3FRdmF5ZFJuUGc2bHJrZjRzdVNxck9RMnlENHZKQVVYRloySFlaWWFTQjZ0YXBnSU5SZWJ1MHpJeGNiekFTSkg2MVloMXhrOXhNRHM5OGhVUEN0clowZXhmWm16VVdTTHoyWlVMQlZUN2xqYi1JcHFTTktXanFRNV9NdnVNVGtMVWFUU2NNdnlQaVlKTzNXMUln0gG3AUFVX3lxTE8xUERQZWUwUVVFdmZyQW1zd0lqYUZhejZibktubVI5R2p3WktZVkhZNG8tVndXUXl6QXdueFBYcDh6UE4wR2h3eFJ2OWQzODdENnA3Uk5PMnVsanNuT2llZmVJbVg1ckRDZmRqalIyeUlidmxuQmVaRUktVEd4MWdfZUlrR01LZnZuSzhMb09oY21pNnZKOWJXb1F4Vzg5UTJvb2tLLWZTQ0tQWjNBS0tHTWhFTlA4QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFR1V2U2NUZOU1FWRW1qZTdGbm9neVl2Ylo2Q2dENTRFVlp5OVVjSVB0aE43cFFlVG1LODJKeWlmS054N2xVWm5UMzVZc0hubkMtem9Wc1UzTlVpVWU2dk1qdUptek15R1BGXzVKVFg4OExaNDJVV2JRckpmM2MxN3pRRnoxM0x5bDhQcXpOWGtsOG9ma0c1Mkx6NXlBU2xXNFhxN0MtcEdETUR4TWfSAbYBQVVfeXFMUDRYOG8xdThoZVNjUTAwUmRQME9fMlhxbGFISS1sQWZCZHYzYzhZQTRPYkhUbmxYVTFVdHIyUDEyem5kdnJRRkFyaVAwX3piTVhWaUR0ajdFbll0MXA2blZiakxuV2VSZ0VJaEZuc1FMMHZ6QkVmTkxRWUFNU1pfY1JwUlFyeEU0a1ZPcDE3OVUwYXV1bVk4Wlk4Z1Vlc21vT0pYbjJiLXRtbWlDOTBuMEdNMU5jZ0E?oc=5"
     },
     {
-      "title": "Scientists find a surprising connection between panda urine and female reproduction",
+      "title": "Nagaland bags national NAKSHA, All India SKOCH awards",
       "summary": null,
-      "source": "The Brighter Side of News",
+      "source": "MorungExpress, Nagaland Tribune",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVF9aOS1xZ2dIbldfTFlMRHU3X3pzTWo4cDRCbUktSEc5VGNyOFBwRWk2V2xLMVNfYno5ZTBWOHhVYjdkS2oxOFFEOGJ2alcxRHNEaVNQQ2ZyWkJzUkVkNG1GdnFJUFhOeFByZEtvODFyMGo0Zm1ZZFhsLWlDNkp6RjhvdHdsb3M5SlE?oc=5"
+    },
+    {
+      "title": "Oxford scientists join forces with GSK in major research deal",
+      "summary": null,
+      "source": "Oxford Mail, This Is Oxfordshire",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORENnRmFPaTRFbjJfWFZhdl8wcFFpS0l2U3F3YW05OGVQbWUwZm1hWFNmdkZxWkxfZFp5S2tJRHdkRFc2a21ZcFN5TTcwNVhWdUdrZnB2SW5qdTBybEltM0tYc0hFVlhnWlVTTFRrMXRZN0p0ZkgtLV9HSTI0SzdRWFVqSHE0cTF6NDBFbzE0LTNGNXpHdWRkV1Z5dXVyUQ?oc=5"
+    },
+    {
+      "title": "Annual Research Forum honours 14 National Research Award winners",
+      "summary": null,
+      "source": "Oman Observer",
       "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOXVnNWo4aExZMDRMMThNaFRMcUZjMmduTmJtQWhsaXcyMkpjNjRpVFhRalBfbnZOUVAwcjFIelZRUzZCTGsxVHhndlRjRDBkMGVPVlZtUTNBX1YxVmI1UFoyejF2dGRCbzFJb0lFRmRlZlE5RGRvMWFJU3dlRHpCUGRfSnFOODRBZC11cjZWZmZwRDl4Q09IRkV6MkpLd1NtaGdQSExBZ3FEMHZ6Wm1ydTBMN0hPNXh4d0w1d1A5QQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXdya3RwZ3hibHlkUHVURlhMakZoRkVVSTd3bldUYkl0NTQ0clpCb1pFZUtsSldFMVYtMC03UV9HRDBndGNBRHhMSVRkMVRQdGpuNHI1V2lLUkY2b1FlS1VGeE4zQ01mNk01NjNoRll2VUpvaERuRjB6SHlfek9PZFpwME5UQ1I3YVc1RF9JbGRzaDFjU0JrSFRnZlFoLUZQTDlpOGc1VklCcUM1TmxqWDN2Y9IBWkFVX3lxTE5sT0dJTUhOclNwN25GbFJsVmRnMVBmVF8wbnk4NzFSUG9PMlpvYUZya1hrNjVIeHo5bHc1a043b2JpQXRibWxlczRPdURqX0tIY2pORWNGSXdHdw?oc=5"
     }
   ]
 }

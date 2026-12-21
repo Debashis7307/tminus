@@ -2,7 +2,7 @@
 /* ══════════════════════════════════════════════════════════════════════════
    build-brief.mjs
    Runs once a day in GitHub Actions. Fetches, dedupes, ranks and writes the
-   day's top ten to data/latest.json plus a dated archive file.
+   day's top fifteen to data/latest.json plus a dated archive file.
 
    Zero dependencies on purpose: CI needs no install step, and there is no
    lockfile to rot.
@@ -31,21 +31,29 @@ const gnews = q =>
   `https://news.google.com/rss/search?q=${encodeURIComponent(q)}+when:2d&hl=en-IN&gl=IN&ceid=IN:en`;
 
 const FEEDS = [
-  { url: gnews('India'),                        category: 'india',   weight: 1.00 },
-  { url: gnews('India policy OR economy OR ISRO OR government'), category: 'india', weight: 0.95 },
-  { url: gnews('world news'),                   category: 'world',   weight: 1.00 },
-  { url: gnews('geopolitics OR conflict OR summit'), category: 'world', weight: 0.90 },
-  { url: gnews('artificial intelligence'),      category: 'ai',      weight: 1.00 },
-  { url: gnews('science research discovery'),   category: 'science', weight: 0.85 },
+  { url: gnews('India'),                        category: 'india',   weight: 0.95 },
+  { url: gnews('India policy OR economy OR ISRO OR government'), category: 'india', weight: 0.90 },
+  { url: gnews('world news'),                   category: 'world',   weight: 0.95 },
+  { url: gnews('geopolitics OR conflict OR summit'), category: 'world', weight: 0.85 },
+  // AI is the centre of gravity now: new models, labs, benchmarks and chips.
+  { url: gnews('artificial intelligence'),      category: 'ai',      weight: 1.10 },
+  { url: gnews('OpenAI OR ChatGPT OR GPT-5 OR Sam Altman'), category: 'ai', weight: 1.10 },
+  { url: gnews('Anthropic OR Claude OR Claude AI'), category: 'ai', weight: 1.10 },
+  { url: gnews('DeepSeek OR Qwen OR Chinese AI model OR Alibaba AI OR Baidu AI'), category: 'ai', weight: 1.05 },
+  { url: gnews('AI model launch OR AI benchmark OR AI research breakthrough OR AI innovation'), category: 'ai', weight: 1.05 },
+  { url: gnews('AI data center OR Nvidia OR AI chips OR GPU'), category: 'tech', weight: 1.05 },
+  { url: gnews('Microsoft AI OR Google AI OR Meta AI OR Amazon AI'), category: 'tech', weight: 1.00 },
   { url: gnews('technology'),                   category: 'tech',    weight: 0.95 },
   { url: gnews('software OR chips OR startup funding'), category: 'tech', weight: 0.85 },
+  { url: gnews('science research discovery'),   category: 'science', weight: 0.85 },
   // Direct publisher feeds. Many big outlets 403 datacenter IPs, so these are
   // best-effort only; Google News proxies the same publishers and always works.
-  { url: 'https://techcrunch.com/feed/',        category: 'tech',    weight: 0.85 },
+  { url: 'https://techcrunch.com/feed/',        category: 'tech',    weight: 0.90 },
 ];
 
-/* Ten per bucket, so a loud AI day can't swallow the whole brief. */
-const QUOTA = { india: 3, world: 2, ai: 2, tech: 2, science: 1 };
+/* Fifteen per day, weighted toward AI and tech so a loud news day still
+   leaves room for India, world and science. */
+const QUOTA = { india: 2, world: 2, ai: 5, tech: 4, science: 2 };
 
 /* ── tiny RSS/Atom reader ─────────────────────────────────────────────────── */
 const strip = s => String(s)
@@ -128,6 +136,29 @@ const tokens = t => new Set(
    .filter(w => w.length > 2 && !STOP.has(w))
 );
 
+/* Light stemmer + IDF-weighted similarity. Used only when picking the final
+   list: two outlets covering the same story rarely share headline wording,
+   but they share rare entities ("microsoft", "nadella", "openai").        */
+const stem = w => {
+  if (w.length > 5) {
+    if (/ies$/.test(w)) return w.slice(0, -3) + 'y';
+    if (/ing$/.test(w)) return w.replace(/ing$/, '');
+    if (/ed$/.test(w))  return w.replace(/ed$/, '');
+    if (/es$/.test(w))  return w.replace(/es$/, '');
+    if (/s$/.test(w) && !/ss$/.test(w)) return w.slice(0, -1);
+  }
+  return w;
+};
+const stemBag = t => new Set(
+  String(t).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/)
+    .map(stem).filter(w => w.length > 1 && !STOP.has(w))
+);
+const capsOf = t => new Set(
+  (String(t).match(/[A-Za-z0-9]+/g) || [])
+    .filter(w => /^[A-Z]/.test(w) && w.length > 1 && !STOP.has(w.toLowerCase()))
+    .map(w => stem(w.toLowerCase()))
+);
+
 function jaccard(a, b) {
   let hit = 0;
   for (const w of a) if (b.has(w)) hit++;
@@ -183,9 +214,12 @@ async function curate(cands) {
     `${i}. [${c.category}] ${c.title} (${c.sources.size} sources)`).join('\n');
 
   const prompt =
-`Below are candidate news stories from ${DATE}. Choose the 10 most important and
+`Below are candidate news stories from ${DATE}. Choose the 15 most important and
 write a one-sentence summary of each in your own words. Do not copy headline
-wording. Aim for a mix across categories.
+wording. Focus on AI and technology: new AI models, OpenAI, Anthropic, Claude,
+GPT, Chinese AI labs (DeepSeek, Qwen, Alibaba, Baidu), data centres, AI chips,
+benchmarks, AI breakthroughs and big tech companies. Keep a couple of India,
+world and science items too.
 
 ${menu}
 
@@ -198,7 +232,7 @@ Reply with JSON only, no markdown fence:
       {
         method: 'POST',
         headers: { authorization: `Bearer ${tok}`, 'content-type': 'application/json' },
-        body: JSON.stringify({ max_tokens: 1400, messages: [{ role: 'user', content: prompt }] }),
+        body: JSON.stringify({ max_tokens: 2000, messages: [{ role: 'user', content: prompt }] }),
         signal: AbortSignal.timeout(60000),
       });
     const j = await r.json();
@@ -237,24 +271,47 @@ async function main() {
   console.log(`${clusters.length} clusters after dedup`);
 
   // fill quotas first, then top up from whatever is left
+  const N = clusters.length;
+  for (const c of clusters) { c.bag = stemBag(c.title); c.caps = capsOf(c.title); }
+  const df = new Map();
+  for (const c of clusters) for (const w of c.bag) df.set(w, (df.get(w) || 0) + 1);
+  const idf = w => Math.log((N + 1) / ((df.get(w) || 0) + 1)) + 1;
+  const sim = (a, b) => {
+    let shared = 0, union = 0;
+    for (const w of a) { const x = idf(w); if (b.has(w)) shared += x; union += x; }
+    for (const w of b) if (!a.has(w)) union += idf(w);
+    return union ? shared / union : 0;
+  };
+  // Same story, different wording: they share a proper noun AND enough rare
+  // terms. Generic overlaps ("national award") don't count without one.
+  const nearDup = (c, list) => list.some(o => {
+    if (sim(o.bag, c.bag) >= 0.45) return true;
+    let sharedW = 0, sharedCap = false;
+    for (const w of c.bag) if (o.bag.has(w)) {
+      sharedW += idf(w);
+      if (c.caps.has(w) && o.caps.has(w)) sharedCap = true;
+    }
+    return sharedCap && sharedW >= 8.5;
+  });
+
   const chosen = [], used = new Set();
   for (const [cat, n] of Object.entries(QUOTA)) {
     let k = 0;
     for (const c of clusters) {
-      if (k >= n || used.has(c) || c.category !== cat) continue;
+      if (k >= n || used.has(c) || c.category !== cat || nearDup(c, chosen)) continue;
       chosen.push(c); used.add(c); k++;
     }
   }
   for (const c of clusters) {
-    if (chosen.length >= 10) break;
-    if (!used.has(c)) { chosen.push(c); used.add(c); }
+    if (chosen.length >= 15) break;
+    if (!used.has(c) && !nearDup(c, chosen)) { chosen.push(c); used.add(c); }
   }
   chosen.sort((a, b) => score(b) - score(a));
 
-  const summaries = await curate(chosen.slice(0, 18));
+  const summaries = await curate(chosen.slice(0, 25));
   const byIndex = new Map((summaries || []).map(s => [s.i, s.summary]));
 
-  const items = chosen.slice(0, 10).map((c, i) => ({
+  const items = chosen.slice(0, 15).map((c, i) => ({
     title: c.title,
     // headline + link only, never article text: small payload and legally clean
     summary: byIndex.get(i) || null,

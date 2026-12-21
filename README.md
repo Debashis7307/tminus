@@ -220,7 +220,9 @@ wake.
 
 **Digits sit in fixed-width slots**, one element per digit, so nothing shifts as
 values change regardless of whether the typeface has tabular figures. Only
-digits that actually changed re-animate.
+digits that actually changed re-animate. Small amber dots distinguish the
+year/month/day groups, and the hour/minute and minute/second colons pulse with
+each countdown second.
 
 Change the target date in `CFG` at the top of `web/app.js`.
 

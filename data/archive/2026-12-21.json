@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "label": "ranked",
-  "generatedAt": "2026-12-21T18:57:48.124Z",
+  "generatedAt": "2026-12-22T01:22:14.846Z",
   "window": {
     "from": "2026-12-20T18:30:00.000Z",
     "to": "2026-12-21T18:30:00.000Z"
@@ -10,34 +10,10 @@
     {
       "title": "How a new US bill aims to limit chip access for China's AI giants",
       "summary": null,
-      "source": "Reuters, Idaho Statesman",
-      "corroboration": 7,
+      "source": "Reuters, Philenews",
+      "corroboration": 8,
       "category": "ai",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5"
-    },
-    {
-      "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
-      "summary": null,
-      "source": "Business Standard, BusinessLine",
-      "corroboration": 6,
-      "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOUpFd002MWlrOTZSdW9BZnlHWm12UjBKWFY5RWR6RklQX2JFZWY5bVlhSUx4VE8taDdXaWZ5eExhMDdYWVprWmdNWkhjS05MbEVZeHJnWUdMcWd5Wm1GXzZ1eG1jXzdqYjFOTzM0UkczUHh0cHZQUnFFV1pDMG9XckpTU3lHajJsRXZUaEtkc1c4VlNDc0tRdHFiQkJ1NjRseWJDZ1JycV91bURmaHcxTWhEME5nMEQwN1Zqc1NqQzYyVlJXMzNneE56WFNGR1ZUdURiZG9iZmRTLTRZMHBtVm10bEY5bjk4YWVQOE5hNGt6VnllNFHSAfsBQVVfeXFMTS1faGd2SWNtNTNLR0w0clA4RDRqUEJZdGx0VFdjN0JTeTdsckVYWlBLQW00S0NBTGs4RlZEMFlFQnNjTHZXNW5TeFh0QWc3dC1NZF91Z05FN2RHY3JNMGdQY3ZReXZkRFpRbU5pbnRTMTdnMnpXY1JFSEZ3VW44ZzdBbjRJcEFOdk1QMl9LNl9Za3pMRmtYVThLMDRNTi1MZTN3QmxwaDdQd3dCQ200b1psR09rX3V0dlR5RmM5anFua1E5eUFTS0t2VFhNcDBWc2NjYkdvMTV5bDBlVHRDODRCRFc0bWc4cURueEN2MzJ0OFcwZ1BTZGRaYU0?oc=5"
-    },
-    {
-      "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
-      "summary": null,
-      "source": "Delco Times, Mainline Media News",
-      "corroboration": 5,
-      "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pWGlDNGIwTDFhQ1kydzlSSTRwNVBrT3BlMUVzSjhCdk11RWV4ZDRoTTV5YktvYm9WWnFUUGF5NWlBSkYxUDBiOE1sWUtQOG9uNnp3Si00QjJidUl5a09NbllKc1pEaklDdm4wd08xMjBPd0I0NHc?oc=5"
-    },
-    {
-      "title": "Air India crash report will be made public once probe is complete, government says",
-      "summary": null,
-      "source": "Reuters, The Economic Times",
-      "corroboration": 4,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMC1FS2FqQVdIWDV6X2xyZzJkUFNuRUVpbnZqdlFCSlN6UWpYQVo5ZUdwSkdsN0c0ZUl1VFV5dDhzMDZ5S3NORWpfMExNZGdfVk03Vk4wUUdGaDlTdzFDVHNGRGdtTHV1RlFVMkFBS19US0FKRzYzcTJIazZJdDZOUEoyR095am9VRURmdmUzYk9NM2tyZUw1NDZZNWo2aHlZZ2g2Z0FFRDA3MGhHblVMZkFzNXZaTnZWc3VENGdDWHk2Zw?oc=5"
     },
     {
       "title": "upGrad invests Rs 38 Cr in medical AI startup Lymph Labs",
@@ -50,66 +26,90 @@
     {
       "title": "Sam Altman spends $30 million on a doomsday prep compound",
       "summary": null,
-      "source": "WPEC, KSNV",
+      "source": "The National News Desk, WJAC",
       "corroboration": 3,
       "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb1hGOXdfblFWbWFKdWJPcnhESnMxdXNsWFZWZkd5VEV0NDBnRGY2WHgxUmJzSzI4N3JnWXhsaEgtN2M1T3E5N2ktcmlUTXR6YUtqTEQxVk16Qm9QNnVZUmVZQTJUam1BTEI2dnVCSzZUQTA4SEpGYkRXX3E0V0RrRXZFMXI1dkFQajRTb1Z0N1ZtSm1PYldwaDdCbG1KTW1JNzhfSER2U3hHN2JQdmlhX1NxUEtEdkhNU0lYUW80ek41eU1VVnNSUXNSdEI1N01q?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTGJwaWI5RUdPVTk5TUkyRFo5YV9pVHFJczRvZHNXSGRDQnFZMnFUUkhkU25HNDdzNnZTTFpQQlNOcGdaZF96cF9QanJ3ai1sd09pZkZMcS1kdjI2NTkzVDBMZTF0Sl9aOW53UnFxYm5TUGFxd2J3S3VpOVpUQ3dhZEg1UC1LRHZGd1NoNkk5U2drWW8xcjFKWFl4Rk56X1c3WWhWVmRwMEZOQUZ2NnBsX1ZZMkVuZEgtb3d6d2tKakF3c1ZKamoxeGJpOEhFcDFUU2xLMUZFWXU2TWl4WVRiWHlUV2w?oc=5"
     },
     {
-      "title": "Anthropic faces criticism after Claude restrictions on AI research",
+      "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
       "summary": null,
-      "source": "The 420.in, ET Entrepreneur",
+      "source": "Daily Herald, Los Angeles Daily News",
       "corroboration": 3,
       "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS0lUdkJjQnZuWGJxLV9DeWFnakhXR3hDdUZTeV9qcEs0aDRLcS1BYU95U3Z6NFJIdjZIb29Say14QzIxNWpuZldmQjJDc1ZZVUJ4eUVRcXp5U01XRThjMVhUc2ZNSnVmbTVyZHhkbmNmWllHQXdtSll4ejFtS0c1bHRWYmVXNXNZcXhpQmRValA2d3pSczdySGlpNmxNX0FkTjN6ZnB3Ry01djk5OFR1UzM2QnJscTdDSTdHMEZwUktaZ1RhV2tTRGhyWS1STTlu0gHQAUFVX3lxTE9LSVR2QmNCdm5YYnEtX0N5YWdqSFdHeEN1RlN5X2pwSzRoNEtxLUFhT3lTdno0Ukh2Nkhvb1JrLXhDMjE1am5mV2ZCMkNzVllVQnh5RVFxenlTTVdFOGMxWFRzZk1KdWZtNXJkeGRuY2ZaWUdBd21KWXh6MW1LRzVsdFZiZVc1c1lxeGlCZFVqUDZ3elJzN3JIaWk2bE1fQWROM3pmcHdHLTV2OTk4VHVTMzZCcmxxN0NJN0cwRnBSS1pnVGFXa1NEaHJZLVJNOW4?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BXzdNMW1yZHp1VlpXX1Z4cEVvalNlZzhQOHM3cExzZW9GS3pLa2dCU3JPLWRpZEt1QVVrWEN2Qjd5bWt5YVlLRnVrR2Z3SjJLVkw1RjJzQ3ItTFctd2s3dkdmcjJsZ2ZSNlVqc1VZQ3NZRWdQaWxv?oc=5"
     },
     {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "title": "Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips",
       "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
+      "source": "The Motley Fool, The Globe and Mail",
+      "corroboration": 3,
       "category": "tech",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTEFhTEY1UzhwbGhiQllpeDgycmtNQTc2VHdfZTZ0YzBHQVpXWmFnSnhUaUFIaFNiUV9pR21tQ3lmV0ExWVdkdmducER3bU9tZjJuaEczc3dMcDIyS3dXSXhqd1lGOVFTVXZnMU12VHdtbnBFQldCaDF5UC1oVVM2eWxZWGNDTFBVNTFjMGppMWE2am5GcVJXR3ZYQ2NvSjdjcENudkFEQXlDR285NWpPalJMUlNZR09vbUQ5MU1fbEczUzVtZWpj?oc=5"
     },
     {
-      "title": "The Anti-Singularity",
+      "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming",
       "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
+      "source": "The Economic Times, CNA",
+      "corroboration": 3,
       "category": "tech",
-      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057"
-    },
-    {
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "tech",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
-    },
-    {
-      "title": "43 Killed In Sudan Gold Mine Collapse: Report",
-      "summary": null,
-      "source": "Hindustan Times, NDTV",
-      "corroboration": 2,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1V3UU9pUEJqSkp4eEFCSW05Umltc2tKTTMwMU1oM2dWZ1JsTTllYlRVRE9kdnNZNmxQbEtlMm9kMGFiam1Fci1XcU03czBjWmw0Q0d3dmRJcWNZZ2t2czNPeXZ1bnBWbk1rZzBhMDY3RXROY2d3XzBnYmE1QUhvdmtCRzJjZnBKUUNoaC130gGWAUFVX3lxTE1iZjdEUnlTV0JFNlQyOWlLLVVHTF80V1A1MFRrTFA1a00wSjVRUUhLZ3Jjbm5JLTFjOTFTTTh4YjNvMnN6bHdMTHhEWHZCcDhPZDRCSW16MC1nMm5hV2FQcTZIS0lBTEZFUWRDbXBrenZLTk1GZ0JJc2VGZnRvbTh1VmthR3o2WlR0STI1QUhuTlIteFoxQQ?oc=5"
-    },
-    {
-      "title": "Several Indians Among 12 Killed After Truck Collides With Bus In UAE",
-      "summary": null,
-      "source": "NDTV, Hindustan Times",
-      "corroboration": 2,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFR1V2U2NUZOU1FWRW1qZTdGbm9neVl2Ylo2Q2dENTRFVlp5OVVjSVB0aE43cFFlVG1LODJKeWlmS054N2xVWm5UMzVZc0hubkMtem9Wc1UzTlVpVWU2dk1qdUptek15R1BGXzVKVFg4OExaNDJVV2JRckpmM2MxN3pRRnoxM0x5bDhQcXpOWGtsOG9ma0c1Mkx6NXlBU2xXNFhxN0MtcEdETUR4TWfSAbYBQVVfeXFMUDRYOG8xdThoZVNjUTAwUmRQME9fMlhxbGFISS1sQWZCZHYzYzhZQTRPYkhUbmxYVTFVdHIyUDEyem5kdnJRRkFyaVAwX3piTVhWaUR0ajdFbll0MXA2blZiakxuV2VSZ0VJaEZuc1FMMHZ6QkVmTkxRWUFNU1pfY1JwUlFyeEU0a1ZPcDE3OVUwYXV1bVk4Wlk4Z1Vlc21vT0pYbjJiLXRtbWlDOTBuMEdNMU5jZ0E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPSmxhc2dwN0dxNUlvNFJSSkR5M2hGWlhreG5nRzlVbnZBbVpJaW93eTZpcUdMVmc3bHRzVHhvQTQ5WVVKT0l1UmZkd2g0LUhXTVE3SDZSQ1N3ZXY0S05EOFptQUtmQm5WU0kxQVlQZEFBdDRDeWxhZTM2UXpBNlExQmhxZUNNbFlqOHhOVjVWTHgxeTdLTDNnWHZCWU80WWROTjVpdTdnQlpJNTB6NTIzR0g2NDM5b1JEYkJtbU5kUDNqVlgyRTJxcVh3czhmR0FvQ3dFdXRsLWVtWHY2TWpjWElUcFc1MGhVUEVxdmNWTmFfQnBlRzhXMEhhSU5xZzR6a0E4WW85UkllYjVCbWVkbEhGQWI1eHcycm50WkdNNjR5YnFQQWdseDBhcXMwcng00gHYAUFVX3lxTFBQeUFDeEZELXJiRkxGaHdvN2ZtMzZzYUhDUmhjZnNFS0NnUUJURjZoUEFWVkhHNi1pRV9TeVRPSkxMNkJVRnNvMk9mdXdsS2VEUG1Db1Z0Zl83aEhiaGhyb21PUm12aFhCZTVMNGkyOW8xYmx1TnljMzV6RnlkT0xnZzVXdzg2U1VyNHpqQW1EN1J4SUgwVFdtWkdWelh3MTVPdjhORHRrUDlUdXd3SmluNFBrWU9FWWZ4OTcxdnUzRUs0VVpiNG5rUW1PWFRoUlNKY1hWc240Tg?oc=5"
     },
     {
       "title": "Nagaland bags national NAKSHA, All India SKOCH awards",
       "summary": null,
-      "source": "MorungExpress, Nagaland Tribune",
-      "corroboration": 2,
+      "source": "DIPR Nagaland, Nagaland Tribune",
+      "corroboration": 3,
       "category": "india",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVF9aOS1xZ2dIbldfTFlMRHU3X3pzTWo4cDRCbUktSEc5VGNyOFBwRWk2V2xLMVNfYno5ZTBWOHhVYjdkS2oxOFFEOGJ2alcxRHNEaVNQQ2ZyWkJzUkVkNG1GdnFJUFhOeFByZEtvODFyMGo0Zm1ZZFhsLWlDNkp6RjhvdHdsb3M5SlE?oc=5"
+    },
+    {
+      "title": "Air India crash report will be made public once probe is complete, government says",
+      "summary": null,
+      "source": "Reuters, Arab News",
+      "corroboration": 3,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMC1FS2FqQVdIWDV6X2xyZzJkUFNuRUVpbnZqdlFCSlN6UWpYQVo5ZUdwSkdsN0c0ZUl1VFV5dDhzMDZ5S3NORWpfMExNZGdfVk03Vk4wUUdGaDlTdzFDVHNGRGdtTHV1RlFVMkFBS19US0FKRzYzcTJIazZJdDZOUEoyR095am9VRURmdmUzYk9NM2tyZUw1NDZZNWo2aHlZZ2g2Z0FFRDA3MGhHblVMZkFzNXZaTnZWc3VENGdDWHk2Zw?oc=5"
+    },
+    {
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/"
+    },
+    {
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://simmsreeve.com/blog/lucky/"
+    },
+    {
+      "title": "OpenAI Voyager",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://openai.com/index/voyager/"
+    },
+    {
+      "title": "Devnagri AI Honoured for Regional Language Accessibility at Bharat Collection Summit 2026",
+      "summary": null,
+      "source": "CXOToday.com, IT Voice Media",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUy1QQjNzU0FBUGt2aDBOU0ppQXRoT1RwdHZ2LXJQWE9ULXdURkw0ODgtaG9wVzFOOFBBeHhZZVJaaFdmMXQ4YlVUbmgwOWIzb0JlTkVHMnhQbnlPR1F6YlpmTGRDSXkwX0NxX1VrTEJjaVQ3cDZYaVd3c3JaMGUtVDBDcFdoT0I1OXRtU281WlBTQkhkNkJvUXQwb1ZoNGgwOUFfMjlmQ0RzdVdvVklkUjJpLWlqQm9xUXZzOUZSaWYzd1Nv?oc=5"
+    },
+    {
+      "title": "IIRIS’s Secure India Summit Highlights India’s Need to Operate as One Integrated Security Unit",
+      "summary": null,
+      "source": "TheWire.in, CIO&Leader",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGxEeEhtUTY4MWduUExpWjBJVl9hZ01fR2oyamhrS2FzcURrd1JEVUVlSXdXTlFfNndxajJNUExEbEF0QTZDTGpiejVTeXhMbkJiZ0NHWHdaODV6bVlDeUl4SkZ4RzRHQ0QtMjNKaFNTX2tzamZGLS1DaGVZSnJ3SmlxLWxscDU5b1BNNVh0amt1UUJWNGZkWHlxbmdFaklRUDJiUEFwT0RTdVAwdUFmMU42U0JQMDQ1bGJNUVZKdExGWjFZMU8teDRwUVlkMXJQ0gHQAUFVX3lxTE1UbER4SG1RNjgxZ25QTGlaMElWX2FnTV9HajJqaGtLYXNxRGt3UkRVRWVJd1dOUV82d3FqMk1QTERsQXRBNkNMamJ6NVN5eExuQmJnQ0dYd1o4NXptWUN5SXhKRnhHNEdDRC0yM0poU1Nfa3NqZkYtLUNoZVlKcndKaXEtbGxwNTlvUE01WHRqa3VRQlY0ZmRYeXFuZ0VqSVFQMmJQQXBPRFN1UDB1QWYxTjZTQlAwNDVsYk1RVkp0TEZaMVkxTy14NHBRWWQxclA?oc=5"
     },
     {
       "title": "Oxford scientists join forces with GSK in major research deal",
@@ -120,12 +120,12 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORENnRmFPaTRFbjJfWFZhdl8wcFFpS0l2U3F3YW05OGVQbWUwZm1hWFNmdkZxWkxfZFp5S2tJRHdkRFc2a21ZcFN5TTcwNVhWdUdrZnB2SW5qdTBybEltM0tYc0hFVlhnWlVTTFRrMXRZN0p0ZkgtLV9HSTI0SzdRWFVqSHE0cTF6NDBFbzE0LTNGNXpHdWRkV1Z5dXVyUQ?oc=5"
     },
     {
-      "title": "Annual Research Forum honours 14 National Research Award winners",
+      "title": "News - Army Research Office celebrates 75 years of scientific discovery shaping the future force",
       "summary": null,
-      "source": "Oman Observer",
+      "source": "DVIDS",
       "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXdya3RwZ3hibHlkUHVURlhMakZoRkVVSTd3bldUYkl0NTQ0clpCb1pFZUtsSldFMVYtMC03UV9HRDBndGNBRHhMSVRkMVRQdGpuNHI1V2lLUkY2b1FlS1VGeE4zQ01mNk01NjNoRll2VUpvaERuRjB6SHlfek9PZFpwME5UQ1I3YVc1RF9JbGRzaDFjU0JrSFRnZlFoLUZQTDlpOGc1VklCcUM1TmxqWDN2Y9IBWkFVX3lxTE5sT0dJTUhOclNwN25GbFJsVmRnMVBmVF8wbnk4NzFSUG9PMlpvYUZya1hrNjVIeHo5bHc1a043b2JpQXRibWxlczRPdURqX0tIY2pORWNGSXdHdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVhVcGFKOG96dGhuTHJfZTd3QXZHUG5mWlRyQ0htbENleGs4LWlTOFd4Z3JDQUFhTG1RblRwVnNUSUlCYWUzNWM5NXJLY0ctbTJKdVhVckVRdXJCOENJT0p0a1RMOGk4WUJ1Q3BoTFlkUjB6WXFYME92TEp1cUhnZ2xYeEt0TlVoWDhYcTM1R01Rb2R3UktDVE9rbWZiNkZRa1hRYUEybFdPbUlQSHE4VWpFMUlxSDFsOHNz?oc=5"
     }
   ]
 }

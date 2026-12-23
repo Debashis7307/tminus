@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-23",
+  "label": "ranked",
+  "generatedAt": "2026-12-23T23:43:20.648Z",
+  "window": {
+    "from": "2026-12-22T18:30:00.000Z",
+    "to": "2026-12-23T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Movie Review: ‘Artificial’ is a tragicomic portrait of progress, betrayal and the birth of OpenAI",
+      "summary": null,
+      "source": "Bozeman Daily Chronicle, New Haven Register",
+      "corroboration": 4,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQVzJDWHY1LWhRSE9XSHJ5aGdTQmcyX0dEYjJGX2R3alpTOVgtc2hoaUF2Zi1BWjV6RDYtTmpaS3ZjdTB4c0s3MzdiUGlZdEt2eGZKMUE1SHNVUjVCdmNTa2pDNGF1SVBFaTdkaERuaFhYTHdfandVU19XT1dEWWt0Snc4Nzc4MFpDWFVuU3FKWU5qcHVORXdXdWREVFJxbXhyeWx0Nnk1QTVKclVFdVRzR0hUTDEwM25aT2hqelk3ZElHMXZpdnJVbENQaXBZN1BlNm5rc000NmthekpuVnQ4eFlpWWNoTVF4cHJMYkZodzI3VzBSRk1ER2QzNGE2alZOakFYZEZORmJndGdKR1dJSF9MSndNb2VSTkRxRlhaNjg?oc=5"
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "summary": null,
+      "source": "METR, Hacker News",
+      "corroboration": 2,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ocEhOVWlLOTB6WUcyUzB6ckxnRTZEeEsyRDQ4RUlOQklXSGJWY2U3cjk5eEthWGx5dk5MSUpQeERoT3hIWHhxc3ZwNWZEa28tbmI0OUVrMjg0cXFyRUdyNDR3Tll4WVRoSU1jbTBqcw?oc=5"
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "summary": null,
+      "source": "blog.google, Hacker News",
+      "corroboration": 2,
+      "category": "ai",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+    },
+    {
+      "title": "France’s Mistral AI Launches Scientific Research Unit To Develop Open AI Tools",
+      "summary": null,
+      "source": "News Mobile, ET Enterprise AI",
+      "corroboration": 3,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU2ozV1JvNVRTdmFGR3RTSHhCTGhIcFBlVWxZc3d6OXJUVDNlZ290WTZhRy1LUDNUUnAzSUVKb05LdUw0aEt1R0tNTW1lclYyQWI2T2NnZXZqT21yV3BJUUMxSFVpbG9ONVd3QkdzZGZBblBDRUlLWWxwS2VaNUxPOGcwQTNaQlRvLTRBdTZvRWp2X1I2YnRyQW5VakE3VDFxRnIySjVhT2VBNmtiRHdCZVh3TVJ6VDc1?oc=5"
+    },
+    {
+      "title": "Intel wins major China AI chip commitments as Nvidia falters",
+      "summary": null,
+      "source": "Reuters, South China Morning Post",
+      "corroboration": 3,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWFJN3hjVjhrYndZWTdYNkVOTFhqYWxES1RRdnJaYmk1RFJ3eWlJUHNsdkxVT2FZV21QdmJpMG1rRHlUTFpLRlRxbkJXM0lETnpDek90X1ZuSXRySl85OThVUk0zMTRWSzBuQVVFNXMwM0ZHU2Q4Z1JwaFBqUWx0Ti01WDBHQjNvUW5zMFZsa2NMNzJvVWtJQlQ1OXdpZlI2U2hPWUE4cUVTMHBGX1E5ZjdIVVdaS0tTUy1YUS1FSkdtZkNqWmfSAcYBQVVfeXFMT2VxWjhBOHFLUjVmUWpfYjEwUjhKck1Lci1qSXNWSUtPZGFiWWRmV1dDcmZleUN4VFZoazRKWVkxMWVQQlJtRUlLbjdFVkUxUHpBQXMzcy1SUWtJaU1uUGQ2bkNGUmoxTERZd2xrbkQzT0duWlFKaHQ0cXFQMmFGU1pZdXMyZTNyZFFDMkY4aFBqSEktZ2RjNzRZZ1NKamdWSVRsVHhlMTFzbTgwUXRGaXhsRy14Wmx4VHFIX3pFcUtrbmtHRjZ3?oc=5"
+    },
+    {
+      "title": "Trump says 'no immediate plan' on Iran after meeting Israeli PM Eisenkot",
+      "summary": null,
+      "source": "BBC, The Guardian",
+      "corroboration": 3,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdVk0ZTNGMTFqX05PSDdWdjI0ZHdFYjF6RFdNQ05LZ2dWeVo5b3kxX0R4TG44Mkg4bXpuZEVUREx0WnJpX3B3T2hPbjV2Uy03NTAweXlkUmZZUU5Xajl3Z0lfNXN2M0xrNTE4ZlZwc2VGem1tMno3WGg1bUJpZEJXYlhqY2IxZ0FRWGpOMW1hZkJJSk5DRzAwdVZMYTFNMjR4bzR6SmZRUEtYM2hjRTNYelFkVl9BZHdKYk5MYk14Y0QtOG9pN3dlbEdMOG9HMGNO0gHWAUFVX3lxTE9lcFM5VVhLNTU2alQ2YkdNQ0lkRDl1LUJ5V3M0VXo4NXJtZzVTQnc1ZEhJUGJOSlloWi1jalRCc2N5MGJLOUZHSjhHajNScURkQUFPb182VmI1a1Y0UjkwREZ6NXZuR3lVYWZsZjlhQ21CWHdTT3VFNWdlMTFia1o1QVNmSEhvemY3S19XaVZNT09XNzZTeWhuV2w0SWZmaG1YMzQtNFBwQ1laMFJQZ0lMMk5aNlk0MndoMWFfVXdnNklsbzZ5NnFBY1ZUeEtzM2F3SzlHMlE?oc=5"
+    },
+    {
+      "title": "Jaipur's healthcare startup Zoomedo raises $350,000 in Pre-Seed funding round",
+      "summary": null,
+      "source": "BioSpectrum India, Indian Startup Times",
+      "corroboration": 3,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ0FRejBRU2NSVGYzcHpIaktDV01zMTJqb1ZDUUMxN2RTOW9aV0FtS2RQQ0YtTldybjFvTVk3Q2xDaUFxT1RSNUN2UktEZTUzaUhEZ3FZT3EzSkhPeEw0NDQ4RHdGdnlxRm5NWi1GTVZIeW1RcEpXcHNiRnYzckM2X1hDVU1Pbk5Hc2pMSGJmZElyRk42eDRsN0Qya2FPN1RhNW5wZU5STEZDOU82QmwzT0FCMFkwMVdDUWhZNC1tdkNvQkhY?oc=5"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://yle.fi/a/74-20263893"
+    },
+    {
+      "title": "India and Georgia discuss strengthening cooperation in fields of economy, education and culture",
+      "summary": null,
+      "source": "DD News, The Tribune",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kbmdobWdlc25pZkFQWWhTbEY5dWk5VERyeXoyYzVOX0dFTTdWR2pocC1GOHRlVFhyZklJOGhDSC1KRXpJb3hvNzB3?oc=5"
+    },
+    {
+      "title": "Gujarat to Host Global Drone Summit in January 2027",
+      "summary": null,
+      "source": "The New Indian Express, GK Today",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWG5mYjl0aklxZDBhZWNxRjVSaFVaTEZETkhjN1lLRjVWX3FzU3lBVVpZQkxJeDIxZWJCTlI1dEd3ckpiU3NOSjJlWXhuMmE3N0Jxa1A1MDdoRDA5U21yOEQ0NjJyYWpobFBQb2hGXzFaRFBicnFZTkF0U3ljbWVyVw?oc=5"
+    },
+    {
+      "title": "India Bans Foreigners From Joining Anti Government Protests",
+      "summary": null,
+      "source": "BBC, IndiaWest",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjR4WHdQSXZxcHpUeFNkczVXSTk0U2RYREhrdXROdHZ0aTRObUFmUTNLT1dwS0hSODlaeGlQUWRvdDVLMDB5dXBxN0NOYU9KQ2xiRndJVWpnalZNczlyNEhoYThQTWJTQWJ3TkU2dUVNZTNZZExxTnA5bFZtLVFRZDlvVTdlLVpodWc?oc=5"
+    },
+    {
+      "title": "Mistral’s New Science Lab Wants to Beat Big Tech AI on a Single Laptop",
+      "summary": null,
+      "source": "ProPakistani",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1R2Z2psaXpWQVp6Mi1hVFRRYWFDcXNvUWJrdDBpMXpiNXlCU1FJdmh2eDdYa3UxVExJQXpNOEhQc0pVVXJLQ1NOOTF0TV9TaG1Fa1ViN0VxOG5jTlV0M2lkc3J3NlpyOVM1VEQyTW43ekVwb2ZsNnNmVm45MG5BTFVDdk8xRnNVaUxhZ2k5ZVpBQmdPSzZoZnJzWl9jaEZqektnamdXMDTSAa4BQVVfeXFMUE9wRTNfVm5ZNVJwY2ZqSGMxQnQ0MUtvRG5LTnl3dEd0ZzF2Y3F3YzRSWFNVUnlydWUtRzk0TEZHTVVLQ01qMWdueHg0dGJjUGN0cFJlaTdVUEJKdlMxeW1ZOVBlVzRRR25FdnRRdE9ZWVozWVlqei1EallibExZTnktVm9iS3E1cTM5ajBESGRhS3dYd0FHWll0aERRZjd3UE1BVTlKS195TG5jdzVn?oc=5"
+    },
+    {
+      "title": "Kashmir’s Next Big Discovery Could Start at Hazratbal",
+      "summary": null,
+      "source": "Kashmir Observer",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUkZZVmVqZUZnX0dvemJ0OHpkQkZYTFhITlNoWkYyeG9aaktlcWZ5QmZoamhDVC1xOGVRQXBZQms1RmJRM1JzQ2NUMmNEOGNqQUc3MFplYXlKQlZVcC15a01nWFRqaTRTd0RYZmllNmpYWk9Sam4zSGFaUlJWSDA1dl9Gc2dNMGd1NW1VVUlzV1NnZG44bV9N?oc=5"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-27",
+  "label": "ranked",
+  "generatedAt": "2026-12-27T22:51:15.042Z",
+  "window": {
+    "from": "2026-12-26T18:30:00.000Z",
+    "to": "2026-12-27T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "AI-powered hack hits more than 50 Chinese payment firms",
+      "summary": null,
+      "source": "Reuters, ET Enterprise AI",
+      "corroboration": 4,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JckJjbkdtNk1MQV9MX3VWR3BuVWU4am1rREVoMDFsd0U2UTRHRlZ2b1FKaWE4Zzk5T2Q0aU9nMVJQMk01NHhad3ZCQ0U3TFhwYjczNGFnVGFqdElrQ2VjU1NHNEpWT3hyaWdkR3piY29yY1FlRjdSZlJkYVQ5Zw?oc=5"
+    },
+    {
+      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+      "summary": null,
+      "source": "NPR, WUNC News",
+      "corroboration": 3,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8ybU5MbWdXNGhCV0xtSmlaMnExVjFBVG5sMXlWaXcxWVZZOU9fWEloNU1BTl9fVlY3SldkMk8xd3RhdXlsb1M4VVZDSG5FMHVWSGRxS1hlR3Rha204MWNRVGM0V2hmd1p1dzFKaFNVOFJqTFBIYWptNWxtUQ?oc=5"
+    },
+    {
+      "title": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt",
+      "summary": null,
+      "source": "BusinessLine, The Economic Times",
+      "corroboration": 3,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV3UtbFBpajJfQ2d4U0gtWDZyenFEZ3hpMktzMWFBRFkxaWJFY1B2QXVIWkFQQXpkTHVsQnFOSW4waDRRNXRydEhhT0Q2QXl3T2tsa2pacTlBaC1Va0dCTng3RGdQNzdCSGUxTTE0aHRGZm9Qc3cyR2hnSTBLTGhTQXZkMUdfb2NVQnRPSVJBQ3hoOEVIM2NtbTJEZkZNUXBJbGtkRXVJNnlUVVdjMFJHMTRodFRGSmZCSXJPQm9yOGtVYnhwVzFfZzVjMTdWVk5qdlpzSUpHTndrdVZ5c3gzRUhUZ0pZSmpyaXRjRHhqekFZUdIB-AFBVV95cUxQS1oyRDI5VU9WWG5Ta2F6QnZpOUpZU05mNTlXQUUxMEEycnVmanh2UjJVd1JWSnpNN0RTQU81dVVWZXJkRDI2b3pXaU9LVGc4VUVPeXVaUUt1M2h4SWstaERHc1F4a3FUTi16M18wVkFNNmpGUGpMTDJCaVpaMXkyQllUUFRXaGJ6OWxXUkhyeXFRS2Fqb19tT0dVMlNGc1RYTDl6THR3N0VLU0Q4YUNMZ2VPZGxpbmZ5YU9yZzhHbjlHNlJtU25CNEFJMl81dldZdHZ0QzZIX1c0ckxtS3lFWFhRc3lPNUNPZ0xsM1NLVHVnZkF2VjVYLQ?oc=5"
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "http://chunkofcoal.com/posts/gpu-json/"
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://tinyapps.org/"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
+    },
+    {
+      "title": "3rd T20I: India Beat Sri Lanka By 17 Runs, Sweep Series 3-0",
+      "summary": null,
+      "source": "The Economic Times, Rediff.com",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcXR6Y3d6d1FwcUZYbjZPN1ZTR0ZVdlRYSDQ1VjJ2TGc4TGZGbmE3ODhzTF90Vlg5blU3MTJKYVpkSzExbnBZc0o2dGROdjU5M1RwZFVfazBGbGE0cTNDSW1jbFpfUlBvd2pZZHBlek1hMC1fWWtGYjI2LVBjc05yUm00eURvejQ1VUl3ZWU3LWFpSmIwYjI4TXFDZGpDNWFhelVSamZtX2diTU56dHctZTM3aE9mbVJNODVkUlNZMEx4WkNZdUtRLU130gHMAUFVX3lxTFBGVGRjNDUwQlVaLWZLUHBlSGhabWc5TnhKWG9XSDgyMHc0U3k3WlBsY2E4TTJFQkt4RmU3YzRtT0dBYjF1ZjZaejk1Q29kTzdUVlpuYkh0b0FCcDdaeDR3SzVFYTBxVWtnOHdxVXJfUGdjdU9JenU0ZmZfWXRlbVo2RUlDMXhXOURjelZwV1BOTENJTF9CTWVOYzAwZDZocDY3TjNXenIxMmhUWkx1M3c1eTBJd2RBcHlUYXFpWkpHTjNpakd5d3k2QldHNg?oc=5"
+    },
+    {
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "summary": null,
+      "source": "Business Standard, Nikkei Asia",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNzaEhVX1dMWmlqRDdscTJTNkNjZHQwMndOUVJtb0gwQ2Q3MGJDTVV2amUyMHpmS01QVkQ5UVpRUENvWGxuN2hIaDRidDJ0TExFYXpFZmVlcHNoWWlhTkRFcE5mRHlCSFBycEgwMUVXazdWRmdkREZ0ejVRdzhkMUZIeW1aTVlsNFVqMTdQc0hNMmVwMUdWZXl1dC1CcWlfVTAzSjkzZmhhY1M3ckd1V1FlQWhSU1NETjZiV0h3?oc=5"
+    },
+    {
+      "title": "Texas Ranch Flip Reveals 100-Million-Year-Old Dinosaur Trackway",
+      "summary": null,
+      "source": "gadget.qoo10.co.id",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjlGd3VKMlZBcHFEY0ptaS1tN096MF82RUdydnJFNUg5TzRGNmRNTmpVLWd2ZmN2THVlRXZCcGRBZUJfVEMxNWpCeUVpc05aWUI5UFlQWjQwSjdfcVlna1NKTjBreDRqQ3pRX090dHV3Z3hzVldzY2ZLQU91QkR3T3FDWjRTRTBvYzFWdU1BUjk4TDRrZXc?oc=5"
+    },
+    {
+      "title": "Sahelanthropus tchadensis and the origins of human walking",
+      "summary": null,
+      "source": "KarloBag.eu",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQzVDRTdmbXg4My1LaVpHWWV4dVlYX1YtdlBELTFzOC0xNGZTTEpyaGVBZWlLT1I1WVgybTJTN09hVV9Ia00teHV4MmZ5bTN6SExZSk1fYVZMdS05NXEtOTh5eE5FMFVaQkV3d3JmQlJQZ3B4bjF0UXJBd3lfUTM0bS1wX2d1Yjh0VkdaMVZZb1dMSjRVRjhnN2E0Ull5R2w4RGx0c2RDZnZHVEYxNWtlSUNRd1hQdlM4QW5MN2N3?oc=5"
+    }
+  ]
+}

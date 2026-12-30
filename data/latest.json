@@ -1,12 +1,28 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "label": "ranked",
-  "generatedAt": "2026-12-29T02:22:58.807Z",
+  "generatedAt": "2026-12-30T00:35:11.755Z",
   "window": {
-    "from": "2026-12-27T18:30:00.000Z",
-    "to": "2026-12-28T18:30:00.000Z"
+    "from": "2026-12-28T18:30:00.000Z",
+    "to": "2026-12-29T18:30:00.000Z"
   },
   "items": [
+    {
+      "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+      "summary": null,
+      "source": "NDTV, Deccan Herald",
+      "corroboration": 7,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFlQTFZ6emlJWlhmR1ZwRTBrdmh3UWQtYmZFMG1qSE1HOEs3Ql96Rk4wYW9sV3lONzlPZzBPbG9qdkR5eFBVS2hOV3dsYm5xSk5lRFE5NXVWTzR3VFd0YmJheEd3MWtzazJhQ1lfTUE5UnVnT2RrUk10cGtSbnFPeDdIRVlNQQ?oc=5"
+    },
+    {
+      "title": "Sheikh Hasina came into India legally at request of Bangladesh: MEA",
+      "summary": null,
+      "source": "The New Indian Express, Telegraph India",
+      "corroboration": 5,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEdNUmVtZjJaSG9Tc0dnaGxtVjFlZnIxQUh0aUhBdUtHT25PWUkwZFlab0QxMkE2cTVLM082bjlEODRfOGdvR1JTTmRSN1haREVZdWxQYUhObkh4YkE5aG1VOEV4bEdKazRWS3J2clBFQjE1Z0NRUWZsVG9QbnNzd3dLd0ExZW1relQ2d093SXU3NzdtbEFnemctRnUteTFzeGpKT3RVRTVoSnB3R29aeld2X05vREhJNTdRZ1Jn0gHEAUFVX3lxTE9DcEFMSlRMSDctZWxrSkhBMXdEbG9md1RpQXBfWEw0cnZ4S1IySGxuNEZBQnhXVlFaanlJcG5TSXItS1FMQ3BsbTVzdnN5Y054Z1RCbndzN1BMRk56U09jSi1HRTNkcVB3MTAtNkpDMXVxVlB3UGo2OXlvSDFWM2VpajRUMVl4N1QwZG1OcEU2SnVXcWlJa1hELXFUTnVPdWJuUW03VlRXQzVpYlFpbHByM0JzSXFxNXJBX2xrU0xGZ3VoN3U?oc=5"
+    },
     {
       "title": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
       "summary": null,
@@ -16,116 +32,100 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSmNNZzFQV1h3TEVLTUpWTmxzUHBrcEJ5MzE5Ynp5dFM3azBOcDVOd181Mm9Fd0trVHZUdTZ4Q0JMdTRwM29DWkJXZEZONzRKTlRRaG93STM1XzJ5LWFha3BlTWlHdDRKQkFGSUpuVDUweHRtNUZNdnZfVWIyQzdQbHRVbG9CRmxoMWIwLVR0LWRmbjNvNHIyV3JTUkY2TTNHaFZVN2V4SEctc0Fo0gGsAUFVX3lxTE5KY01nMVBXWHdMRUtNSlZObHNQcGtwQnkzMTlienl0UzdrME5wNU53XzUyb0V3S2tUdlR1NnhDQkx1NHAzb0NaQldkRk43NEpOVFFob3dJMzVfMnktYWFrcGVNaUd0NEpCQUZJSm5UNTB4dG01Rk12dl9VYjJDN1BsdFVsb0JGbGgxYjAtVHQtZGZuM280cjJXclNSRjZNM0doVlU3ZXhIRy1zQWg?oc=5"
     },
     {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
       "summary": null,
-      "source": "Yahoo Tech, Hacker News",
+      "source": "The Verge, Hacker News",
       "corroboration": 2,
       "category": "ai",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5"
     },
     {
-      "title": "Path in AI technologies wins DRDO-IRDE award for intelligent EO/IR imaging sensor proposal",
+      "title": "KAIST wins innovation award in Nvidia autonomous driving AI competition",
       "summary": null,
-      "source": "ANI News, The Tribune",
+      "source": "조선일보, Chosunbiz",
       "corroboration": 3,
       "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVmNrTDBHa3ZqR2YzZDNjYUpqVEhMN2phSExrMXplUUI5LVVIaDduLVZXT2xFTmZoeDU1bGk1Zk8zdk81eDVYVVN1WkJ0eUpBMWVaSFU3MlU2QlFXVk1TMDRrSF9zZ2VtenE3SWs2eE54ZkFjM2ttTkJMeXJPWmlqejROUVVsNjVzcU40ZXBaTzRsbUM4OHpLbjJhSFpBaHJDcTFzQWMwX3h0SnF5WUliR04ybS1sUm02V0JWY2tFdTRPMGN2bmktelljclhmVnV0TjUxV3AwQkxSZ9IB5wFBVV95cUxNbndqU1huMERyX0gxVFUwX1dvdzlWbkt1LVdGamFYWEVsSlFYcWM2LURMbWp5ZUNOS09nbzkxNWtteEpUR0FJR24zNXVvOWdEVlFDM3VaNVNIaXF0Zlc1aVFFSHZjSEFLVVA5eXhQNnRHWm5GM2JBUEJaU0hMbm5GV2ZKNUpENFpKRVpiSENtb0trZC04U0l4Sm1hdmVhMTlJRjFsaVRyLURrWTVSbXJBeEduVHF4ekhITklsOFlFSlphZDJyUF9CcnJ6c2tqS29mNUpYVkJnQUlvZnJyNnJraVR2WkxWQUU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXIzVFlZRGd6MUl5N3dVTkJXYndWNVhrRzBrb2dHYkM4U3NKQVpmT3VOYnhDZk9kcnBPS3FpcjR4RnNuMUxyc2ZNYzhHN0w0aFp2LUZza0ZrWFNvTHhkV0lqQ2xQVnRqalp5ajlPQlE2Nk5kNEt2WU40dV90RmN3ddIBlAFBVV95cUxPWWFOdWpVTXRWNVhtdkwtQTNVYV9rU1ZuTjFIbGlOaXNnRlpveHVGaVRya3h1dm1HeEoyLVVjbm5LT1VFOFRXTHVKZkE4ZXpuSFhDVk1HRThrTDFqMkJKc2hkX0xRUngxcy1DS2RPMGNJdnE2MjA0ZTNQT3g4eEphUGVCRDVEdURlMXgzdU5zd3dscEs3?oc=5"
     },
     {
-      "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
       "summary": null,
-      "source": "Oregon Public Broadcasting - OPB, NPR",
-      "corroboration": 3,
-      "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1BTZUNwdWZhNFA4OVgyQmpKVFEycHZ0Zkx4cXlkUllYOW5iQVpZSk5YcUNFV2V6UnpHVDAyTTJ1SlFjWXlpb3JOUGRMeTBnd0pvazNDaGdfeFcyT0lmSjNPMUxlS0hveWxoUEJfdndEalpBVGJHTUZYSUg3Qk9uUmtqQ3g1WVZ3bndjb0lyZUVBQUdhYm1CODdMV21oQUJWVjY5R3pHX05PRU15Ujktd2E2NA?oc=5"
-    },
-    {
-      "title": "What to know about how new US chip export curbs would impact China and the world",
-      "summary": null,
-      "source": "AP News, ABC News - Breaking News, Latest News and Videos",
+      "source": "The European Sting, UN News",
       "corroboration": 3,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmbUprVkN3T3V0SFFZalhVNzBiMkt5c280U1BMdU1FZG1EUUNFLVNLYUR1ZWJVX21xc193MVBnTUN0UEhDZFE5WTRjT1FmUXEtVTlXekZWa3NYTU0tcjZsVzZhdWwwWTNiLWpKbVhfWUI3NmpoNHo4S0k?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3hxdjE5UmFTTWd0UWtmbXpna1IxYmhsdWFndFBSWllMajN1YmlaOG1yVnRXbTF3RkljNEZ3QV9GT0NFNkFKb0NPa3VDM2wtaFFMNXlUQkdzbElNQlpqRnZ0NTZIT3RuSEhPRGpBSnBOa09xYllnTUFQSS1oaGdvcnhnM1AyMnkxMzBpNlJsWExBQTJveUpRSnY4Vzc3R0VhZWVkV203amU1MGJ1STRV?oc=5"
     },
     {
-      "title": "Major breach of Ansible's official registry",
+      "title": "Europe's Electricity, Live",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+      "url": "https://380kv.eu/"
     },
     {
-      "title": "Claymation with Three.js",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://github.com/fournarin/claymation"
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
     },
     {
-      "title": "Geoffrey Hinton wants open weights banned",
-      "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "tech",
-      "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+      "url": "https://github.com/simeronAI/marlin"
     },
     {
-      "title": "SomebodyGPT – Humans Replace AI",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"
+    },
+    {
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://somebodygpt.com/"
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/"
     },
     {
-      "title": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
       "summary": null,
-      "source": "The Japan Times, The Times of India",
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://kantiai.com/"
+    },
+    {
+      "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+      "summary": null,
+      "source": "Bloomberg.com, NDTV Profit",
       "corroboration": 2,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclhseW9jdG0yTVlMRzFuSmdnbFRvQmZ5b2wxejFkM1RKNWtPbGJGY2JadFNWc0Rpanl4RnRtNHNfV25xdnhWemcwNEY5OW1KS2ZwN1VJRTd2MzVCeHVORW9YM05PSDdEcTNfbVNhN013S1ozRmlNSEVEV1Z0V0Zha3hONDMxV2IwMy1SZ1pYVWw0dVIyaFJxRjdsdEFGZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDg5UHpSWTU1R1NBeXRiWDRTOENiVGJWcEhNYnJpa0Uxei1fWUJtbXRHTzRMUkZvQ1dTY0NhOVNPQkNNV21BMTFEU1lCSWVlUW1WOFpITHY0V1U2emd0VDBlVnhfM19LbVI4Y0tjaEs0Zm1hLWwyRENOMFVWZ2N3UlNhNlA2Rm5zMDRxbWdCWXhVNFVuRzVXdFRIVVA1c2FLOHZEaUpJSm91Y0RGTkE5SXo0OA?oc=5"
     },
     {
-      "title": "Government Issues Security Alert for Apple Users in India",
+      "title": "Initiated by ACROBiosystems, the 2026 AIDD Drug Discovery Innovation Conference Concludes Successfully",
       "summary": null,
-      "source": "The Times of India, Kashmir Life",
-      "corroboration": 2,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0kyU0NsRU15ajljSEMyY1o0Q2Q0TDFId2JNeHhSN3kwX0NrN0JXNG9FUFhPZzdtWWRSWU91cHVkQzFNWmV0YllGbjRtTFhSeG5ERlRMR0JyalREVUxkYzBjcmRCNWFiLXpSb2xoOFlxRW5iRmdST3pZQ2hfd3NVdDlSc3RaZkg2V09wcWQ2aVlWLVE?oc=5"
-    },
-    {
-      "title": "World Future Energy Summit 2027 to drive investment, innovation",
-      "summary": null,
-      "source": "TradeArabia, www.indiagazette.com",
-      "corroboration": 2,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdFl5MGJ3dmFiU1l6V2g5UjZIdG9oSnpxOTRGZ25fSmE1ZDFYMHhJczZwWUFoYUFkRG5wMEV3dlkwUVEyR2tuMFNCMWhJdUQ0UWFHUGoyLThTRDlpWnZzZ0F1elZwaVNYbTdtUEJTRjNOeEtMdUdUaDg3QXM5OU5NcjJlRW5NZm8xbUxuTk5MaU41QVl1RzdtWnR6djNTcmszLUV5OA?oc=5"
-    },
-    {
-      "title": "Texas Ranch Reveals 100-Million-Year-Old Dinosaur Tracks",
-      "summary": null,
-      "source": "Peradaban.id, BeritaJejaring.co.id",
-      "corroboration": 2,
-      "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43V3Nsc3BoTkRaUzZvY3JzNDBJdmQzTlY5dFFkTjVXR0N0MnNnbWxzUkt0bG5zc0VjWUVlMUVUaTkwT1hFQVI2Q1JFWUYzX0lkWDVtdGFPblNZRXlWRENTVEE5OEE?oc=5"
-    },
-    {
-      "title": "AI Will Usher In New Golden Age Of Scientific Discovery, Hassabis Tells MIT",
-      "summary": null,
-      "source": "Education Monitor News",
+      "source": "The Manila Times",
       "corroboration": 1,
       "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWTA3cGhCR0dlZmFhM1hlVGl1ZUNJT3lhSzJOcG95aXpjcUdLakVZWWNmM2ZRVGVXaVlFbWZNVXgzR196QnlWLWRVdDVrNUhIRFFRdnJkc2d2YzFSZXBDWVpNMUhCemtsV3F6cWtpM0ZvYm9tbkYzN3NKUFFoYWZFYldiUmswZS1kWFY2OTVsV19kY3lVWUhYNXFFamtuNTctNlJGSEp3Y1dnUEg2?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbWVvMlFja1UzTGRuZkxjcVRNb1RZTEdKam5rWG1VZmJjZFNRNncyX3ZQX21rX0Y1VlQ4eWdPTkg2a1ZVQTBSU2pHWk1mR1ByOXZ6NGRvQ3YwODh4M1FPV0JZdUZDVm1RaU9uTTVUd2RucE9zZGx1UmdmRVZjYmpMYXg5N1JuSFRyQTRWSVNCdDZSYTNjYy1RdWpQSFJwd2VMLXQ1T09BT3FZSC1XdDRuVkYzMWFuc0g0QUg3WUt0NzNyN2xMa3F3eVdzbGZUOVY0VVRpcmVSYUY3NEozN2RzeEhXOGdGamZHLXlrZzNnMFJ2NHFiMW9hRFZtRkFQYnhBRFdN0gGIAkFVX3lxTE9sTlBDNlR1UENSTkFsdEFwbERJYVBwX2FDbGtLNDE2OEpvc1MzbFQyU3U0Smg1SjBzc3pwWnZNUzlxT3hQN25RZnoxOVVJNmFwODQ4VW9MM19UTDkxZF9xalJYTWlWUThOLTg2MjVldERzRVlTejB0eFdpRDdnNW9xZmdFS3c1cmlsbzQxazhzclR5X21OLUtPRDdyY21JQTA2LVZjU0RjdWdoNGZhTkhPOXU1N0Ezb0YySDJQRWtiY3lfUXpGTGJ3Mlg2enFzYVREM0ttNDlHM2d6WlVGREpyUlBRRlZ5SW9peVgyX1h4dnI2dHo1OUw4QmNsNWhpdk5VWk5TZ25QWQ?oc=5"
+    },
+    {
+      "title": "Scientists found 2 endangered White's seahorses in Sydney Harbour just 10 months after restoring damaged",
+      "summary": null,
+      "source": "The Times of India",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQNzlLTFZ0QkgyT0FIazN4bFhwMU1MOGM1aXJ5S1pUejBDV1pLdWxha29PQ0wxdTVLTUZFYjFsSXpCY0l6SDd0d3lzUHdGSG5tSmVvMF8zb1QyLTFWeTBXRkVJZGZiQy1WYVVwNU11V01ELV9DQWlrZEt1VmJlQlN3V3JSZ2lSVWRJVnVQd0h1bGpDUWZfYjNNU0k3RWJVd1BoSTBvX3J6a2JNWUhTejhWOHFLM1N1T0N6dkpmSDA0dFFqUWdYNlc2aXc3Q2stTTJMZ1k0UmljQ0xOY3lTb3NQVmE2czhoYVY4dDQ4eG5ORnpzTEdpa1pWSDA1N0J4bXdXYTVKMkZEM1JCS2FuaC16VUVqSWl1V3ZWYzBXS1B0Q01LX3I1MW9acFFZM1cwcDNuemxkWDNkU0F6LWhCTGljOWo5TnFKeVVZb3BlTHIwRnBHZkJnM29YWGVRMm10cnpqOHFhODNRQkNRVjdaWXJB0gH0AkFVX3lxTE5BWE5zYlEwSGxCWXR2UTM4UTJOd3dXQVVMaE5MQTF0Mk8tbFRaWGhQemVqTzRFakxKZW0xYWRFUzBTWUdTRDloSGFpQmp4Y3lKRG9ZNjZhNWhpUEZwakdIOW5GcElDeHk4aEhxS1B6eDgxa1FvWlk4d0w2VzNka25YTzN0ZDJ1a3dQVTJtRW0xRDNYUDdwZXlRTHVKUWpiUzFhVW5WMTU1MFRveTRLNWpDU2pPTFJmRkZ4YWJzemY1RnBDZV9uYjlMSHZXeW9SZFpUMHN4T2tNNDEwOUVIU3VGS253UzQ0YmVUMkYwWHByYzRPZEtEb1BfdUYxNGpNNlkwUy1XVjVUTlFtT2p3UDlvS3czLU5ZRzEtaGZWZ01BdDZ4alF4OTFmTHNIc0tweE1mc3VXbFhYejVYOW1fMjVMWVdHWGNqbHZUMFpXWW9hRzk1cWYwSFNMZGs0cDY0VVFhNUtaa0hySTF3WlRodDM0UEdSbg?oc=5"
     }
   ]
 }

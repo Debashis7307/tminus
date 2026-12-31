@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-30",
+  "label": "ranked",
+  "generatedAt": "2026-12-31T00:27:12.879Z",
+  "window": {
+    "from": "2026-12-29T18:30:00.000Z",
+    "to": "2026-12-30T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "Zuckerberg, Musk, Altman among tech CEOs called to testify before Congress",
+      "summary": null,
+      "source": "Livemint, News18",
+      "corroboration": 5,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWXdBY0wxNWhBenBIRE1FZWNiTFFOTEhoSUI1ZVppbE1UVFBDX2NvQkRQT011dTZYWVhnVEZhaXdxQ2tnTlhPcm5fQlFFLWRON3Z3M2VJQXlzX0E4ZTROOS1fckFvbU1oRjRMMkV1NUl1LVNqNEZsUTlNeXBBOXdxSGRhNGtlMEZxalJkb25Qak1RbGdOU0tmX1JjUVhJOUQ0SGstN0NVSk9FMXpP?oc=5"
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "summary": null,
+      "source": "Forbes Middle East, Gadget Review",
+      "corroboration": 4,
+      "category": "ai",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+      "title": "Tech Honors Publishes 2027 Startup Funding Calendar Ahead of January 4 Deadline",
+      "summary": null,
+      "source": "Reno Gazette Journal, The Columbus Dispatch",
+      "corroboration": 6,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUElIRk9BbEtzWVBZQW5EQUdmUmhKcE81X0tqc3VqUlYxeWUtOVRFUFZrNHkxdF9JZkkzMV91NDgxaExIU1pqU04tUUg4aG9mWGVObEFZZjl2TTNKRXV2VXQ2c3V3bkN5bzJ5bUhEY1ctX3liaEp2N2JjMkVFUEJYMFR4Y2gyS3VKZjNJbHlNOW5GSHJXOVAzOUpuVjE5RVJWeE5uRjVqM0N6cE9sUE9lT1RpSzFWdkd1UWhSU0ZlSkt5Y2loWXc?oc=5"
+    },
+    {
+      "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
+      "summary": null,
+      "source": "Santa Cruz Sentinel, Boston Herald",
+      "corroboration": 5,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTRWkyd19yRUs5b25fbldQYlhwdWtNalR1eTN5aXJXS0wyTDFVVnFxR0xNenlkT1dNdjY3V0xxNnVzSmF0OEhJM1JyTFlNUlF6SElIWS1xNm9iclFyb2FoMGxoenRIQkZRbkFWTTFjOUE?oc=5"
+    },
+    {
+      "title": "Andrew Garfield invites OpenAI employees to watch Sam Altman film Artificial",
+      "summary": null,
+      "source": "India Today, IndulgExpress",
+      "corroboration": 4,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUGhBbnkzRWtUM29hR0d6WEptSUJxMjJuVjRSWmp1Wms5aU5RbjI5MXpvMEtjVHpsQkNFWk9mN1RGQUhkbVplQzhHa3kwQ2xfNWNidnlSUm5HQllWUHBDSHVHNHV2N0FhZUZYeVNpZ0oxYS1nRnJ0aW9NVGxsT001TmV6bkpaemJRdG9PR0I2c0g0WTVfUW1vd2EwUV8yT1hPRnFoaU9fVkFFd0xKeVoyNmp2S2NhcGR6eW41ZnVLOUtrM0xuTm04Ujcxa2VxWVMwUTJsRC05Z9IB3AFBVV95cUxPZHpaVFJDcDY4QV9Lcm9uN05fM0RvSFVKVFJDR3FuYXNpZk0tcVpHUkc2YjZhRU80WEN6T3BPTFdWSjhicW1DOWpNcmpUSy1wVzZPSDJVRTlYNk9zdXpPbXpzeVNEMmc3S0tLU0QzY20wMFdNV3k4YVVJVGY0SEpCOVdGakZIVEpHX1JoWUg4bE5mSDRDUUU2LVlIdC1YVEVoQjhzYXdzeU5uYmxUd0c0QlpZd1FhLTI5OGJ6S0c5YWN4aUxPZW9nS1NBUk1GbXNYUko4Wkp5Mmh6N2tQ?oc=5"
+    },
+    {
+      "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
+      "summary": null,
+      "source": "Zawya, Reuters",
+      "corroboration": 3,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2tsSUotUkxwQTVaY3UzMUVEYmxiN0JFZzQzajR3RVJoVmZfU1V4LVI4WHBocGdGVHFMU3h0VW84bmhZVk5lX0UxWEdQanpzRzRTMEhiWDJ5Zk5ocmYxa0FndjY0S1gtZjlpZHNndnRrQXhteUtjQnFCYjFNQjBTd2YyRll5VFFwR09tVVpGSGExYllGbldOTmMxZmtPVFlObGtfOTZ0RkNZcUlQaGNLWFMxdw?oc=5"
+    },
+    {
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
+    },
+    {
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033"
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://chuck.is/usb-c/"
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/"
+    },
+    {
+      "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefire",
+      "summary": null,
+      "source": "Sky News, NDTV",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjRmSlA2THBqT1pIaHd4bkJJUWdmTTNyU09XX3FCLTBsa3hFZnRKVVIzeUtLUVVfSDU1R0c1Q1BUc0lpSWgwX0Q0M2tpYWpPWmVGTmV6b0xUWl9WUG1Jd0E3M0E3bjNCcU5HXzZ2YzQzaGVaX0RVd1NCVDZtYzd1VUE2aTR5ZWprR1FzZU9ReUpkZW9ZNEZKVnNqQmNsck16M1Q4?oc=5"
+    },
+    {
+      "title": "UC San Diego Will Lead A $6 Million Statewide Quantum Initiative",
+      "summary": null,
+      "source": "The Quantum Insider, Quantum Zeitgeist",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9URndYci1xY1RIdUtKZW11QUlvWENJaG5jLVQ1MUpCWG9BcURUbjdXOXNGQ01Pc0xvS0xrU1NMSXVPbEF1Q1BiTXVYcC1McDg4WDUtc2pIZkJUYmZsZzlVZE5zS3FSTlcx?oc=5"
+    },
+    {
+      "title": "Scientist says Claude used his free tool while blocking his research",
+      "summary": null,
+      "source": "dev.ua, Cybernews",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrQ21wOEZjdDdyaW8wXzFXdHZMQ2FwSUhNNHBmenM4ak10d3cxZVRwb1R4UHNpcEJwclZLZ3pWQUdTZlZjUVJTWWh0WTA4RTZ3N1BNa2tTS1I4R0JFTGI5VmQxakplRW1KSXc?oc=5"
+    },
+    {
+      "title": "India and Kenya sign Extradition Treaty after Joint Commission Meeting",
+      "summary": null,
+      "source": "News On AIR",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXRYbzgyaVFXUU55LVhObmROVml0LU43ZVgyVHZLMm5BdERmbmY3RU4wSXg1U3ZSaGNNTjRNM2NGajBCSkliTnQ0N2dGMEtIN2FLanFDUTlJc20weGJFeF9peW1Rc1FxNFFYUmt1MGJpY1RyX3EzMldUazFFZDI4TU9hYU1xejFKZnRCMFdEaWJrRzNsbzhTczhObXo?oc=5"
+    },
+    {
+      "title": "India Rejects Bangladesh’s ‘Baseless Allegations’ Over Hasina’s Attempt to Return",
+      "summary": null,
+      "source": "DD News",
+      "corroboration": 1,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWldhSGREZ1BaanhEUGxSQkJsbTM2azZlZkxkclFkcDBISDRwMExPVG9hNGUxM01xdTBZb3BUcTBHM19vX2REdFFob0pxelBWNGhqdXNKTm1WdTU2SGwzelAwZUxCbW9KbmRjMUpaVVhfQkZlcEJ2OTJLZ19fd3duSWRkbGlwYllZQ1pja3g1RFFoQkQyUWpNb2Y4VUw1eUYtb1o2Nlhn?oc=5"
+    }
+  ]
+}

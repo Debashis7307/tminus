@@ -1,131 +1,131 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "label": "ranked",
-  "generatedAt": "2026-12-30T00:35:11.755Z",
+  "generatedAt": "2026-12-31T00:27:12.879Z",
   "window": {
-    "from": "2026-12-28T18:30:00.000Z",
-    "to": "2026-12-29T18:30:00.000Z"
+    "from": "2026-12-29T18:30:00.000Z",
+    "to": "2026-12-30T18:30:00.000Z"
   },
   "items": [
     {
-      "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
+      "title": "Zuckerberg, Musk, Altman among tech CEOs called to testify before Congress",
       "summary": null,
-      "source": "NDTV, Deccan Herald",
-      "corroboration": 7,
-      "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFlQTFZ6emlJWlhmR1ZwRTBrdmh3UWQtYmZFMG1qSE1HOEs3Ql96Rk4wYW9sV3lONzlPZzBPbG9qdkR5eFBVS2hOV3dsYm5xSk5lRFE5NXVWTzR3VFd0YmJheEd3MWtzazJhQ1lfTUE5UnVnT2RrUk10cGtSbnFPeDdIRVlNQQ?oc=5"
-    },
-    {
-      "title": "Sheikh Hasina came into India legally at request of Bangladesh: MEA",
-      "summary": null,
-      "source": "The New Indian Express, Telegraph India",
+      "source": "Livemint, News18",
       "corroboration": 5,
-      "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVEdNUmVtZjJaSG9Tc0dnaGxtVjFlZnIxQUh0aUhBdUtHT25PWUkwZFlab0QxMkE2cTVLM082bjlEODRfOGdvR1JTTmRSN1haREVZdWxQYUhObkh4YkE5aG1VOEV4bEdKazRWS3J2clBFQjE1Z0NRUWZsVG9QbnNzd3dLd0ExZW1relQ2d093SXU3NzdtbEFnemctRnUteTFzeGpKT3RVRTVoSnB3R29aeld2X05vREhJNTdRZ1Jn0gHEAUFVX3lxTE9DcEFMSlRMSDctZWxrSkhBMXdEbG9md1RpQXBfWEw0cnZ4S1IySGxuNEZBQnhXVlFaanlJcG5TSXItS1FMQ3BsbTVzdnN5Y054Z1RCbndzN1BMRk56U09jSi1HRTNkcVB3MTAtNkpDMXVxVlB3UGo2OXlvSDFWM2VpajRUMVl4N1QwZG1OcEU2SnVXcWlJa1hELXFUTnVPdWJuUW03VlRXQzVpYlFpbHByM0JzSXFxNXJBX2xrU0xGZ3VoN3U?oc=5"
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWXdBY0wxNWhBenBIRE1FZWNiTFFOTEhoSUI1ZVppbE1UVFBDX2NvQkRQT011dTZYWVhnVEZhaXdxQ2tnTlhPcm5fQlFFLWRON3Z3M2VJQXlzX0E4ZTROOS1fckFvbU1oRjRMMkV1NUl1LVNqNEZsUTlNeXBBOXdxSGRhNGtlMEZxalJkb25Qak1RbGdOU0tmX1JjUVhJOUQ0SGstN0NVSk9FMXpP?oc=5"
     },
     {
-      "title": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+      "title": "SpaceX used Anthropic AI to train Grok",
       "summary": null,
-      "source": "YourStory.com, BusinessLine",
-      "corroboration": 5,
+      "source": "Forbes Middle East, Gadget Review",
+      "corroboration": 4,
+      "category": "ai",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+      "title": "Tech Honors Publishes 2027 Startup Funding Calendar Ahead of January 4 Deadline",
+      "summary": null,
+      "source": "Reno Gazette Journal, The Columbus Dispatch",
+      "corroboration": 6,
       "category": "tech",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSmNNZzFQV1h3TEVLTUpWTmxzUHBrcEJ5MzE5Ynp5dFM3azBOcDVOd181Mm9Fd0trVHZUdTZ4Q0JMdTRwM29DWkJXZEZONzRKTlRRaG93STM1XzJ5LWFha3BlTWlHdDRKQkFGSUpuVDUweHRtNUZNdnZfVWIyQzdQbHRVbG9CRmxoMWIwLVR0LWRmbjNvNHIyV3JTUkY2TTNHaFZVN2V4SEctc0Fo0gGsAUFVX3lxTE5KY01nMVBXWHdMRUtNSlZObHNQcGtwQnkzMTlienl0UzdrME5wNU53XzUyb0V3S2tUdlR1NnhDQkx1NHAzb0NaQldkRk43NEpOVFFob3dJMzVfMnktYWFrcGVNaUd0NEpCQUZJSm5UNTB4dG01Rk12dl9VYjJDN1BsdFVsb0JGbGgxYjAtVHQtZGZuM280cjJXclNSRjZNM0doVlU3ZXhIRy1zQWg?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUElIRk9BbEtzWVBZQW5EQUdmUmhKcE81X0tqc3VqUlYxeWUtOVRFUFZrNHkxdF9JZkkzMV91NDgxaExIU1pqU04tUUg4aG9mWGVObEFZZjl2TTNKRXV2VXQ2c3V3bkN5bzJ5bUhEY1ctX3liaEp2N2JjMkVFUEJYMFR4Y2gyS3VKZjNJbHlNOW5GSHJXOVAzOUpuVjE5RVJWeE5uRjVqM0N6cE9sUE9lT1RpSzFWdkd1UWhSU0ZlSkt5Y2loWXc?oc=5"
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
       "summary": null,
-      "source": "The Verge, Hacker News",
-      "corroboration": 2,
+      "source": "Santa Cruz Sentinel, Boston Herald",
+      "corroboration": 5,
       "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVNjNzZWT3dKLVVwdlZ0dzUwTmYwNVBQSV8td2lNOUFqeDRjN3dXelV1RVMtRFljSFFnSVp3VFB2cmp3S0FoYkdkYXhRc1I5RE43dWo2NGVmeU1MNTNFcGdtQkx1OE9VQmpsNmMwUU1remdTaXl1cV81cFF2dlhhMXZwbGh3T2N1QXNVQWxqZlFuYXhQRjFEV2Z2QnhFdVJpVEFOOHdLbjQtem02eFBz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTRWkyd19yRUs5b25fbldQYlhwdWtNalR1eTN5aXJXS0wyTDFVVnFxR0xNenlkT1dNdjY3V0xxNnVzSmF0OEhJM1JyTFlNUlF6SElIWS1xNm9iclFyb2FoMGxoenRIQkZRbkFWTTFjOUE?oc=5"
     },
     {
-      "title": "KAIST wins innovation award in Nvidia autonomous driving AI competition",
+      "title": "Andrew Garfield invites OpenAI employees to watch Sam Altman film Artificial",
       "summary": null,
-      "source": "조선일보, Chosunbiz",
-      "corroboration": 3,
+      "source": "India Today, IndulgExpress",
+      "corroboration": 4,
       "category": "ai",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXIzVFlZRGd6MUl5N3dVTkJXYndWNVhrRzBrb2dHYkM4U3NKQVpmT3VOYnhDZk9kcnBPS3FpcjR4RnNuMUxyc2ZNYzhHN0w0aFp2LUZza0ZrWFNvTHhkV0lqQ2xQVnRqalp5ajlPQlE2Nk5kNEt2WU40dV90RmN3ddIBlAFBVV95cUxPWWFOdWpVTXRWNVhtdkwtQTNVYV9rU1ZuTjFIbGlOaXNnRlpveHVGaVRya3h1dm1HeEoyLVVjbm5LT1VFOFRXTHVKZkE4ZXpuSFhDVk1HRThrTDFqMkJKc2hkX0xRUngxcy1DS2RPMGNJdnE2MjA0ZTNQT3g4eEphUGVCRDVEdURlMXgzdU5zd3dscEs3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUGhBbnkzRWtUM29hR0d6WEptSUJxMjJuVjRSWmp1Wms5aU5RbjI5MXpvMEtjVHpsQkNFWk9mN1RGQUhkbVplQzhHa3kwQ2xfNWNidnlSUm5HQllWUHBDSHVHNHV2N0FhZUZYeVNpZ0oxYS1nRnJ0aW9NVGxsT001TmV6bkpaemJRdG9PR0I2c0g0WTVfUW1vd2EwUV8yT1hPRnFoaU9fVkFFd0xKeVoyNmp2S2NhcGR6eW41ZnVLOUtrM0xuTm04Ujcxa2VxWVMwUTJsRC05Z9IB3AFBVV95cUxPZHpaVFJDcDY4QV9Lcm9uN05fM0RvSFVKVFJDR3FuYXNpZk0tcVpHUkc2YjZhRU80WEN6T3BPTFdWSjhicW1DOWpNcmpUSy1wVzZPSDJVRTlYNk9zdXpPbXpzeVNEMmc3S0tLU0QzY20wMFdNV3k4YVVJVGY0SEpCOVdGakZIVEpHX1JoWUg4bE5mSDRDUUU2LVlIdC1YVEVoQjhzYXdzeU5uYmxUd0c0QlpZd1FhLTI5OGJ6S0c5YWN4aUxPZW9nS1NBUk1GbXNYUko4Wkp5Mmh6N2tQ?oc=5"
     },
     {
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
       "summary": null,
-      "source": "The European Sting, UN News",
+      "source": "Zawya, Reuters",
       "corroboration": 3,
       "category": "world",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3hxdjE5UmFTTWd0UWtmbXpna1IxYmhsdWFndFBSWllMajN1YmlaOG1yVnRXbTF3RkljNEZ3QV9GT0NFNkFKb0NPa3VDM2wtaFFMNXlUQkdzbElNQlpqRnZ0NTZIT3RuSEhPRGpBSnBOa09xYllnTUFQSS1oaGdvcnhnM1AyMnkxMzBpNlJsWExBQTJveUpRSnY4Vzc3R0VhZWVkV203amU1MGJ1STRV?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2tsSUotUkxwQTVaY3UzMUVEYmxiN0JFZzQzajR3RVJoVmZfU1V4LVI4WHBocGdGVHFMU3h0VW84bmhZVk5lX0UxWEdQanpzRzRTMEhiWDJ5Zk5ocmYxa0FndjY0S1gtZjlpZHNndnRrQXhteUtjQnFCYjFNQjBTd2YyRll5VFFwR09tVVpGSGExYllGbldOTmMxZmtPVFlObGtfOTZ0RkNZcUlQaGNLWFMxdw?oc=5"
     },
     {
-      "title": "Europe's Electricity, Live",
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://380kv.eu/"
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline"
     },
     {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033"
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "ai",
-      "url": "https://github.com/simeronAI/marlin"
-    },
-    {
-      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "title": "Down the USB-C rabbit hole",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "tech",
-      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html"
+      "url": "https://chuck.is/usb-c/"
     },
     {
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "title": "Beating Neural Nets with Code",
       "summary": null,
       "source": "Hacker News",
       "corroboration": 1,
       "category": "ai",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/"
+      "url": "https://trinkle23897.github.io/beating-neural-nets/"
     },
     {
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefire",
       "summary": null,
-      "source": "Hacker News",
-      "corroboration": 1,
-      "category": "ai",
-      "url": "https://kantiai.com/"
-    },
-    {
-      "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
-      "summary": null,
-      "source": "Bloomberg.com, NDTV Profit",
+      "source": "Sky News, NDTV",
       "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjRmSlA2THBqT1pIaHd4bkJJUWdmTTNyU09XX3FCLTBsa3hFZnRKVVIzeUtLUVVfSDU1R0c1Q1BUc0lpSWgwX0Q0M2tpYWpPWmVGTmV6b0xUWl9WUG1Jd0E3M0E3bjNCcU5HXzZ2YzQzaGVaX0RVd1NCVDZtYzd1VUE2aTR5ZWprR1FzZU9ReUpkZW9ZNEZKVnNqQmNsck16M1Q4?oc=5"
+    },
+    {
+      "title": "UC San Diego Will Lead A $6 Million Statewide Quantum Initiative",
+      "summary": null,
+      "source": "The Quantum Insider, Quantum Zeitgeist",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9URndYci1xY1RIdUtKZW11QUlvWENJaG5jLVQ1MUpCWG9BcURUbjdXOXNGQ01Pc0xvS0xrU1NMSXVPbEF1Q1BiTXVYcC1McDg4WDUtc2pIZkJUYmZsZzlVZE5zS3FSTlcx?oc=5"
+    },
+    {
+      "title": "Scientist says Claude used his free tool while blocking his research",
+      "summary": null,
+      "source": "dev.ua, Cybernews",
+      "corroboration": 2,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrQ21wOEZjdDdyaW8wXzFXdHZMQ2FwSUhNNHBmenM4ak10d3cxZVRwb1R4UHNpcEJwclZLZ3pWQUdTZlZjUVJTWWh0WTA4RTZ3N1BNa2tTS1I4R0JFTGI5VmQxakplRW1KSXc?oc=5"
+    },
+    {
+      "title": "India and Kenya sign Extradition Treaty after Joint Commission Meeting",
+      "summary": null,
+      "source": "News On AIR",
+      "corroboration": 1,
       "category": "india",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDg5UHpSWTU1R1NBeXRiWDRTOENiVGJWcEhNYnJpa0Uxei1fWUJtbXRHTzRMUkZvQ1dTY0NhOVNPQkNNV21BMTFEU1lCSWVlUW1WOFpITHY0V1U2emd0VDBlVnhfM19LbVI4Y0tjaEs0Zm1hLWwyRENOMFVWZ2N3UlNhNlA2Rm5zMDRxbWdCWXhVNFVuRzVXdFRIVVA1c2FLOHZEaUpJSm91Y0RGTkE5SXo0OA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObXRYbzgyaVFXUU55LVhObmROVml0LU43ZVgyVHZLMm5BdERmbmY3RU4wSXg1U3ZSaGNNTjRNM2NGajBCSkliTnQ0N2dGMEtIN2FLanFDUTlJc20weGJFeF9peW1Rc1FxNFFYUmt1MGJpY1RyX3EzMldUazFFZDI4TU9hYU1xejFKZnRCMFdEaWJrRzNsbzhTczhObXo?oc=5"
     },
     {
-      "title": "Initiated by ACROBiosystems, the 2026 AIDD Drug Discovery Innovation Conference Concludes Successfully",
+      "title": "India Rejects Bangladesh’s ‘Baseless Allegations’ Over Hasina’s Attempt to Return",
       "summary": null,
-      "source": "The Manila Times",
+      "source": "DD News",
       "corroboration": 1,
-      "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbWVvMlFja1UzTGRuZkxjcVRNb1RZTEdKam5rWG1VZmJjZFNRNncyX3ZQX21rX0Y1VlQ4eWdPTkg2a1ZVQTBSU2pHWk1mR1ByOXZ6NGRvQ3YwODh4M1FPV0JZdUZDVm1RaU9uTTVUd2RucE9zZGx1UmdmRVZjYmpMYXg5N1JuSFRyQTRWSVNCdDZSYTNjYy1RdWpQSFJwd2VMLXQ1T09BT3FZSC1XdDRuVkYzMWFuc0g0QUg3WUt0NzNyN2xMa3F3eVdzbGZUOVY0VVRpcmVSYUY3NEozN2RzeEhXOGdGamZHLXlrZzNnMFJ2NHFiMW9hRFZtRkFQYnhBRFdN0gGIAkFVX3lxTE9sTlBDNlR1UENSTkFsdEFwbERJYVBwX2FDbGtLNDE2OEpvc1MzbFQyU3U0Smg1SjBzc3pwWnZNUzlxT3hQN25RZnoxOVVJNmFwODQ4VW9MM19UTDkxZF9xalJYTWlWUThOLTg2MjVldERzRVlTejB0eFdpRDdnNW9xZmdFS3c1cmlsbzQxazhzclR5X21OLUtPRDdyY21JQTA2LVZjU0RjdWdoNGZhTkhPOXU1N0Ezb0YySDJQRWtiY3lfUXpGTGJ3Mlg2enFzYVREM0ttNDlHM2d6WlVGREpyUlBRRlZ5SW9peVgyX1h4dnI2dHo1OUw4QmNsNWhpdk5VWk5TZ25QWQ?oc=5"
-    },
-    {
-      "title": "Scientists found 2 endangered White's seahorses in Sydney Harbour just 10 months after restoring damaged",
-      "summary": null,
-      "source": "The Times of India",
-      "corroboration": 1,
-      "category": "science",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQNzlLTFZ0QkgyT0FIazN4bFhwMU1MOGM1aXJ5S1pUejBDV1pLdWxha29PQ0wxdTVLTUZFYjFsSXpCY0l6SDd0d3lzUHdGSG5tSmVvMF8zb1QyLTFWeTBXRkVJZGZiQy1WYVVwNU11V01ELV9DQWlrZEt1VmJlQlN3V3JSZ2lSVWRJVnVQd0h1bGpDUWZfYjNNU0k3RWJVd1BoSTBvX3J6a2JNWUhTejhWOHFLM1N1T0N6dkpmSDA0dFFqUWdYNlc2aXc3Q2stTTJMZ1k0UmljQ0xOY3lTb3NQVmE2czhoYVY4dDQ4eG5ORnpzTEdpa1pWSDA1N0J4bXdXYTVKMkZEM1JCS2FuaC16VUVqSWl1V3ZWYzBXS1B0Q01LX3I1MW9acFFZM1cwcDNuemxkWDNkU0F6LWhCTGljOWo5TnFKeVVZb3BlTHIwRnBHZkJnM29YWGVRMm10cnpqOHFhODNRQkNRVjdaWXJB0gH0AkFVX3lxTE5BWE5zYlEwSGxCWXR2UTM4UTJOd3dXQVVMaE5MQTF0Mk8tbFRaWGhQemVqTzRFakxKZW0xYWRFUzBTWUdTRDloSGFpQmp4Y3lKRG9ZNjZhNWhpUEZwakdIOW5GcElDeHk4aEhxS1B6eDgxa1FvWlk4d0w2VzNka25YTzN0ZDJ1a3dQVTJtRW0xRDNYUDdwZXlRTHVKUWpiUzFhVW5WMTU1MFRveTRLNWpDU2pPTFJmRkZ4YWJzemY1RnBDZV9uYjlMSHZXeW9SZFpUMHN4T2tNNDEwOUVIU3VGS253UzQ0YmVUMkYwWHByYzRPZEtEb1BfdUYxNGpNNlkwUy1XVjVUTlFtT2p3UDlvS3czLU5ZRzEtaGZWZ01BdDZ4alF4OTFmTHNIc0tweE1mc3VXbFhYejVYOW1fMjVMWVdHWGNqbHZUMFpXWW9hRzk1cWYwSFNMZGs0cDY0VVFhNUtaa0hySTF3WlRodDM0UEdSbg?oc=5"
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWldhSGREZ1BaanhEUGxSQkJsbTM2azZlZkxkclFkcDBISDRwMExPVG9hNGUxM01xdTBZb3BUcTBHM19vX2REdFFob0pxelBWNGhqdXNKTm1WdTU2SGwzelAwZUxCbW9KbmRjMUpaVVhfQkZlcEJ2OTJLZ19fd3duSWRkbGlwYllZQ1pja3g1RFFoQkQyUWpNb2Y4VUw1eUYtb1o2Nlhn?oc=5"
     }
   ]
 }

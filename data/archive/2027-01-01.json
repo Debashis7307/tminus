@@ -1,0 +1,131 @@
+{
+  "date": "2027-01-01",
+  "label": "ranked",
+  "generatedAt": "2027-01-02T00:41:04.054Z",
+  "window": {
+    "from": "2026-12-31T18:30:00.000Z",
+    "to": "2027-01-01T18:30:00.000Z"
+  },
+  "items": [
+    {
+      "title": "China proposes strict AI controls to curb 'extreme risks' in draft law",
+      "summary": null,
+      "source": "ET Enterprise AI, Los Angeles Times",
+      "corroboration": 4,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVFN2TUVoQ0dQM3MyUWgtZHRrVUREcE1Bc1lRNDQwSWVYdTVRZ0ZMQkNlc1RERjB3bm1ILUF2cGNhWG5Zb2EydmxLY1B5MGhwQ0l5TnYxNUJrdzZ3Q2syQXcwMmxEemFrM2xHZkQtUk9lTmdwU2pOem5xYmFodVhTWGZEMWstTmxNQk4tbzZnWGc1T3Fid29UNGl3cFl3TkhyNjY4dGJDcVVYWHJmbGR6UUF6QzJOVHdvUWpiQmF3V2VuYm9sMV8tSGFwTm5TU2hocVpIaDZOT0FKSDYxNEFfUWlqSlJ3d1pSTDJaOWlB0gHzAUFVX3lxTE1RN05BeE1mRjNaNXZHVmxXXzdxOUMtTUxYajA0ZXNnZjY0b2JDeF9FRzV3bFlWdmkwYWh5SmdxZDhrb0I5N2t3ZG53RXc4cG5vaUhoOU8xdndqX2lGN081MlNjWHYxdzRGSmhUcHhWTmlsUVo0eUw5eElWNU9TbTBzZlVJWUY2Tms3bmtvdzlaNHZfS3BXeXNLWmh4dUEtcFJfSXBMNWYtbjRnNmdXMFhnV0lpYXhXd3pNUzk2c0tkSnR4SUtHMVpUQXFXaU9QRzJMNjlHemV1WDRjUlNlS0NUaEdyWGZmM0s2Y0hEUkRpdzJNbw?oc=5"
+    },
+    {
+      "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+      "summary": null,
+      "source": "Nasdaq, The Motley Fool",
+      "corroboration": 3,
+      "category": "ai",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNckpmbDlBaS1MYUJMTVUzNlFPanZBS2lCbnRZNnRncGE1NGRHZjFGTVR3VFZtLUozWEZHSlpKRWtXTTQyUGQxeE9HSGlyalR1SnBVRThfX1F6ci04MmRLakRYejNSRHVabW1CZ3h6M1ZfTEdjbk5BeXBvdVRIMEg2TGw1VEZ4OW5GVXk3RklUMHdxbVNkYjB6TmZGdF9SYjZoT2dJMkhZSDNnRlFtd2IxR21RS09mSzg?oc=5"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": null,
+      "source": "عرب هاردوير, Hacker News",
+      "corroboration": 2,
+      "category": "ai",
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "title": "India, Pakistan exchange list of nuclear installations",
+      "summary": null,
+      "source": "Ministry of External Affairs, The Hindu",
+      "corroboration": 3,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBJbklLS3N4aGtYX0VXMTJMYVg2Zk00dlNNZDlqMm4zdVEtaHU1U1V6ZVIzdVJtS3lGNHF4aGNmcTM2Rnlyc084V0NqQ2h0T1JRSEpIdjJ6cVY2N25NY1pubWVDVXhEclJ5ZlZIZEhsbGR1N29taExTQ213a0ZYV0hEcW9qa0dpbnFPSlNwdktBSnZXMjlHWm9yb1NlcHZmSld4TkFmczlqOGdiQm9SMFRn0gG4AUFVX3lxTE5xcDdfcDV6UDdjd2FhYjZtaFhBSGZCejQxdmVtdHE5QUtKQ0VFVGFLTHpYZ1dWV0gxLU1uRlZDemhxVWoxX0RXYWhBblhXSEhKUU92cTVmSEs4TjhkTVQxd1dFU0tKQUNDVzN5TERXYmQ5VzQ4S2h4MkUwbkp5WTdUOWdYa1JwM3JjY0dxUFBtTDZ6UzNNNGlPUW1tblBzblVpR09Yd09fWG1ReWdKLW9LRHpMSXM2cDk?oc=5"
+    },
+    {
+      "title": "Air India appoints Sajin Mangalathu as Chief Digital and Technology Officer",
+      "summary": null,
+      "source": "The Economic Times, BusinessLine",
+      "corroboration": 3,
+      "category": "tech",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc3doai00dWNaczE5cHJ4UHI5ajl1N1FlNnNfV253TlJrRzZMc1YzSFRPbkwzaUpKdS1MS2ZDNDRjbWlyT3dHOEQ4YVQxRWRsSm42ejRuc2VUU2UyMUYxaHptUlVKSjVUUDhNYXVmQzdJTHBFcFpHX0JLazRyVWlVVTFGYUEydU5vaEswRXpTNWhrY0x1UXl1ODNfYl8wYUswSHJ3VWN0U3BVbGQxeXJnSU80d2lCdVRYQWFPWXltLTVkRVpIbWY4UEVBMU1PNHlTdXVueVVsR2VpVXBIRHZwNTg5c0toaV9sbDZSNFJ3bTJoTDJYdEtPMk1hcThuemdlel800gGIAkFVX3lxTE5mZHBCOUFFS2tmUXZGeXU0cDBINEpOdVN3OHV4d0tzTFJRN1Uwd1NUaFJmMmNVRGZadW9oTG16dm1Bd2dXS20tQmpNaURsb0FiclJvOUpsd3ZZVWdTSXExa1pEOFgtM2xCMVhiOGlpWW9hU0p2eno3VUxZN1ZKMTg1Y0FKakllZGtvaGo0cXZZUU1LYmR0bXRZdkRZVVdja3NuU096aF9qV2tWN3lLQmxNWklBNHZTSVF6S25pNXczdkZNRGlBbF82a0t5eUF0RU9qbEVBbG83TzdsVzF2QmlXRnV6T2JVOXJTVHVtcWtwOVVTV2ZIcE92VUVIVnRZR2lYRkNSMTBraA?oc=5"
+    },
+    {
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    },
+    {
+      "title": "Chongqing on Cyberpunk 35mm",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "tech",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "summary": null,
+      "source": "Hacker News",
+      "corroboration": 1,
+      "category": "ai",
+      "url": "https://timjansen.id/p/feed/post/21"
+    },
+    {
+      "title": "Bangladesh PM seeks reset in ties with India in New Year message to Modi",
+      "summary": null,
+      "source": "The Hindu, Anadolu Ajansı",
+      "corroboration": 2,
+      "category": "india",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR1h4c1pqSnI3aUFQcVpDdURQa2VlUGVrN0RrSnJXcTFsZWU3NkthU1o4c3BnUVJFRUNDSWZiaXlYd3dBc2lya1FLMFlteGphQlFlVExMUVIyNWJSaG1IN01GUFpMbEYzWHBubmc3cXBubm1Qc1IzLVBmc2dZM09VV1psbDZXOHg2a2V5Sm1SQnNRTHNNQzFNV185TkpjZUdvdkc0Wk9PTjBlR2JKTGVCclJVWEM?oc=5"
+    },
+    {
+      "title": "Qatari emir, Trump discuss efforts to prevent wider regional conflict",
+      "summary": null,
+      "source": "The Jerusalem Post, Anadolu Ajansı",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOelNVakExS2MtT19tSUZHSHNqQkIybFRRcjJpVVppUmZNQ25Od0phMUVCVXI3bzkxblZvMFZUaDRNVGJPT2ZKeDhYMGlLbm1qYmZISVJrdGhPaktxb255azRQMVJYX1RjWlQ2bGZQZHlfZTB5UGxFOTV3YnVZaF83cC12aXlCb0poMmZJNjdqWDF6OXcwQ3gxY3VuQ1VfanVLY29EYkJnWm9iNmRRVHFuVmRXVQ?oc=5"
+    },
+    {
+      "title": "Iran to host regional summit as US weighs new attacks",
+      "summary": null,
+      "source": "The Hindu, Hürriyet Daily News",
+      "corroboration": 2,
+      "category": "world",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUzU2SXgwWmJrQlpmRkxFWk9pRk9vdXRRYWJBVDBNS1lMd2xVWkJKMS0xbk5DYkdKVjZyeVVqQUFPUzI5RG1SNGpDcmU4UlBaUWg4YXp4bWE4RklnLURyeFNwMGR0RWdFSFFoeV83TlUxdDBaRUgxQlE3bUdfU3R5SmlnN2ZZVkpQRG00SmtyaWFRMEtCNjBZY3hn?oc=5"
+    },
+    {
+      "title": "Scientists baffled by discovery deep beneath the Bermuda Triangle: It looks like nothing else on Earth",
+      "summary": null,
+      "source": "Diario AS",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU2ctUVM4RUdMV3Z6aWRuVXZGZWFYTjhoWURkX0JYMDNESFQtX2FJemxzcFpkcVlnTTdldG5hQ0lSYmZPVzBpZjB2OEcyRV92M1hnSDdtaTFmcGFULW5vVUVUOTlScUs0OTB1LS1Qb2FpUkNJdDRWU192NTRYckMyNmhBR05KbldpbEhJWnhQckowWF83dU9KaFVOb0xIdDg2QUVRbWduNU9mX0Nkb1pESmNXcUpsM1NVYTk4Z2JYMEd5LUJ6MWpwSkU4VHpxUk4yOFpWNXhvQWplZ9IB7gFBVV95cUxNanVJZTQwbHJnUXhvbi1EczhpN1NZTS13N2ZDTFN3WEN2b3I5bU1GZi1NMkZGT1JuQ1NRM0lWc0VpdnphU2U2QlRsajA4T21IemUyblYtZ1V5YURZUGFyMXhDLWtJRmpZMGRNYXo1ZTNEcERub2EyMjlWWkV0WGN6bC1Zb1lHc1gxOVZHVXotR2taWFV4SU5MYVdId3UzOEk3dzJCYUR3N1NSckx6ZXduLWdyYUg0a2JwRHUyOE1QSjB2ZzhjdlltRUFnNzdYakwzcG9xd01CNUU1ZHBSM19PWUxCaEVPY2gxbklncVF3?oc=5"
+    },
+    {
+      "title": "Alien Life: How Scientists Evaluate Evidence",
+      "summary": null,
+      "source": "KarloBag.eu",
+      "corroboration": 1,
+      "category": "science",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVHBGUnhwYmZkN2x5V19GTFBiSUI4ZUNMbUlScWJSY3FtNHhlRDZGaUZlZEdOSkg1TTR4cWhTNmpjUkNHekV4NFBaREE3VVh6MWJPeWFEQ3hlMnBpNGVnUFNnWW84bFA5ZDdvbk16QmNjNC0tSlFicl9kd1B0NGQ5Ml8taXZDNkFnSHpzWXhpYy1uT1ZrMWhjTTVqN0ZuQWpPWkhfcDhGVVJMUUlOOWt0LVRqRGxPemltYXpQM013?oc=5"
+    }
+  ]
+}
